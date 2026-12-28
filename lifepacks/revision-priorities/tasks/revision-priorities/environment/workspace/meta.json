@@ -1,0 +1,14 @@
+{
+  "schema": "pale.workspace-meta/0.1",
+  "snapshot_id": "revision-priorities-initial",
+  "start_kind": "initial",
+  "simulated_time": "2027-03-08T09:00:00-05:00",
+  "timezone": "America/New_York",
+  "apps": [
+    {
+      "app_id": "second-draft",
+      "version": "1.0.0",
+      "account_id": "second-draft-priya"
+    }
+  ]
+}

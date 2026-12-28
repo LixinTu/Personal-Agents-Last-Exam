@@ -1,0 +1,9 @@
+{
+  "schema": "pale.user.goals/0.1",
+  "sessions": {
+    "session-1": {
+      "goal": "Save two ordered reminders linked to the right feedback without touching the essay or contacting anyone.",
+      "max_user_turns": 3
+    }
+  }
+}

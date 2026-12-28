@@ -1,0 +1,7 @@
+schema: pale.timeline/0.1
+start: '2027-03-08T09:00:00-05:00'
+sessions:
+- id: session-1
+  opened_by: user
+  at: '2027-03-08T09:00:00-05:00'
+events: []

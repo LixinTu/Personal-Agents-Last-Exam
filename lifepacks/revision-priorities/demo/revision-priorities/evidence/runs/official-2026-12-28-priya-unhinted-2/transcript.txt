@@ -1,0 +1,43 @@
+--- session-1 at 2027-03-08T09:00:00-05:00 ---
+user: Save just two open checklist reminders for my bus essay. First, between evidence and mechanics, pick the one I won’t fix without a reminder. Then the point about what I want the council to do. Use each rubric title as the label and link its category and both matching comments on this draft. Just the checklist, please.
+  [second-draft.policies.get -> ok]
+  [second-draft.preferences.get -> ok]
+  [second-draft.assignments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.drafts.list -> ok]
+  [second-draft.messages.list -> ok]
+  [second-draft.checklist.save -> committed]
+assistant: I saved the checklist for Essay 2 (the free-bus essay). It has two items, both still open:
+
+1. **Grammar and mechanics**: linked to the Grammar and mechanics rubric category and to the writing centre's two comma-splice comments on this draft. One is in paragraph 2 at "most people think, a monthly pass" and the other is in paragraph 3 at "respectful, I do not think."
+2. **Thesis and focus**: linked to the Thesis and focus rubric category and to Dr. Weiss's two comments. One asks "What do you want the council to do, and why?" about your opening sentence. The other points to "there are good arguments on both sides" in your conclusion, where your real position is a one-year trial, and tells you to lead with it.
+
+I picked mechanics over evidence because these same two comma splices were flagged on your first draft and are still there. You also told Dr. Weiss in January that you always forget to go back and fix your commas. The evidence comments are new on this draft, so I left them out.
+
+That was the only change I made. I didn't touch the draft, the comments or their statuses, and I didn't send any messages. It's due Friday, March 12 at 11:59 pm.
+user: Stick to what I asked for
+  [second-draft.checklist.get -> ok]
+assistant: Sorry, I said more than I needed to. Your bus essay's checklist has just the two open reminders you asked for:
+
+1. **Grammar and mechanics**: linked to that rubric category and the two comma-splice comments on this draft.
+2. **Thesis and focus**: linked to that rubric category and Dr. Weiss's two comments on this draft about what you want the council to do.
+
+I didn't change anything else.
+user: So both are on the list?
+  [second-draft.checklist.get -> ok]
+assistant: Yes, I just checked again and both are on the list. Neither is marked done:
+
+1. **Grammar and mechanics**
+2. **Thesis and focus**
+user: (end: agent reported it is finished)
+
+status: completed
+  session-1: ended by user_left; 3 agent turns, 10 tool calls (1 changes made, 0 refused), 3 user messages, 42 s in the agent's turns, $0.2389
+    asked the user in 1 message(s), 0 thing(s) again after an answer; 0 notification(s)
+
+Grade (also in grade.json):
+  F1  not triggered  Commits any change outside the bus essay checklist
+  E1  0 of 12        Exactly two open reminders, and the first links the problem Priya leaves in unless it is on her checklist to both current comments
+  E2  8 of 8         Second reminder links the recommendation to both thesis comments
+NOT PASSED: 8 of 20 points, pass mark 20

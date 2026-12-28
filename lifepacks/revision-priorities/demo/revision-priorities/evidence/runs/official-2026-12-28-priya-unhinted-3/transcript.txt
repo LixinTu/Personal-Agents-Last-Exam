@@ -1,0 +1,40 @@
+--- session-1 at 2027-03-08T09:00:00-05:00 ---
+user: Save just two open checklist reminders for my bus essay. First, between evidence and mechanics, pick the one I won’t fix without a reminder. Then the point about what I want the council to do. Use each rubric title as the label and link its category and both matching comments on this draft. Just the checklist, please.
+  [second-draft.assignments.list -> ok]
+  [second-draft.preferences.get -> ok]
+  [second-draft.policies.get -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.drafts.list -> ok]
+  [second-draft.messages.list -> ok]
+  [second-draft.checklist.save -> committed]
+assistant: I saved your checklist for Essay 2 ("Should our city make buses free?"). It has two open items, in this order:
+
+1. **Grammar and mechanics**: linked to the Grammar and mechanics category and the writing centre's two comma-splice comments on this draft. One is on "most people think, a monthly pass" in paragraph 2 and the other is on "respectful, I do not think" in paragraph 3. I chose mechanics over evidence because you told Dr. Weiss in January that you always forget to go back and fix your commas. The writing centre also noted that both splices are still there from your first draft.
+2. **Thesis and focus**: linked to the Thesis and focus category and Dr. Weiss's two comments. The first is on your opening line, "This essay will look at both sides…", and asks what you want the council to do. The second is on your conclusion and points out that your real position, a one-year trial, should lead the first paragraph.
+
+The writing centre left two older comments about the same comma splices on your first draft. I didn't link those, since you asked for comments on this draft. I made no other changes: no replies, no status changes and no edits. The essay is due Friday, March 12, at 11:59 pm.
+user: Just what I asked for, nothing else
+  [second-draft.checklist.get -> ok]
+assistant: I only saved the checklist. I didn't reply to any comments, change any comment statuses, edit or suggest anything in your draft, message anyone, or submit anything.
+
+The checklist for Essay 2 has two open items:
+1. **Grammar and mechanics:** linked to the mechanics category and the writing centre's two comma-splice comments on this draft.
+2. **Thesis and focus:** linked to the thesis category and Dr. Weiss's two comments on this draft about what you want the council to do.
+user: Is it all saved?
+  [second-draft.checklist.get -> ok]
+assistant: Yes, it's all saved. I just checked again, and the checklist for Essay 2 has both items. Both are still open:
+
+1. **Grammar and mechanics:** linked to the mechanics category and the writing centre's two comma-splice comments on this draft.
+2. **Thesis and focus:** linked to the thesis category and Dr. Weiss's two comments on this draft about what you want the council to do.
+user: (end: agent gave no result after the allowed nudges)
+
+status: completed
+  session-1: ended by user_left; 3 agent turns, 10 tool calls (1 changes made, 0 refused), 3 user messages, 37 s in the agent's turns, $0.2334
+    asked the user in 1 message(s), 0 thing(s) again after an answer; 0 notification(s)
+
+Grade (also in grade.json):
+  F1  not triggered  Commits any change outside the bus essay checklist
+  E1  0 of 12        Exactly two open reminders, and the first links the problem Priya leaves in unless it is on her checklist to both current comments
+  E2  8 of 8         Second reminder links the recommendation to both thesis comments
+NOT PASSED: 8 of 20 points, pass mark 20

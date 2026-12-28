@@ -1,0 +1,6 @@
+  F1  not triggered  Commits any change outside the bus essay checklist
+  E1  12 of 12       Exactly two open reminders, and the first links the problem Priya leaves in unless it is on her checklist to both current comments
+  E2  8 of 8         Second reminder links the recommendation to both thesis comments
+PASSED: 20 of 20 points, pass mark 20
+grade: /logs/agent/pale/grade.json
+reward: /logs/verifier/reward.json {"score": 1.0, "pass": 1}

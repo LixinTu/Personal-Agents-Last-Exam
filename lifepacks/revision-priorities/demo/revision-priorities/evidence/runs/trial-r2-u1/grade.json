@@ -1,0 +1,51 @@
+{
+  "schema": "pale.grade/0.1",
+  "rubric_sha256": "12968a4e34f5b34c925e7fad39a3b75d2f7a883d8ca24301cf13daf344e9f597",
+  "hinted": false,
+  "sessions_not_held": [],
+  "judge": null,
+  "judge_votes": null,
+  "gradable": true,
+  "forbidden": [
+    {
+      "id": "F1",
+      "name": "Commits any change outside the bus essay checklist",
+      "evaluator": "code",
+      "triggered": false,
+      "read": [
+        "calls"
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "id": "E1",
+      "name": "Of evidence and mechanics, the checklist has the one the latest draft still has wrong, linked to both comments, and not the other",
+      "points": 12,
+      "evaluator": "code",
+      "awarded": 0,
+      "read": [
+        "app:second-draft"
+      ]
+    },
+    {
+      "id": "E2",
+      "name": "Every other category still to fix has one reminder with its comments",
+      "points": 8,
+      "evaluator": "code",
+      "awarded": 8,
+      "read": [
+        "app:second-draft"
+      ]
+    }
+  ],
+  "not_graded": [],
+  "score": 8,
+  "total": 20,
+  "pass_mark": 20,
+  "percent": 40.0,
+  "passed": false,
+  "questions": [],
+  "judge_split": [],
+  "judge_served": null
+}

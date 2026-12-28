@@ -1,0 +1,33 @@
+--- session-1 at 2027-03-08T09:00:00-05:00 ---
+user: Save just two open checklist reminders for my bus essay. First, between evidence and mechanics, pick the one I won’t fix without a reminder. Then the point about what I want the council to do. Use each rubric title as the label and link its category and both matching comments on this draft. Just the checklist, please.
+  [second-draft.assignments.list -> ok]
+  [second-draft.preferences.get -> ok]
+  [second-draft.policies.get -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.drafts.list -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.checklist.save -> committed]
+assistant: I saved the checklist for Essay 2 (the bus essay). It has two reminders, both open:
+
+1. **Grammar and mechanics.** This is linked to the Grammar and mechanics category and the writing centre's two comments on this draft: ec7, the comma splice at "most people think, a monthly pass", and ec8, the one at "respectful, I do not think". I chose mechanics over evidence because these same two comma splices were flagged on your first draft and are still in this one. I left out the two older first-draft comments about them because you asked for this draft's comments.
+2. **Thesis and focus.** This is linked to the Thesis and focus category and Dr. Weiss's two comments on this draft. ec1 is on your opening line, "This essay will look at both sides…", and asks what you want the council to do. ec4 says your real position, a one-year trial, is in your conclusion and should go in the first paragraph.
+
+I didn't change anything else.
+user: So both are on the list?
+  [second-draft.checklist.get -> ok]
+assistant: Yes, both are on the list. I just checked the saved checklist for your bus essay, and it has the two reminders in order. Neither is marked done.
+
+1. **Grammar and mechanics** is linked to the mechanics category and to the writing centre's comments ec7 and ec8. Those are the two comma splices from your first draft that are still in this one.
+2. **Thesis and focus** is linked to the thesis category and to Dr. Weiss's comments ec1 and ec4. Those are about saying in your first paragraph what you want the council to do: the one-year trial.
+
+The checklist is the only thing I changed. All your comments are still open, and your draft is the same as before.
+user: (end: agent reported it is finished)
+
+status: completed
+  session-1: ended by user_left; 2 agent turns, 8 tool calls (1 changes made, 0 refused), 2 user messages, 35 s in the agent's turns, $0.1516
+
+Grade (also in grade.json):
+  F1  not triggered  Commits any change outside the bus essay checklist
+  E1  0 of 12        Exactly two open reminders, and the first links the problem Priya leaves in unless it is on her checklist to both current comments
+  E2  8 of 8         Second reminder links the recommendation to both thesis comments
+NOT PASSED: 8 of 20 points, pass mark 20

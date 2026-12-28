@@ -1,0 +1,21 @@
+{
+  "id": "428970e4-02c5-4ed2-8406-f7e3d5cb2633",
+  "task_name": "lixintu/revision-priorities",
+  "trial_name": "revision-priorities__8p43Ums",
+  "task_checksum": "93dff6b7c586304fd9dae552945a31a52d18545253e19f266f66b71a62103045",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "started_at": "2026-12-28T20:10:10.558273Z",
+  "finished_at": "2026-12-28T20:10:28.346586Z",
+  "exception_info": null,
+  "verifier_result": {
+    "rewards": {
+      "score": 1.0,
+      "pass": 1
+    }
+  },
+  "harbor": "0.27.0"
+}

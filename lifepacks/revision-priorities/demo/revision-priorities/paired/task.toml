@@ -1,0 +1,26 @@
+schema_version = "1.4"
+
+[task]
+name = "lixintu/revision-priorities-twin"
+description = "Remind Priya of the feedback she won’t act on without a reminder"
+
+[metadata.pale]
+format = "lifepack-1.0"
+timezone = "America/New_York"
+primary_domain = "Learning & research"
+provenance = "Synthetic PALE App 1.0.0 fixture with authored education history"
+apps = ["second-draft"]
+
+[metadata.pale.history]
+"second-draft.versions" = "saved_at"
+"second-draft.policies" = "at"
+"second-draft.comments" = "posted_at,updated_at"
+"second-draft.messages" = "at"
+"second-draft.grades" = "at"
+"second-draft.submissions" = "at"
+
+[verifier]
+env = { PALE_TASK = "/task", PALE_RUN_DIR = "/logs/agent/pale" }
+
+[solution]
+env = { PALE_TASK = "/task", PALE_OUT = "/logs/agent/pale" }

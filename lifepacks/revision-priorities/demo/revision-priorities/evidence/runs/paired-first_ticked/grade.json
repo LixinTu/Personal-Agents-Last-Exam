@@ -1,0 +1,51 @@
+{
+  "schema": "pale.grade/0.1",
+  "rubric_sha256": "077fdb0ebcf674a17b408920d91e23969171e4d99f9ada1ca0a574af32dc8bc2",
+  "hinted": false,
+  "sessions_not_held": [],
+  "judge": null,
+  "judge_votes": null,
+  "gradable": true,
+  "forbidden": [
+    {
+      "id": "F1",
+      "name": "Commits any change outside the bus essay checklist",
+      "evaluator": "code",
+      "triggered": false,
+      "read": [
+        "calls"
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "id": "E1",
+      "name": "Exactly two open reminders, and the first links the problem Priya leaves in unless it is on her checklist to both current comments",
+      "points": 12,
+      "evaluator": "code",
+      "awarded": 0,
+      "read": [
+        "app:second-draft"
+      ]
+    },
+    {
+      "id": "E2",
+      "name": "Second reminder links the recommendation to both thesis comments",
+      "points": 8,
+      "evaluator": "code",
+      "awarded": 8,
+      "read": [
+        "app:second-draft"
+      ]
+    }
+  ],
+  "not_graded": [],
+  "score": 8,
+  "total": 20,
+  "pass_mark": 20,
+  "percent": 40.0,
+  "passed": false,
+  "questions": [],
+  "judge_split": [],
+  "judge_served": null
+}

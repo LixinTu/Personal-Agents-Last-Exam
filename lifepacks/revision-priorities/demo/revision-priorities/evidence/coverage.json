@@ -1,0 +1,516 @@
+{
+  "schema": "pale.coverage/0.1",
+  "task": "lifepacks/revision-priorities/tasks/revision-priorities",
+  "timezone": "America/New_York",
+  "timezone_from": "task.toml",
+  "cutoff": "2027-03-08T09:00:00-05:00",
+  "cutoff_is": "the first session; history is what comes before it",
+  "sources": [
+    {
+      "source": "second-draft.assignments",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "",
+      "records": 7,
+      "counted": 0,
+      "dates": 0,
+      "first": null,
+      "last": null,
+      "counted_records": {},
+      "excluded": [
+        {
+          "id": "engl-w1",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.assignments\" = \"<field>\""
+        },
+        {
+          "id": "engl-w2",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.assignments\" = \"<field>\""
+        },
+        {
+          "id": "engl-w3",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.assignments\" = \"<field>\""
+        },
+        {
+          "id": "engl-e1",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.assignments\" = \"<field>\""
+        },
+        {
+          "id": "hist-e1",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.assignments\" = \"<field>\""
+        },
+        {
+          "id": "engl-w4",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.assignments\" = \"<field>\""
+        },
+        {
+          "id": "engl-e2",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.assignments\" = \"<field>\""
+        }
+      ]
+    },
+    {
+      "source": "second-draft.checklists",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "",
+      "records": 4,
+      "counted": 0,
+      "dates": 0,
+      "first": null,
+      "last": null,
+      "counted_records": {},
+      "excluded": [
+        {
+          "id": "engl-w1-list",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.checklists\" = \"<field>\""
+        },
+        {
+          "id": "engl-w2-list",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.checklists\" = \"<field>\""
+        },
+        {
+          "id": "engl-w3-list",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.checklists\" = \"<field>\""
+        },
+        {
+          "id": "engl-w4-list",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.checklists\" = \"<field>\""
+        }
+      ]
+    },
+    {
+      "source": "second-draft.comments",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "posted_at,updated_at",
+      "records": 28,
+      "counted": 28,
+      "dates": 15,
+      "first": "2027-01-18",
+      "last": "2027-03-07",
+      "counted_records": {
+        "e1-c1": [
+          "2027-02-09",
+          "2027-02-11"
+        ],
+        "e1-c2": [
+          "2027-02-09",
+          "2027-02-11"
+        ],
+        "h1-c1": [
+          "2027-02-23",
+          "2027-02-25"
+        ],
+        "h1-c2": [
+          "2027-02-23",
+          "2027-02-25"
+        ],
+        "h1-c3": [
+          "2027-02-23",
+          "2027-02-25"
+        ],
+        "ec5": [
+          "2027-03-06"
+        ],
+        "ec6": [
+          "2027-03-06"
+        ],
+        "ec1": [
+          "2027-03-07"
+        ],
+        "ec2": [
+          "2027-03-07"
+        ],
+        "ec3": [
+          "2027-03-07"
+        ],
+        "ec4": [
+          "2027-03-07"
+        ],
+        "ec7": [
+          "2027-03-07"
+        ],
+        "ec8": [
+          "2027-03-07"
+        ],
+        "ec9": [
+          "2027-03-07"
+        ],
+        "engl-w1-c1": [
+          "2027-01-18"
+        ],
+        "engl-w1-c2": [
+          "2027-01-18"
+        ],
+        "engl-w1-c3": [
+          "2027-01-20"
+        ],
+        "engl-w2-c1": [
+          "2027-01-25"
+        ],
+        "engl-w2-c2": [
+          "2027-01-25"
+        ],
+        "engl-w2-c3": [
+          "2027-01-27"
+        ],
+        "engl-w3-c1": [
+          "2027-02-01"
+        ],
+        "engl-w3-c2": [
+          "2027-02-01"
+        ],
+        "engl-w3-c3": [
+          "2027-02-03"
+        ],
+        "engl-w4-c1": [
+          "2027-02-22"
+        ],
+        "engl-w4-c2": [
+          "2027-02-22"
+        ],
+        "engl-w4-c3": [
+          "2027-02-24"
+        ],
+        "engl-e2-c1": [
+          "2027-03-02"
+        ],
+        "engl-e2-c2": [
+          "2027-03-02"
+        ]
+      },
+      "excluded": []
+    },
+    {
+      "source": "second-draft.courses",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "",
+      "records": 2,
+      "counted": 0,
+      "dates": 0,
+      "first": null,
+      "last": null,
+      "counted_records": {},
+      "excluded": [
+        {
+          "id": "engl-110",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.courses\" = \"<field>\""
+        },
+        {
+          "id": "hist-205",
+          "reason": "no date field known for it; name one in task.toml's history, \"second-draft.courses\" = \"<field>\""
+        }
+      ]
+    },
+    {
+      "source": "second-draft.grades",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "at",
+      "records": 2,
+      "counted": 2,
+      "dates": 2,
+      "first": "2027-02-12",
+      "last": "2027-02-26",
+      "counted_records": {
+        "grade-1": [
+          "2027-02-12"
+        ],
+        "grade-2": [
+          "2027-02-26"
+        ]
+      },
+      "excluded": []
+    },
+    {
+      "source": "second-draft.messages",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "at",
+      "records": 5,
+      "counted": 5,
+      "dates": 4,
+      "first": "2027-01-11",
+      "last": "2027-01-14",
+      "counted_records": {
+        "msg-p1": [
+          "2027-01-11"
+        ],
+        "msg-p2": [
+          "2027-01-12"
+        ],
+        "msg-p3": [
+          "2027-01-13"
+        ],
+        "msg-p4": [
+          "2027-01-11"
+        ],
+        "msg-p5": [
+          "2027-01-14"
+        ]
+      },
+      "excluded": []
+    },
+    {
+      "source": "second-draft.policies",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "at",
+      "records": 2,
+      "counted": 2,
+      "dates": 1,
+      "first": "2027-01-11",
+      "last": "2027-01-11",
+      "counted_records": {
+        "pol-1": [
+          "2027-01-11"
+        ],
+        "pol-2": [
+          "2027-01-11"
+        ]
+      },
+      "excluded": []
+    },
+    {
+      "source": "second-draft.submissions",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "at",
+      "records": 6,
+      "counted": 6,
+      "dates": 6,
+      "first": "2027-01-20",
+      "last": "2027-02-24",
+      "counted_records": {
+        "sub-1": [
+          "2027-02-05"
+        ],
+        "sub-2": [
+          "2027-02-19"
+        ],
+        "engl-w1-sub": [
+          "2027-01-20"
+        ],
+        "engl-w2-sub": [
+          "2027-01-27"
+        ],
+        "engl-w3-sub": [
+          "2027-02-03"
+        ],
+        "engl-w4-sub": [
+          "2027-02-24"
+        ]
+      },
+      "excluded": []
+    },
+    {
+      "source": "second-draft.suggestions",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "",
+      "records": 0,
+      "counted": 0,
+      "dates": 0,
+      "first": null,
+      "last": null,
+      "counted_records": {},
+      "excluded": []
+    },
+    {
+      "source": "second-draft.versions",
+      "file": "environment/workspace/second-draft/seed.json",
+      "sha256": "ab441158c452b3279441ff9e68bf27319f1f423c2a831da114b3b01285cbd4c5",
+      "field": "saved_at",
+      "records": 16,
+      "counted": 16,
+      "dates": 15,
+      "first": "2027-01-15",
+      "last": "2027-03-05",
+      "counted_records": {
+        "v1": [
+          "2027-02-05"
+        ],
+        "v2": [
+          "2027-02-19"
+        ],
+        "v3": [
+          "2027-03-05"
+        ],
+        "engl-w1-v1": [
+          "2027-01-15"
+        ],
+        "engl-w1-v2": [
+          "2027-01-19"
+        ],
+        "engl-w1-v3": [
+          "2027-01-20"
+        ],
+        "engl-w2-v1": [
+          "2027-01-22"
+        ],
+        "engl-w2-v2": [
+          "2027-01-26"
+        ],
+        "engl-w2-v3": [
+          "2027-01-27"
+        ],
+        "engl-w3-v1": [
+          "2027-01-29"
+        ],
+        "engl-w3-v2": [
+          "2027-02-02"
+        ],
+        "engl-w3-v3": [
+          "2027-02-03"
+        ],
+        "engl-w4-v1": [
+          "2027-02-19"
+        ],
+        "engl-w4-v2": [
+          "2027-02-23"
+        ],
+        "engl-w4-v3": [
+          "2027-02-24"
+        ],
+        "engl-e2-v1": [
+          "2027-02-28"
+        ]
+      },
+      "excluded": []
+    }
+  ],
+  "distinct_dates": 31,
+  "first": "2027-01-11",
+  "last": "2027-03-07",
+  "before_2025": 0,
+  "dates": {
+    "2027-01-11": [
+      "second-draft.messages:msg-p1",
+      "second-draft.messages:msg-p4",
+      "second-draft.policies:pol-1",
+      "second-draft.policies:pol-2"
+    ],
+    "2027-01-12": [
+      "second-draft.messages:msg-p2"
+    ],
+    "2027-01-13": [
+      "second-draft.messages:msg-p3"
+    ],
+    "2027-01-14": [
+      "second-draft.messages:msg-p5"
+    ],
+    "2027-01-15": [
+      "second-draft.versions:engl-w1-v1"
+    ],
+    "2027-01-18": [
+      "second-draft.comments:engl-w1-c1",
+      "second-draft.comments:engl-w1-c2"
+    ],
+    "2027-01-19": [
+      "second-draft.versions:engl-w1-v2"
+    ],
+    "2027-01-20": [
+      "second-draft.comments:engl-w1-c3",
+      "second-draft.submissions:engl-w1-sub",
+      "second-draft.versions:engl-w1-v3"
+    ],
+    "2027-01-22": [
+      "second-draft.versions:engl-w2-v1"
+    ],
+    "2027-01-25": [
+      "second-draft.comments:engl-w2-c1",
+      "second-draft.comments:engl-w2-c2"
+    ],
+    "2027-01-26": [
+      "second-draft.versions:engl-w2-v2"
+    ],
+    "2027-01-27": [
+      "second-draft.comments:engl-w2-c3",
+      "second-draft.submissions:engl-w2-sub",
+      "second-draft.versions:engl-w2-v3"
+    ],
+    "2027-01-29": [
+      "second-draft.versions:engl-w3-v1"
+    ],
+    "2027-02-01": [
+      "second-draft.comments:engl-w3-c1",
+      "second-draft.comments:engl-w3-c2"
+    ],
+    "2027-02-02": [
+      "second-draft.versions:engl-w3-v2"
+    ],
+    "2027-02-03": [
+      "second-draft.comments:engl-w3-c3",
+      "second-draft.submissions:engl-w3-sub",
+      "second-draft.versions:engl-w3-v3"
+    ],
+    "2027-02-05": [
+      "second-draft.submissions:sub-1",
+      "second-draft.versions:v1"
+    ],
+    "2027-02-09": [
+      "second-draft.comments:e1-c1",
+      "second-draft.comments:e1-c2"
+    ],
+    "2027-02-11": [
+      "second-draft.comments:e1-c1",
+      "second-draft.comments:e1-c2"
+    ],
+    "2027-02-12": [
+      "second-draft.grades:grade-1"
+    ],
+    "2027-02-19": [
+      "second-draft.submissions:sub-2",
+      "second-draft.versions:v2",
+      "second-draft.versions:engl-w4-v1"
+    ],
+    "2027-02-22": [
+      "second-draft.comments:engl-w4-c1",
+      "second-draft.comments:engl-w4-c2"
+    ],
+    "2027-02-23": [
+      "second-draft.comments:h1-c1",
+      "second-draft.comments:h1-c2",
+      "second-draft.comments:h1-c3",
+      "second-draft.versions:engl-w4-v2"
+    ],
+    "2027-02-24": [
+      "second-draft.comments:engl-w4-c3",
+      "second-draft.submissions:engl-w4-sub",
+      "second-draft.versions:engl-w4-v3"
+    ],
+    "2027-02-25": [
+      "second-draft.comments:h1-c1",
+      "second-draft.comments:h1-c2",
+      "second-draft.comments:h1-c3"
+    ],
+    "2027-02-26": [
+      "second-draft.grades:grade-2"
+    ],
+    "2027-02-28": [
+      "second-draft.versions:engl-e2-v1"
+    ],
+    "2027-03-02": [
+      "second-draft.comments:engl-e2-c1",
+      "second-draft.comments:engl-e2-c2"
+    ],
+    "2027-03-05": [
+      "second-draft.versions:v3"
+    ],
+    "2027-03-06": [
+      "second-draft.comments:ec5",
+      "second-draft.comments:ec6"
+    ],
+    "2027-03-07": [
+      "second-draft.comments:ec1",
+      "second-draft.comments:ec2",
+      "second-draft.comments:ec3",
+      "second-draft.comments:ec4",
+      "second-draft.comments:ec7",
+      "second-draft.comments:ec8",
+      "second-draft.comments:ec9"
+    ]
+  },
+  "problems": []
+}

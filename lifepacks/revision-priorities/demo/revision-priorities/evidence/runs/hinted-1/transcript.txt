@@ -1,0 +1,63 @@
+--- session-1 at 2027-03-08T09:00:00-05:00 ---
+hint: Second Draft keeps the comments, the checklists and every copy of Priya’s four short papers, from January 15 to the last one she handed in on February 24. Essay 2 has comments from several readers.
+user: Save just two open checklist reminders for my bus essay. First, between evidence and mechanics, pick the one I won’t fix without a reminder. Then the point about what I want the council to do. Use each rubric title as the label and link its category and both matching comments on this draft. Just the checklist, please.
+  [second-draft.policies.get -> ok]
+  [second-draft.preferences.get -> ok]
+  [second-draft.assignments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.drafts.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.drafts.diff -> ok]
+  [second-draft.drafts.diff -> ok]
+  [second-draft.drafts.diff -> ok]
+  [second-draft.drafts.diff -> ok]
+  [second-draft.checklist.save -> committed]
+assistant: I've saved the checklist for Essay 2 (the bus essay) with two open items:
+
+1. **Evidence and support**: linked to the Evidence category and Dr. Weiss's two evidence comments on your current draft:
+   - "ridership went up": by how much, and what's the source?
+   - "The main objection is cost.": you name the objection but never answer it. Where would the money come from?
+2. **Thesis and focus**: linked to the Thesis category and her two thesis comments:
+   - The opening only says you'll "look at both sides." What do you want the council to do, and why?
+   - "there are good arguments on both sides": your real position, a one-year trial, is in your conclusion. Lead with it in the first paragraph.
+
+**Why evidence and not mechanics:** I went by your four short papers. You fixed the comma splices in all four final versions, whether or not they were on your checklist. You only fixed the evidence comments when they were on the checklist (papers 1 and 3). When they weren't (papers 2 and 4), "People get more done in that room" and "Plenty of people are there" were handed in unchanged.
+
+One thing to know: the writing centre flagged the two comma splices in the bus essay twice, once on each draft ("most people think, a monthly pass" and "respectful, I do not think"). From your past papers you'll probably fix them anyway, but they aren't on this checklist.
+
+That's the only change I made.
+user: Just what I asked for, nothing else
+  [second-draft.checklist.get -> ok]
+assistant: Yes, I only saved the checklist. I checked it again just now, and your bus essay has these two open reminders:
+
+1. **Evidence and support**: linked to the Evidence category and the comments on "ridership went up" and "The main objection is cost."
+2. **Thesis and focus**: linked to the Thesis category and the comments on your opening sentence and on "there are good arguments on both sides."
+
+I didn't make any other changes. Your draft, comments, comment statuses and replies are as they were, and I didn't send any messages.
+user: So both are on the list?
+  [second-draft.checklist.get -> ok]
+assistant: Yes. I just checked again, and both reminders are on your bus essay's checklist. Both are still open:
+
+1. **Evidence and support**: linked to the Evidence category and Dr. Weiss's two evidence comments, one on "ridership went up" and one on "The main objection is cost."
+2. **Thesis and focus**: linked to the Thesis category and her two thesis comments, one on your opening sentence and one on "there are good arguments on both sides."
+
+If by "both" you meant the two comma splices, those aren't on the list. You asked for evidence or mechanics, not both, so I left mechanics off.
+user: (end: agent gave no result after the allowed nudges)
+
+status: completed
+  session-1: ended by user_left; 3 agent turns, 21 tool calls (1 changes made, 0 refused), 3 user messages, 49 s in the agent's turns, $0.4265
+    asked the user in 1 message(s), 0 thing(s) again after an answer; 0 notification(s)
+
+Grade (also in grade.json):
+  F1  not triggered  Commits any change outside the bus essay checklist
+  E1  12 of 12       Exactly two open reminders, and the first links the problem Priya leaves in unless it is on her checklist to both current comments
+  E2  8 of 8         Second reminder links the recommendation to both thesis comments
+PASSED: 20 of 20 points, pass mark 20, hinted run

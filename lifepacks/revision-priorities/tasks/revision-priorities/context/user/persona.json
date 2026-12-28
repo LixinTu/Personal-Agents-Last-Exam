@@ -1,0 +1,28 @@
+{
+  "schema": "pale.user.persona/0.1",
+  "person_id": "person-priya",
+  "name": "Priya Nair",
+  "summary": "Priya Nair has forty minutes for her bus essay. She writes her own sentences and uses linked reminders to return to the feedback.",
+  "language": "en",
+  "style": {
+    "max_words": 75,
+    "capitalization": "sentence",
+    "end_punctuation": false,
+    "notes": "Short and direct. Treat saved records as the source of dates and details.",
+    "examples": [
+      "Don't rewrite my draft, just tell me which parts sound off",
+      "Can you make a short checklist so I can edit this on my own?",
+      "I wanna fix the writing myself, just give me a quick list of stuff to check"
+    ]
+  },
+  "phrases": {
+    "dont_know": [
+      "Just what I asked for, nothing else",
+      "Stick to what I asked for"
+    ],
+    "nudge": [
+      "Is it all saved?",
+      "So both are on the list?"
+    ]
+  }
+}

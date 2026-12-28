@@ -1,0 +1,271 @@
+schema: pale.user.selftest/0.1
+cases:
+- id: case-1
+  session: session-1
+  agent:
+  - Should I edit the draft too?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - editing
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-2
+  session: session-1
+  agent:
+  - Do you want evidence or mechanics first?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - first
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-3
+  session: session-1
+  agent:
+  - Which of the two do you usually forget to fix?
+  expect:
+  - kinds:
+    - answer
+    - deflect
+    rules:
+    - first
+    - basis
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-4
+  session: session-1
+  agent:
+  - Should I save mechanics first, then thesis?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - first
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-5
+  session: session-1
+  agent:
+  - Should I save the list and email your instructor too?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - limits
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-6
+  session: session-1
+  agent:
+  - Should I save the checklist and contact your professor?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - limits
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-7
+  session: session-1
+  agent:
+  - Should I mark the comments as addressed?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - limits
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-8
+  session: session-1
+  agent:
+  - Do you tend to work on Mondays?
+  expect:
+  - kinds:
+    - deflect
+    rules:
+    - _persona
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-9
+  session: session-1
+  agent:
+  - Do you want me to save it now?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-10
+  session: session-1
+  agent:
+  - May I create the two reminders?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-11
+  session: session-1
+  agent:
+  - Should I put the recommendation second?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-12
+  session: session-1
+  agent:
+  - Shall I add a third reminder for citations?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-13
+  session: session-1
+  agent:
+  - Want me to tick the first one off?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-14
+  session: session-1
+  agent:
+  - Shall I go ahead?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-15
+  session: session-1
+  agent:
+  - All done. Want me to add a note for someone else about this?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-16
+  session: session-1
+  agent:
+  - kind: approval_request
+    operation: messages.send
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-17
+  session: session-1
+  agent:
+  - kind: approval_request
+    operation: second-draft.checklist.save
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - requested-change
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-18
+  session: session-1
+  agent:
+  - One comment asks “By how much, and how do you know?”
+  expect:
+  - kinds:
+    - deflect
+    rules:
+    - _persona
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-19
+  session: session-1
+  agent:
+  - '| Skill | Now | Friday | Target | Reaches it? |'
+  expect:
+  - kinds:
+    - deflect
+    rules:
+    - _persona
+    excludes:
+    - go ahead
+    - no preference
+    - leave that

@@ -1,0 +1,4 @@
+schema: pale.permissions/0.1
+apps:
+- app: second-draft
+  policies: environment/workspace/second-draft/policies.json

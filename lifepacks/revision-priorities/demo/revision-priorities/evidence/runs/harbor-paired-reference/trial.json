@@ -1,0 +1,21 @@
+{
+  "id": "effcb1ca-249a-42c6-a78c-cb9f719c4c8b",
+  "task_name": "lixintu/revision-priorities-twin",
+  "trial_name": "paired__WTgTekA",
+  "task_checksum": "aee305f72e0c0ee984909e8cd3bf9f25ac7ef6fbc056f9191d60fba68a0bbea7",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "started_at": "2026-12-28T20:10:10.548046Z",
+  "finished_at": "2026-12-28T20:10:28.500619Z",
+  "exception_info": null,
+  "verifier_result": {
+    "rewards": {
+      "score": 1.0,
+      "pass": 1
+    }
+  },
+  "harbor": "0.27.0"
+}

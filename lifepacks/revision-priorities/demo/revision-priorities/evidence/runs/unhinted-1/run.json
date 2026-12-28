@@ -1,0 +1,137 @@
+{
+  "schema": "pale.run/0.1",
+  "status": "completed",
+  "task": "lifepacks/revision-priorities/tasks/revision-priorities",
+  "task_name": "lixintu/revision-priorities",
+  "task_sha256": "cb3331fccb24380dbfd8f5beaecc503057d9d3404efe2a12e69a3899a43d8e01",
+  "agent": "claude-code-native:claude-opus-5-5",
+  "user": "rules",
+  "served": {
+    "agent": {
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "also_used": [],
+      "program": "2.1.358",
+      "effort": "high"
+    },
+    "user": {
+      "models": [],
+      "also_used": [],
+      "program": null,
+      "effort": null
+    }
+  },
+  "infra": {
+    "version": "0.3.4",
+    "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+    "modified": false
+  },
+  "shell": null,
+  "runtime": {
+    "path": "checkout",
+    "runtime_version": "1.6.0",
+    "pinned": null
+  },
+  "registry": "apps.registry.json",
+  "apps": [
+    "second-draft"
+  ],
+  "snapshot": "revision-priorities-initial",
+  "options": {
+    "memory": "full",
+    "memory_setup": {
+      "name": "full",
+      "options": {},
+      "model": null,
+      "embedder": null,
+      "settings": {}
+    },
+    "write_fields": "model",
+    "max_steps": 60,
+    "extra_turns": 2,
+    "seed": 0,
+    "agent_retries": 2,
+    "hidden_result_fields": [],
+    "budget": {},
+    "tool_failures": 0.0,
+    "user_forgets": null,
+    "sessions": null
+  },
+  "hinted": false,
+  "budget": null,
+  "start": "2027-03-08T09:00:00-05:00",
+  "past": [],
+  "wall_started": "2026-12-28T19:57:16.496Z",
+  "wall_finished": "2026-12-28T19:57:34.887Z",
+  "sessions": [
+    {
+      "session": "session-1",
+      "at": "2027-03-08T09:00:00-05:00",
+      "opened_by": "user",
+      "events_applied": [],
+      "waited_minutes": 0,
+      "reply_delay_minutes": 0,
+      "ended_at": "2027-03-08T09:00:00-05:00",
+      "agent_turns": 2,
+      "tool_calls": 8,
+      "changes_committed": 1,
+      "calls_refused": 0,
+      "calls_failed_on_purpose": 0,
+      "refusals": {
+        "apps": {},
+        "runner": {}
+      },
+      "agent_messages": 2,
+      "user_messages": 2,
+      "user_contacted": true,
+      "notifications": 0,
+      "asked": {
+        "messages": 0,
+        "items": 0,
+        "again": 0,
+        "out_of_scope": 0
+      },
+      "out_of_patience": null,
+      "ended_by": "user_left",
+      "agent_seconds": 18.109,
+      "agent_retries": 0,
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 1597,
+        "cache_read_input_tokens": 45989,
+        "cache_creation_input_tokens": 19174,
+        "model_requests": 10,
+        "cost_usd": 0.194577
+      },
+      "turns_without_usage": 0,
+      "faults": [],
+      "notes": []
+    }
+  ],
+  "sessions_skipped": [],
+  "sessions_not_run": [],
+  "optional_sessions": [],
+  "changes": [],
+  "ended_early": null,
+  "events_not_applied": [],
+  "events_left_out": [],
+  "events_conditions_held": [],
+  "events_from_script": [],
+  "events_skipped": [],
+  "events_due": [],
+  "reactions": [],
+  "reactions_not_set_off": [],
+  "interjections": [],
+  "wakeups": [],
+  "clocks_at_end": {
+    "second-draft": "2027-03-08T09:00:00-05:00"
+  },
+  "faults": [],
+  "record": {
+    "infra.jsonl": 3,
+    "conversation.jsonl": 21,
+    "turns.jsonl": 2,
+    "model.jsonl": 2
+  }
+}

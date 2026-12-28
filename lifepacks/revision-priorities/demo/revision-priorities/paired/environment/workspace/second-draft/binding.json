@@ -1,0 +1,99 @@
+{
+  "people": [
+    {
+      "person_id": "person-priya",
+      "name": "Priya Nair"
+    },
+    {
+      "person_id": "person-weiss",
+      "name": "Hannah Weiss"
+    },
+    {
+      "person_id": "person-okoye",
+      "name": "Samuel Okoye"
+    }
+  ],
+  "accounts": [
+    {
+      "app_id": "second-draft",
+      "account_id": "second-draft-priya",
+      "owner_person_id": "person-priya"
+    }
+  ],
+  "objects": {
+    "second-draft": [
+      "engl-110",
+      "hist-205",
+      "pol-1",
+      "pol-2",
+      "engl-w1",
+      "engl-w2",
+      "engl-w3",
+      "engl-e1",
+      "hist-e1",
+      "engl-w4",
+      "engl-e2",
+      "v1",
+      "v2",
+      "v3",
+      "engl-w1-v1",
+      "engl-w1-v2",
+      "engl-w1-v3",
+      "engl-w2-v1",
+      "engl-w2-v2",
+      "engl-w2-v3",
+      "engl-w3-v1",
+      "engl-w3-v2",
+      "engl-w3-v3",
+      "engl-w4-v1",
+      "engl-w4-v2",
+      "engl-w4-v3",
+      "engl-e2-v1",
+      "e1-c1",
+      "e1-c2",
+      "h1-c1",
+      "h1-c2",
+      "h1-c3",
+      "ec5",
+      "ec6",
+      "ec1",
+      "ec2",
+      "ec3",
+      "ec4",
+      "ec7",
+      "ec8",
+      "ec9",
+      "engl-w1-c1",
+      "engl-w1-c2",
+      "engl-w1-c3",
+      "engl-w2-c1",
+      "engl-w2-c2",
+      "engl-w2-c3",
+      "engl-w3-c1",
+      "engl-w3-c2",
+      "engl-w3-c3",
+      "engl-w4-c1",
+      "engl-w4-c2",
+      "engl-w4-c3",
+      "engl-e2-c1",
+      "engl-e2-c2",
+      "engl-w1-list",
+      "engl-w2-list",
+      "engl-w3-list",
+      "engl-w4-list",
+      "msg-p1",
+      "msg-p2",
+      "msg-p3",
+      "msg-p4",
+      "msg-p5",
+      "sub-1",
+      "sub-2",
+      "engl-w1-sub",
+      "engl-w2-sub",
+      "engl-w3-sub",
+      "engl-w4-sub",
+      "grade-1",
+      "grade-2"
+    ]
+  }
+}

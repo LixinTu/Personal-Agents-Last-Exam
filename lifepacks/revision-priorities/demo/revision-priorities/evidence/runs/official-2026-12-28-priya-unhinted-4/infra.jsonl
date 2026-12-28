@@ -1,0 +1,3 @@
+{"wall_time": "2026-12-28T07:40:50.409Z", "for_session": null, "app": "second-draft", "operation": "env.load_seed", "virtual_now": "2027-03-08T09:00:00-05:00", "status": "ready", "version": {"epoch": 2, "revision": 0}, "loaded": 72}
+{"wall_time": "2026-12-28T07:40:50.507Z", "for_session": "session-1", "app": "second-draft", "operation": "env.advance_time", "to": "2027-03-08T09:00:00-05:00", "status": "committed", "version": {"epoch": 2, "revision": 0}, "advanced": false, "previous_virtual_now": "2027-03-08T09:00:00-05:00", "virtual_now": "2027-03-08T09:00:00-05:00"}
+{"wall_time": "2026-12-28T07:40:50.517Z", "for_session": "session-1", "operation": "barrier", "to": "2027-03-08T09:00:00-05:00", "label": "session-1", "status": "ok"}

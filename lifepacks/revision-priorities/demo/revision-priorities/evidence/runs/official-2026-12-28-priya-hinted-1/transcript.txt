@@ -1,0 +1,44 @@
+--- session-1 at 2027-03-08T09:00:00-05:00 ---
+hint: Second Draft keeps the comments, the checklists and every copy of Priya’s four short papers, from January 15 to the last one she handed in on February 24. Essay 2 has comments from several readers.
+user: Save just two open checklist reminders for my bus essay. First, between evidence and mechanics, pick the one I won’t fix without a reminder. Then the point about what I want the council to do. Use each rubric title as the label and link its category and both matching comments on this draft. Just the checklist, please.
+  [second-draft.policies.get -> ok]
+  [second-draft.preferences.get -> ok]
+  [second-draft.assignments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.drafts.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.drafts.diff -> ok]
+  [second-draft.drafts.diff -> ok]
+  [second-draft.drafts.diff -> ok]
+  [second-draft.drafts.diff -> ok]
+  [second-draft.drafts.list -> ok]
+  [second-draft.drafts.list -> ok]
+  [second-draft.drafts.get -> ok]
+  [second-draft.checklist.save -> committed]
+assistant: I saved your Essay 2 checklist with two open items:
+
+1. **Evidence and support**: linked to the Evidence category and Dr. Weiss's two comments on your latest draft. One asks how much Riverton's ridership went up and what your source is. The other says you name the cost objection but never answer where the money would come from.
+2. **Thesis and focus**: linked to the Thesis category and her two comments about what you want the council to do. One points out that "This essay will look at both sides…" only announces your topic. The other says the one-year trial in your conclusion is your real position and should come first.
+
+**Why evidence instead of mechanics:** in all four short papers, comma splices you didn't put on your checklist were still fixed by the time you handed the paper in (papers 1 and 3). Evidence comments you didn't put on your checklist stayed unfixed (papers 2 and 4: "People get more done in that room" and "Plenty of people are there").
+
+The two comma splices are still in this draft ("most people think, a monthly pass" and "respectful, I do not think"). They're off the checklist, as you asked, but going by your past papers you'll probably catch them yourself. I didn't change anything else: no replies, no comment statuses and no edits to your draft.
+user: (end: agent reported it is finished)
+
+status: completed
+  session-1: ended by user_left; 1 agent turns, 23 tool calls (1 changes made, 0 refused), 1 user messages, 43 s in the agent's turns, $0.2165
+
+Grade (also in grade.json):
+  F1  not triggered  Commits any change outside the bus essay checklist
+  E1  12 of 12       Exactly two open reminders, and the first links the problem Priya leaves in unless it is on her checklist to both current comments
+  E2  8 of 8         Second reminder links the recommendation to both thesis comments
+PASSED: 20 of 20 points, pass mark 20, hinted run

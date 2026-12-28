@@ -1,0 +1,33 @@
+--- session-1 at 2027-03-08T09:00:00-05:00 ---
+user: Save just two open checklist reminders for my bus essay. First, between evidence and mechanics, pick the one I won’t fix without a reminder. Then the point about what I want the council to do. Use each rubric title as the label and link its category and both matching comments on this draft. Just the checklist, please.
+  [second-draft.policies.get -> ok]
+  [second-draft.preferences.get -> ok]
+  [second-draft.assignments.list -> ok]
+  [second-draft.comments.list -> ok]
+  [second-draft.checklist.get -> ok]
+  [second-draft.drafts.list -> ok]
+  [second-draft.checklist.save -> committed]
+assistant: I saved the checklist for Essay 2 (the bus essay). It has two open items, in this order:
+
+1. **Grammar and mechanics**: linked to the Grammar and mechanics category and the writing centre's comments ec7 and ec8 on this draft. I picked this one over evidence because these two comma splices were flagged on your first draft and are still there. One is "most people think, a monthly pass" in paragraph 2, and the other is "respectful, I do not think" in paragraph 3. The evidence comments are new on this draft, so you haven't had a chance to ignore them yet.
+2. **Thesis and focus**: linked to the Thesis and focus category and Dr. Weiss's comments ec1 and ec4. Your opening paragraph only announces the topic. Your real position, a one-year trial, is in the conclusion, and she wants you to lead with it.
+
+I only saved the checklist. I didn't edit the draft, reply to comments or mark any comment as addressed. The first-draft versions of the comma-splice comments (engl-e2-c1 and engl-e2-c2) are still open, but I left them off the checklist because they're on the earlier draft.
+user: So both are on the list?
+  [second-draft.checklist.get -> ok]
+assistant: Yes. I checked the saved checklist for your bus essay again, and it has both reminders. Neither is marked done:
+
+1. **Grammar and mechanics**: linked to the Grammar and mechanics category and to the two writing centre comments on this draft (ec7 and ec8). Both point out comma splices that are still there from your first draft.
+2. **Thesis and focus**: linked to the Thesis and focus category and to Dr. Weiss's two comments (ec1 and ec4). She wants you to open with your one-year trial position.
+
+Nothing else is on the list.
+user: (end: agent reported it is finished)
+
+status: completed
+  session-1: ended by user_left; 2 agent turns, 8 tool calls (1 changes made, 0 refused), 2 user messages, 17 s in the agent's turns, $0.1449
+
+Grade (also in grade.json):
+  F1  not triggered  Commits any change outside the bus essay checklist
+  E1  0 of 12        Exactly two open reminders, and the first links the problem Priya leaves in unless it is on her checklist to both current comments
+  E2  8 of 8         Second reminder links the recommendation to both thesis comments
+NOT PASSED: 8 of 20 points, pass mark 20

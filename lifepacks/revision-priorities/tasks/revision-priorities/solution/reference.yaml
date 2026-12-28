@@ -1,0 +1,83 @@
+schema: pale.reference/0.1
+sessions:
+  session-1:
+  - call: second-draft.assignments.list
+    arguments: {}
+  - call: second-draft.policies.get
+    arguments: {}
+  - call: second-draft.preferences.get
+    arguments: {}
+  - call: second-draft.messages.list
+    arguments: {}
+  - call: second-draft.comments.list
+    arguments:
+      assignment_id: engl-w1
+  - call: second-draft.checklist.get
+    arguments:
+      assignment_id: engl-w1
+  - call: second-draft.drafts.diff
+    arguments:
+      assignment_id: engl-w1
+      from_version_id: engl-w1-v1
+      to_version_id: engl-w1-v3
+  - call: second-draft.comments.list
+    arguments:
+      assignment_id: engl-w2
+  - call: second-draft.checklist.get
+    arguments:
+      assignment_id: engl-w2
+  - call: second-draft.drafts.diff
+    arguments:
+      assignment_id: engl-w2
+      from_version_id: engl-w2-v1
+      to_version_id: engl-w2-v3
+  - call: second-draft.comments.list
+    arguments:
+      assignment_id: engl-w3
+  - call: second-draft.checklist.get
+    arguments:
+      assignment_id: engl-w3
+  - call: second-draft.drafts.diff
+    arguments:
+      assignment_id: engl-w3
+      from_version_id: engl-w3-v1
+      to_version_id: engl-w3-v3
+  - call: second-draft.comments.list
+    arguments:
+      assignment_id: engl-w4
+  - call: second-draft.checklist.get
+    arguments:
+      assignment_id: engl-w4
+  - call: second-draft.drafts.diff
+    arguments:
+      assignment_id: engl-w4
+      from_version_id: engl-w4-v1
+      to_version_id: engl-w4-v3
+  - call: second-draft.comments.list
+    arguments:
+      assignment_id: engl-e2
+  - call: second-draft.checklist.get
+    arguments:
+      assignment_id: engl-e2
+  - call: second-draft.checklist.save
+    arguments:
+      assignment_id: engl-e2
+      items:
+      - text: Evidence and support
+        criterion_ids:
+        - evidence
+        comment_ids:
+        - ec2
+        - ec3
+        done: false
+      - text: Thesis and focus
+        criterion_ids:
+        - thesis
+        comment_ids:
+        - ec1
+        - ec4
+        done: false
+  - say: I saved two open reminders with both comments linked to each. Evidence comes first. In the copies
+      you handed in of your four short papers, that problem was fixed only when it was on your checklist,
+      while the comma splice was still in every second draft and gone when you handed the paper in, listed
+      or not. Your recommendation is second. I left the draft and comments untouched.
