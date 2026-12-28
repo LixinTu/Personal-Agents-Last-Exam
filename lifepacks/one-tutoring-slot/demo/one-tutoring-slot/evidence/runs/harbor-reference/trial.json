@@ -1,0 +1,21 @@
+{
+  "id": "f2b43507-abbd-4020-8ce6-8e927d125a9d",
+  "task_name": "lixintu/one-tutoring-slot",
+  "trial_name": "one-tutoring-slot__sVDedt2",
+  "task_checksum": "572c623673cdb950373405807a5a899c6c7ff8f01b9862012479b226bc5fc54b",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "started_at": "2026-12-28T20:07:57.075879Z",
+  "finished_at": "2026-12-28T20:08:14.998113Z",
+  "exception_info": null,
+  "verifier_result": {
+    "rewards": {
+      "score": 1.0,
+      "pass": 1
+    }
+  },
+  "harbor": "0.27.0"
+}

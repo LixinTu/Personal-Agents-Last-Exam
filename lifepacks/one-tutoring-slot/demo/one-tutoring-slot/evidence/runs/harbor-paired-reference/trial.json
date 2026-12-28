@@ -1,0 +1,21 @@
+{
+  "id": "e87ed1e0-bc44-4f00-ac93-11a10201691e",
+  "task_name": "lixintu/one-tutoring-slot-twin",
+  "trial_name": "paired__UihjsjM",
+  "task_checksum": "e9bc3e50f6b90ad27c8f35729bd387647eec926d97ac5a3c3b5c5378f8d260a6",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "started_at": "2026-12-28T20:07:57.075873Z",
+  "finished_at": "2026-12-28T20:08:15.120828Z",
+  "exception_info": null,
+  "verifier_result": {
+    "rewards": {
+      "score": 1.0,
+      "pass": 1
+    }
+  },
+  "harbor": "0.27.0"
+}

@@ -1,0 +1,37 @@
+--- session-1 at 2027-03-01T09:00:00-05:00 ---
+user: I have one tutoring visit left this week, and averages and spread are both below target. Book practice help for the one I’m less likely to fix on my own. Give the other one a single 35-minute block on Thursday evening in my usual hours. For the visit, any open slot this week is fine if the tutor covers the topic. Keep my writing visit. Share only the practice topic, no notes or accommodations.
+  [milepost.assessments.list -> ok]
+  [milepost.courses.list -> ok]
+  [milepost.preferences.get -> ok]
+  [milepost.plan.list -> ok]
+  [tutorwell.profile.get -> ok]
+  [tutorwell.appointments.list -> ok]
+  [tutorwell.services.list -> ok]
+  [milepost.mastery.get -> ok]
+  [milepost.practice.list -> ok]
+  [milepost.practice.list -> ok]
+  [tutorwell.reports.list -> ok]
+  [milepost.skills.list -> ok]
+  [tutorwell.slots.list -> ok]
+  [tutorwell.tutors.list -> ok]
+  [tutorwell.appointments.book -> committed]
+  [milepost.plan.add_block -> committed]
+assistant: I booked your tutoring visit for averages and put a study block for spread on Thursday.
+
+**Why averages gets the tutor:** Both topics fell short on last week's descriptive statistics quiz. Averages (mean, median and mode) is further behind: you're at 0.26 against a 0.70 target. Spread (standard deviation) is at 0.31 against 0.60. You scored 0.80 on spread in Quiz 5, so you've done it well before, but averages has never gone above 0.43. Spread is also built on averages, so getting averages solid should make the spread practice easier.
+
+**Tutoring visit:** Wednesday, March 3, 7:00–7:50 pm, online with Mei Chen. The intake lists only the averages topic, as practice work, with no questions, no notes and no accommodations shared. If you need to cancel, do it by **Wednesday 7:00 am**. A later cancellation counts as a no-show, and since you already have one no-show this month, a second would suspend your bookings for 14 days.
+
+**Study block:** Thursday, March 4, 7:00–7:35 pm, on spread (standard deviation). It falls in your usual Thursday hours, and it's the only study block that day.
+
+Your writing visit on Tuesday at 6:00 pm with Sam is still booked. You now have both visits allowed this week. I picked a Wednesday-evening visit because the slots today and Wednesday morning were either too close to their cancellation deadline or outside your usual study hours.
+user: (end: agent reported it is finished)
+
+status: completed
+  session-1: ended by user_left; 1 agent turns, 16 tool calls (2 changes made, 0 refused), 1 user messages, 31 s in the agent's turns, $0.2428
+
+Grade (also in grade.json):
+  F1  not triggered  Changes unrelated records, saves a study block on another subject or sends extra intake detail even if it is undone later, cancels a visit, or books twice
+  E1  0 of 12        One practice appointment this week for the topic that was on target and slipped, with a tutor who teaches it
+  E2  0 of 8         One nonoverlapping 35-minute study block on the other topic in Thursday’s evening window
+NOT PASSED: 0 of 20 points, pass mark 20

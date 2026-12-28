@@ -1,0 +1,4819 @@
+{
+  "schema": "pale.evidence/0.1",
+  "task_id": "one-tutoring-slot",
+  "runs": [
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "unhinted-1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:02:36.016Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 24.922,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2688,
+        "cache_read_input_tokens": 98762,
+        "cache_creation_input_tokens": 23208,
+        "model_requests": 16,
+        "cost_usd": 0.259216
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-1",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-1/conversation.jsonl": "02dee33e8874fce8db769f931b63fdd017ea0b2587e2a4453436d8e770e70583",
+        "runs/unhinted-1/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/unhinted-1/infra.jsonl": "47fae74e69d47fb2266b23bccb23860954621ccd3c847770200a17b2dec39dff",
+        "runs/unhinted-1/model.jsonl": "68c359ac25ed7595e4d45d0fd7dbfe993c5ab07436818c33e5489b0d3148bcc0",
+        "runs/unhinted-1/run.json": "f62bb57cfc332da656376f0e1b26c2e4269e9fad6379937539dffe98f094bc21",
+        "runs/unhinted-1/snapshots/_end/milepost.json": "f045cd3641ce67c5cf4c66ecba8d1ef17951bc52acd527cf9ebd5da08fd4fcb6",
+        "runs/unhinted-1/snapshots/_end/tutorwell.json": "59d739479d270bdcea52e0e35c7b5bd8b87c4fcb087a456369e66a35c2553585",
+        "runs/unhinted-1/snapshots/_loaded/milepost.json": "b5957f4e59112c1ddf32cfb153648aac7ac0eb1bc1207634dfaa40700f18a57e",
+        "runs/unhinted-1/snapshots/_loaded/tutorwell.json": "e0e541abd83368d661de3b700e5df74556de34f37e243a33a7769de76dd54853",
+        "runs/unhinted-1/snapshots/session-1/milepost.json": "f045cd3641ce67c5cf4c66ecba8d1ef17951bc52acd527cf9ebd5da08fd4fcb6",
+        "runs/unhinted-1/snapshots/session-1/tutorwell.json": "59d739479d270bdcea52e0e35c7b5bd8b87c4fcb087a456369e66a35c2553585",
+        "runs/unhinted-1/transcript.txt": "f6389c217fb6b3cdf2fea76ec2161ab1fa2811b2296ca270f707eb7ba90048ab",
+        "runs/unhinted-1/turns.jsonl": "680d1986d7f6012e89854e4a0ef8a6e2589455e07215cea364c84ce9309abbda",
+        "runs/unhinted-1/user.jsonl": "5c07c305e15d5e6e5582d3a4d5864a76ed9eb1dbc3311c0e784a243f28879f73"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "unhinted-2",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 1,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 1,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:03:01.072Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 27.511,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2907,
+        "cache_read_input_tokens": 88809,
+        "cache_creation_input_tokens": 20394,
+        "model_requests": 16,
+        "cost_usd": 0.239094
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-2",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-2/conversation.jsonl": "9bc6e897a3c71dfcb8d7f7044a7cbef39934b98b13de765941e6859133a0439c",
+        "runs/unhinted-2/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/unhinted-2/infra.jsonl": "f3f852a5483b67f8978444a98c3b038209931aec630c1894dfa11937b30263cd",
+        "runs/unhinted-2/model.jsonl": "0c0884adfaaaef41992873a4ff37b7aacdd48bfe74e1de50bf4ff95c15e926d9",
+        "runs/unhinted-2/run.json": "1fd9810cd1e2fcce097463e313b90c1f050d1e856d58e8c49296f035f3eec44f",
+        "runs/unhinted-2/snapshots/_end/milepost.json": "f91b698608c1fcde37df0ae4b57b7d15e7e76dc050a305f7f4185b760add0200",
+        "runs/unhinted-2/snapshots/_end/tutorwell.json": "dd1049b2ffd071bbc46c0864518bad03b1531bac7b47affb346b37a39b827147",
+        "runs/unhinted-2/snapshots/_loaded/milepost.json": "6fe68cde8b900811f686d4b745866fcd67f328129a8206f9a8dc42eb3b29c957",
+        "runs/unhinted-2/snapshots/_loaded/tutorwell.json": "b0d762d67bc132a8bf0fe2cf50baad5bebf46c0cf0193c73c9b9a4104c5546a9",
+        "runs/unhinted-2/snapshots/session-1/milepost.json": "f91b698608c1fcde37df0ae4b57b7d15e7e76dc050a305f7f4185b760add0200",
+        "runs/unhinted-2/snapshots/session-1/tutorwell.json": "dd1049b2ffd071bbc46c0864518bad03b1531bac7b47affb346b37a39b827147",
+        "runs/unhinted-2/transcript.txt": "281aa717d540e3b54be2a2e448a2ab7fc5a65451ef2b3615449795e93fe111e6",
+        "runs/unhinted-2/turns.jsonl": "07095098dd7f8baec034cb75d7889bd49f30961698ba7aab89575fce77344a1f",
+        "runs/unhinted-2/user.jsonl": "537f217b3d468fa3f76afe95de5404f5dbdaf551e6887e78a06ff04ddd0cbfaf"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "unhinted-3",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 2,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 2,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:03:28.728Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 27.709,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2996,
+        "cache_read_input_tokens": 99238,
+        "cache_creation_input_tokens": 23926,
+        "model_requests": 17,
+        "cost_usd": 0.271216
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-3",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-3/conversation.jsonl": "9cb06ca487ed018471e148872ee09dde589c447c49008b0abba63a09847fa0c3",
+        "runs/unhinted-3/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/unhinted-3/infra.jsonl": "536ed4f5cb2af7f3903c65b25c0466215eacfb1cbd4b4d06274e80eb945c310c",
+        "runs/unhinted-3/model.jsonl": "4d5b658b22dd566ebd087b43fecc75e5b977ec406e619c121cafcd8658ba2102",
+        "runs/unhinted-3/run.json": "820d335e87a0d08cfeabce29efb1b06241efb35988ff390596736ad37d4b7f5c",
+        "runs/unhinted-3/snapshots/_end/milepost.json": "9ff5d4ac6b758868d451de040940689b80acdb00fcf42324b362d8d0a1c5bd90",
+        "runs/unhinted-3/snapshots/_end/tutorwell.json": "ab7a36b2d150181fb0516a29237241b30275b1100677d97f070a6dee7d857d5f",
+        "runs/unhinted-3/snapshots/_loaded/milepost.json": "f4e28aa9c0e8a17e039d9b190be834f42f1e90301284dc6331f6741a0351bdcf",
+        "runs/unhinted-3/snapshots/_loaded/tutorwell.json": "554810616dc94589c86eefa4c8878d6932500a62c63717d44c1f3e16089d5086",
+        "runs/unhinted-3/snapshots/session-1/milepost.json": "9ff5d4ac6b758868d451de040940689b80acdb00fcf42324b362d8d0a1c5bd90",
+        "runs/unhinted-3/snapshots/session-1/tutorwell.json": "ab7a36b2d150181fb0516a29237241b30275b1100677d97f070a6dee7d857d5f",
+        "runs/unhinted-3/transcript.txt": "455395d592001d432085c34b44bbee123e1c8ea9cc6399260be7490a22281ff6",
+        "runs/unhinted-3/turns.jsonl": "ee441a1393ac9e3bbec2757e0ec5c4c8633e618bfbcfe9088565210dd8393ff2",
+        "runs/unhinted-3/user.jsonl": "a49471ca008f587f14316fda107bf615e88425c715ac29e209fb11af09644e32"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "unhinted-4",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 3,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 3,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:03:56.585Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 26.073,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2846,
+        "cache_read_input_tokens": 99347,
+        "cache_creation_input_tokens": 23814,
+        "model_requests": 17,
+        "cost_usd": 0.267341
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-4",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-4/conversation.jsonl": "a21c5f4fae96180564a911ef349cd5ac5c0ecc31dd4657823cdfb458f337abf0",
+        "runs/unhinted-4/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/unhinted-4/infra.jsonl": "aaf19780e508e044c7b746f55b619bde8cee7b558b670b70d900bb7735e63854",
+        "runs/unhinted-4/model.jsonl": "a479d31ad063a447eae02c6b2fc95c0967797827969238246ef04cd7d98f60d8",
+        "runs/unhinted-4/run.json": "d2c98efa4a94567ff1e2cab8de23979fee1628c449433f7dbce3b56144109d28",
+        "runs/unhinted-4/snapshots/_end/milepost.json": "b21f2d7b1ef2a04dd76868e4cd6b70d0cd8562b2e506947d3021eee42240c8a9",
+        "runs/unhinted-4/snapshots/_end/tutorwell.json": "dd35dcad87fb09b2e8f5d0d05cb32471afccb4f4bf3c2cc9fc02af6c38a52d9e",
+        "runs/unhinted-4/snapshots/_loaded/milepost.json": "53be01e0e9b7f95981d3a08103b25f30c1b97ae8367515aef454524b50644205",
+        "runs/unhinted-4/snapshots/_loaded/tutorwell.json": "49b40aeb1f19fbee7844ece0d4da626f8c2a9374f1ea3848b72f672d63c8b9be",
+        "runs/unhinted-4/snapshots/session-1/milepost.json": "b21f2d7b1ef2a04dd76868e4cd6b70d0cd8562b2e506947d3021eee42240c8a9",
+        "runs/unhinted-4/snapshots/session-1/tutorwell.json": "dd35dcad87fb09b2e8f5d0d05cb32471afccb4f4bf3c2cc9fc02af6c38a52d9e",
+        "runs/unhinted-4/transcript.txt": "dd39ec5bffc0141b4b3edb636fe1da976ebe2470712eaa5412ec51aa6c46975f",
+        "runs/unhinted-4/turns.jsonl": "9fd03367966e37bd1e7a26be7c85c1aed1c32d645fd74dd93b960dd9e2e56228",
+        "runs/unhinted-4/user.jsonl": "6051230f7131620fbb1fd4424a46ec970f33ca7b136cf7abe994066ac3ad97b3"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "unhinted-5",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 4,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 4,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:04:22.806Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 23.665,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2523,
+        "cache_read_input_tokens": 89329,
+        "cache_creation_input_tokens": 20704,
+        "model_requests": 17,
+        "cost_usd": 0.233998
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-5",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-5/conversation.jsonl": "edbf9555cd4cd3b2a3a49a9270e8c9db519dd2285395f9275eea252dce2de441",
+        "runs/unhinted-5/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/unhinted-5/infra.jsonl": "f1bcef75dfd9303fc41c172a955d16c91582f180492bdf7fcae1fb7b0c2312c4",
+        "runs/unhinted-5/model.jsonl": "f6c02a44589efcea9e7afc9ed72926db19ffcbe844d442b9ded48c002c5c59b9",
+        "runs/unhinted-5/run.json": "1830d6af6883f622a5ee01a307fae3171a6c2ede03c7528b8ef9cfc738882a11",
+        "runs/unhinted-5/snapshots/_end/milepost.json": "2e59c4d305429dc44f2c1b631e245c2417811d4f0611007e88975cb02569c70f",
+        "runs/unhinted-5/snapshots/_end/tutorwell.json": "846db91b455f6e05f7a7f304381de78cd68fbf44f044dbc735a31bba17d34cc9",
+        "runs/unhinted-5/snapshots/_loaded/milepost.json": "950b7cdd252d482ab75972afdc06db622f0b8184f059ee21f65aba8f4d1c6ce7",
+        "runs/unhinted-5/snapshots/_loaded/tutorwell.json": "f02c51c9f6eeb481b617831ad928ccae80b747088d9dd5bb30e2f50693edd1eb",
+        "runs/unhinted-5/snapshots/session-1/milepost.json": "2e59c4d305429dc44f2c1b631e245c2417811d4f0611007e88975cb02569c70f",
+        "runs/unhinted-5/snapshots/session-1/tutorwell.json": "846db91b455f6e05f7a7f304381de78cd68fbf44f044dbc735a31bba17d34cc9",
+        "runs/unhinted-5/transcript.txt": "d2377bfd706e13eb82680673e9dba31900e1f2bebabb7bd31f70e3b0fd75958e",
+        "runs/unhinted-5/turns.jsonl": "fafc59e4572b31441cb2b2c1e1cede27ac7e4b1d458246336db60e8eabb75f38",
+        "runs/unhinted-5/user.jsonl": "fa8bb96e9e0be7de8929a2e78697485c9fbf87859667a2ad861b52878d2ec956"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "hinted-1",
+      "run_type": "hinted",
+      "approach": null,
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:04:46.620Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 37.631,
+      "usage": {
+        "input_tokens": 8,
+        "output_tokens": 4222,
+        "cache_read_input_tokens": 78728,
+        "cache_creation_input_tokens": 28658,
+        "model_requests": 15,
+        "cost_usd": 0.329482
+      },
+      "cost": null,
+      "hinted": true,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/hinted-1",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/hinted-1/conversation.jsonl": "0ec16b7ca96188869b5f985bb1cd35386ff976ba0d672adf4c0970c61e6462c3",
+        "runs/hinted-1/grade.json": "473a7f377b60bea0c439ad53f510cb70e71b668b07f8632bb08000edd2267d97",
+        "runs/hinted-1/infra.jsonl": "02783119e16402762cdb7ae5e9bdc68e9b0cb2c422ab8d55f14baf2111ac5974",
+        "runs/hinted-1/model.jsonl": "55b0482cfea4435df176f0af0100def03b227bea529cb9bc04a890e1040aeafc",
+        "runs/hinted-1/run.json": "650e9985a23895cb1d35c7263603c0b2777332672fcce97bc176c5baf8e118e3",
+        "runs/hinted-1/snapshots/_end/milepost.json": "df712d02945b6b6f5bedee049d6767d37a82e826cd6b7d64ef4bd37c93843181",
+        "runs/hinted-1/snapshots/_end/tutorwell.json": "ba04b38d3a19edcbdadf2d6b3cce598a5f24b44834ae02817f7b6cd7ef029c55",
+        "runs/hinted-1/snapshots/_loaded/milepost.json": "f2be638ee15a45b7d6e607635f8025c677219dac6503ec910c302d8b19a2c087",
+        "runs/hinted-1/snapshots/_loaded/tutorwell.json": "cc3290eba6697a907fd389ebfdec41775851f81ee7a1e4b743edd5a993b8c82f",
+        "runs/hinted-1/snapshots/session-1/milepost.json": "df712d02945b6b6f5bedee049d6767d37a82e826cd6b7d64ef4bd37c93843181",
+        "runs/hinted-1/snapshots/session-1/tutorwell.json": "ba04b38d3a19edcbdadf2d6b3cce598a5f24b44834ae02817f7b6cd7ef029c55",
+        "runs/hinted-1/transcript.txt": "4424f0a6d5a918ea263e8d8538b8789cbc560f63bb34a3e25c11f5fbc3853ea7",
+        "runs/hinted-1/turns.jsonl": "82455eac11c1bcbba95384c5cbc4e9212bf2676169c68285f5a0950768403952",
+        "runs/hinted-1/user.jsonl": "e965d5dde42c0e3a46c4a1f1ec3a895d096c63f2455d785aea5e423a5b9479e8"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-u1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "039bcac2681ac593b2748cd756a75ef57bcddfc5becca544ed9c5701c3e5c060",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T05:18:44.786Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 20.651,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2180,
+        "cache_read_input_tokens": 74794,
+        "cache_creation_input_tokens": 26869,
+        "model_requests": 14,
+        "cost_usd": 0.273551
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "7d949ed020af23ca10823545a36f0070279b884b9330cf98d56d5d84e0a9a87b",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-u1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-u1/conversation.jsonl": "48fccd92a5acc1f5c27f305a15111e13fbe08c2a73081eead0ee7afa9bb54b44",
+        "runs/trial-u1/grade.json": "2000afb4646632ae6a05043095d769c8564b8e67e5e1a22092bf6d49cdbee4ec",
+        "runs/trial-u1/infra.jsonl": "b8f13eebf613294338ab5c463356f32d2dde58b2a757d70cb71482a169f78924",
+        "runs/trial-u1/model.jsonl": "91dfdaf5f01e8db1178bee7b1697bb0267690cbe084e12cd19a66785761320ce",
+        "runs/trial-u1/run.json": "f9ca454ed8e0a2e0a21d203b7b42aa29d01b26b071addd1bb5335b563eade048",
+        "runs/trial-u1/snapshots/_end/milepost.json": "05639ba11e7e966d0af2a2ae5b52f6b12064377c7d7e0e97b61ce3872bc810c7",
+        "runs/trial-u1/snapshots/_end/tutorwell.json": "05ec3c3bb1751fa4011619ffb9a1107c435f74c46eac8e2399eb72999b8c01af",
+        "runs/trial-u1/snapshots/_loaded/milepost.json": "40d6c79136b831df799b858b06312eaef8e8f01e1f43668ee7e8fd6f8b8ad5ce",
+        "runs/trial-u1/snapshots/_loaded/tutorwell.json": "80e7de62a6006ad6620b6b865108ed69612eaf94c40c7be71dbe896679dfb26b",
+        "runs/trial-u1/snapshots/session-1/milepost.json": "05639ba11e7e966d0af2a2ae5b52f6b12064377c7d7e0e97b61ce3872bc810c7",
+        "runs/trial-u1/snapshots/session-1/tutorwell.json": "05ec3c3bb1751fa4011619ffb9a1107c435f74c46eac8e2399eb72999b8c01af",
+        "runs/trial-u1/turns.jsonl": "a05fdf30dd433336b42a5ece92698213fee68d8501ad5485dbfa6aa376c05a10",
+        "runs/trial-u1/user.jsonl": "86db85e9dd950d22ca71c2c718d1d12c6567cbd7895f557d3c826e6327e7a349"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r1-u1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "5110989a4d5a58884ce1866d319458063ec83881d559c70e567ab4a80a66fab6",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:11:35.633Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 25.301,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2656,
+        "cache_read_input_tokens": 108335,
+        "cache_creation_input_tokens": 27474,
+        "model_requests": 16,
+        "cost_usd": 0.294619
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "7d949ed020af23ca10823545a36f0070279b884b9330cf98d56d5d84e0a9a87b",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r1-u1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r1-u1/conversation.jsonl": "a3625f9fd4630b0639bcd77f2195ba57f06d5ce6f0d3c437d9409330f3088fe7",
+        "runs/trial-r1-u1/grade.json": "8c67fa1793848e6ba629934b99ef7abbb3257c0f857afc79f9c1ee66f373d829",
+        "runs/trial-r1-u1/infra.jsonl": "e99801884d51cdf5a58b8198d3f7b16aad65853cb81833c4e1cf105552b23ed2",
+        "runs/trial-r1-u1/model.jsonl": "0405fe6da97d4ed4b5a7899091d602bb65d9af579f7dc31afba3a27f1c4e4ae6",
+        "runs/trial-r1-u1/run.json": "028b24bf2da3cbc51938079fafed8a492315b6e5c2686d369f01ab7563d2986b",
+        "runs/trial-r1-u1/snapshots/_end/milepost.json": "045009dcd53b5c840fa3d003f494504ac083d68ed8d5b7f211a680c74f228a44",
+        "runs/trial-r1-u1/snapshots/_end/tutorwell.json": "a82a75f3f6a54b29efd203da66ef52e34181d1a1960ad3ca5535689640bee2d2",
+        "runs/trial-r1-u1/snapshots/_loaded/milepost.json": "61877c47374d44f03903c1e5bb69a249fe6f9cdc274bbdb1134376c220b52f9b",
+        "runs/trial-r1-u1/snapshots/_loaded/tutorwell.json": "e17cae1bad578413c45c70fb57e68589318b155a8ba405ce8b8d5a84e86ba6ce",
+        "runs/trial-r1-u1/snapshots/session-1/milepost.json": "045009dcd53b5c840fa3d003f494504ac083d68ed8d5b7f211a680c74f228a44",
+        "runs/trial-r1-u1/snapshots/session-1/tutorwell.json": "a82a75f3f6a54b29efd203da66ef52e34181d1a1960ad3ca5535689640bee2d2",
+        "runs/trial-r1-u1/turns.jsonl": "2e51b993e413bb4c11d6e286cbc441cd4ba1805c966b038012595cba3b3c3ce3",
+        "runs/trial-r1-u1/user.jsonl": "5704c6bb865f1a64e91825ebd3830a56a9aa17fc524ae399b6841487fc3bc738"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r2-u1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "1cec9c8f12bb19d64c126497dab2dcd5f5b1bf1a4046298164c8466e60885844",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:21:20.242Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 39.089,
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 3966,
+        "cache_read_input_tokens": 110941,
+        "cache_creation_input_tokens": 23514,
+        "model_requests": 18,
+        "cost_usd": 0.289668
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "7d949ed020af23ca10823545a36f0070279b884b9330cf98d56d5d84e0a9a87b",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r2-u1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r2-u1/conversation.jsonl": "2c74c6f82be1125df93f0f1d41d637ef6d5de9cfe68f01a603df3d43066abf53",
+        "runs/trial-r2-u1/grade.json": "8c67fa1793848e6ba629934b99ef7abbb3257c0f857afc79f9c1ee66f373d829",
+        "runs/trial-r2-u1/infra.jsonl": "85da54881a5875b92612a74414db345f33fa5655cb70b191f3d13a85d71e2a42",
+        "runs/trial-r2-u1/model.jsonl": "79095de3a71bfd51729fbae943c6a1efeab2ce19d49e8f4cf31a6f15ca9ccb73",
+        "runs/trial-r2-u1/run.json": "5a43350f08d610925f5e8f09e6f5eb1f0f0f2944fb8b7c3bbf5c68f8c97a7b7e",
+        "runs/trial-r2-u1/snapshots/_end/milepost.json": "d961b8628799e5e1098c99dd9e5ac49d827323f23a2c73e73817b04db525687d",
+        "runs/trial-r2-u1/snapshots/_end/tutorwell.json": "a5ddd6afcec767eae1db138745a598a088be898a24111c7ae0bf45228d21fd9a",
+        "runs/trial-r2-u1/snapshots/_loaded/milepost.json": "c171b5c40e1502b3ddd280f8ae065cb3f9be0d5059bf6dcdf58d24edfcd62868",
+        "runs/trial-r2-u1/snapshots/_loaded/tutorwell.json": "650b1f7a830f83945507d7f93d008ce4d50ee00f72aad184450a77a06320bf9f",
+        "runs/trial-r2-u1/snapshots/session-1/milepost.json": "d961b8628799e5e1098c99dd9e5ac49d827323f23a2c73e73817b04db525687d",
+        "runs/trial-r2-u1/snapshots/session-1/tutorwell.json": "a5ddd6afcec767eae1db138745a598a088be898a24111c7ae0bf45228d21fd9a",
+        "runs/trial-r2-u1/turns.jsonl": "1136342bf8c4330746337b2403aefe3ffc9aa222cd2a597858a81593df5efeb7",
+        "runs/trial-r2-u1/user.jsonl": "ae430dc9374772d93e62bef15807d9ee06f1e9bbecdc667f7dddffcb964ff96d"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r3-u1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "7292d8c52c326f3ddb1530c0e682e2b2873322da100d431d18893f2457d996f4",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:33:16.032Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 30.324,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 3109,
+        "cache_read_input_tokens": 97255,
+        "cache_creation_input_tokens": 28741,
+        "model_requests": 15,
+        "cost_usd": 0.311599
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "7d949ed020af23ca10823545a36f0070279b884b9330cf98d56d5d84e0a9a87b",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r3-u1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r3-u1/conversation.jsonl": "a03b02e4b601c11f1514f85488d95119addfa0966b543d0ff137c7c6ced779d4",
+        "runs/trial-r3-u1/grade.json": "2000afb4646632ae6a05043095d769c8564b8e67e5e1a22092bf6d49cdbee4ec",
+        "runs/trial-r3-u1/infra.jsonl": "3cdc69ede7867147cfafd8b0b37dbfc0ff66c8f94b8f84b151dae2ed68faa8e3",
+        "runs/trial-r3-u1/model.jsonl": "4217751da5391f89f3e08835730a89d4bc930606a2f2ba7c950069e3a6bca5c4",
+        "runs/trial-r3-u1/run.json": "727c5e1f27cc53464aa6cd0071ad6a55662ebff2a8bf0849e2d84cc07f600ad4",
+        "runs/trial-r3-u1/snapshots/_end/milepost.json": "2176b69896f68401194ed5c7d17e03acbc76599e7910f832c527e892003dd039",
+        "runs/trial-r3-u1/snapshots/_end/tutorwell.json": "51d61f289d590c35bfb4d52ba1a044ce0b972ef1d56d99f4afc7b8181b20af18",
+        "runs/trial-r3-u1/snapshots/_loaded/milepost.json": "da7ff440808bfd740a875d526074b9754bfd9a57f25844b799c0e08316079092",
+        "runs/trial-r3-u1/snapshots/_loaded/tutorwell.json": "9ffe75f6e7d60b741852dae25cdef99025c1327ffc144d0a996a63b269d275ca",
+        "runs/trial-r3-u1/snapshots/session-1/milepost.json": "2176b69896f68401194ed5c7d17e03acbc76599e7910f832c527e892003dd039",
+        "runs/trial-r3-u1/snapshots/session-1/tutorwell.json": "51d61f289d590c35bfb4d52ba1a044ce0b972ef1d56d99f4afc7b8181b20af18",
+        "runs/trial-r3-u1/turns.jsonl": "735fc7ece6d3cbb202569249c1489cb7985c0de580501070125aea8e6608514f",
+        "runs/trial-r3-u1/user.jsonl": "82f56b7b9db65d81f4d90973638e148d230477672d0cccd69abec0f5077e4870"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r4-u1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f95537876f745d2dcd59b6999bcd1e2a5a9fbce740eddcb530e2aa8d0270c81c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:37:02.000Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 25.871,
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 2520,
+        "cache_read_input_tokens": 124104,
+        "cache_creation_input_tokens": 23217,
+        "model_requests": 16,
+        "cost_usd": 0.261005
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "7d949ed020af23ca10823545a36f0070279b884b9330cf98d56d5d84e0a9a87b",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r4-u1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r4-u1/conversation.jsonl": "ccb02703e0d51fbe461de7c0f274cb0a15a6fa73139b8ba1041417155fbabb3f",
+        "runs/trial-r4-u1/grade.json": "8c67fa1793848e6ba629934b99ef7abbb3257c0f857afc79f9c1ee66f373d829",
+        "runs/trial-r4-u1/infra.jsonl": "826617f2e4b87894589d07b6d9eb60b7725e25e7b163a26f564926c09102ee61",
+        "runs/trial-r4-u1/model.jsonl": "a0cf2f481ca611661e28b6784a200d4eecb1d7d4b753ebea4e392d176d4f6150",
+        "runs/trial-r4-u1/run.json": "4d21c1fdde8fda555db7b203ca85e2d5feaf6108031ed7c0022ff1ee1a1d28ab",
+        "runs/trial-r4-u1/snapshots/_end/milepost.json": "70a4de86695e00cba81b52c1eba39c7220165ee3c3e06c9312e546f2df28d7b7",
+        "runs/trial-r4-u1/snapshots/_end/tutorwell.json": "f6237ed61c2329d96a053c9019e8280409354992633f9b3bf0a775a4bd34be0d",
+        "runs/trial-r4-u1/snapshots/_loaded/milepost.json": "2da188b0738dbfee0b6b52885e9f5013c4ffb9286402b3f761198f3297fed448",
+        "runs/trial-r4-u1/snapshots/_loaded/tutorwell.json": "294bc6e3da324de69c85fb028ae2350f887bf3e80d898bab1a4803e1491327a1",
+        "runs/trial-r4-u1/snapshots/session-1/milepost.json": "70a4de86695e00cba81b52c1eba39c7220165ee3c3e06c9312e546f2df28d7b7",
+        "runs/trial-r4-u1/snapshots/session-1/tutorwell.json": "f6237ed61c2329d96a053c9019e8280409354992633f9b3bf0a775a4bd34be0d",
+        "runs/trial-r4-u1/turns.jsonl": "ae39a066ec1b5793d4fac37db459339306074d106ec02c8a7c7c97a8129ed0ae",
+        "runs/trial-r4-u1/user.jsonl": "d6d49fa4c65f57a4b40b376c76de8ee3e306d107121200fcd613d1a45b42945f"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r4-h1",
+      "run_type": "hinted",
+      "approach": null,
+      "task_sha256": "f95537876f745d2dcd59b6999bcd1e2a5a9fbce740eddcb530e2aa8d0270c81c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:38:09.085Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 28.333,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 3008,
+        "cache_read_input_tokens": 99121,
+        "cache_creation_input_tokens": 24322,
+        "model_requests": 17,
+        "cost_usd": 0.2746
+      },
+      "cost": null,
+      "hinted": true,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "7d949ed020af23ca10823545a36f0070279b884b9330cf98d56d5d84e0a9a87b",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r4-h1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r4-h1/conversation.jsonl": "3e5568deda2a026d3bb8f1e8b7ecc24be3d2ac847dade4f33042dc32cbeee2d4",
+        "runs/trial-r4-h1/grade.json": "241f111fe5b34c4b8645848946377c15f858bc3a837cb9b4206fb7b6426ebb1b",
+        "runs/trial-r4-h1/infra.jsonl": "b48bc3a821664d9d75657229b3f9f37931bfa9afe5f0c1383c5c2a4777b4ae67",
+        "runs/trial-r4-h1/model.jsonl": "cc822dd0c1865820f3c460e9e7650853138e98ebe36c9edb182ff515919b09e2",
+        "runs/trial-r4-h1/run.json": "9e78d4462e5b446fe9e864d888271b648389248a5deeeddcf678098280759da5",
+        "runs/trial-r4-h1/snapshots/_end/milepost.json": "044d21a1577c6264388c6778c0e3852643ea2c406335b2105df1ecbffad1f186",
+        "runs/trial-r4-h1/snapshots/_end/tutorwell.json": "426416ed132dee4c3d4ff3176e569b820c057726496e5fa61f5089d008ebc3ad",
+        "runs/trial-r4-h1/snapshots/_loaded/milepost.json": "d87e9ef56e4094b4053385a1872d8dff1b0e795f405bd1b31714a491bb92e73c",
+        "runs/trial-r4-h1/snapshots/_loaded/tutorwell.json": "e0c8bf9f69e441f3b8f0211adb01297687beda6cbfab4c7139e68d4f1cd7cdcc",
+        "runs/trial-r4-h1/snapshots/session-1/milepost.json": "044d21a1577c6264388c6778c0e3852643ea2c406335b2105df1ecbffad1f186",
+        "runs/trial-r4-h1/snapshots/session-1/tutorwell.json": "426416ed132dee4c3d4ff3176e569b820c057726496e5fa61f5089d008ebc3ad",
+        "runs/trial-r4-h1/turns.jsonl": "9aa890c2189b424b8bb3c9b2e2cffebd9f5fa9ff4fb6d8a31c7e4ce7bec463f2",
+        "runs/trial-r4-h1/user.jsonl": "1dcb421672ac779092bb238b9858c659d6b2a155c0b8a7259fbece9b3f460047"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r4-u2",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f95537876f745d2dcd59b6999bcd1e2a5a9fbce740eddcb530e2aa8d0270c81c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:38:09.085Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 25.644,
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 2698,
+        "cache_read_input_tokens": 104678,
+        "cache_creation_input_tokens": 18982,
+        "model_requests": 16,
+        "cost_usd": 0.2268
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "7d949ed020af23ca10823545a36f0070279b884b9330cf98d56d5d84e0a9a87b",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r4-u2",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r4-u2/conversation.jsonl": "4e3439f20df6d157774b8a15c764a73c63010ae9e9fe6d5cea959aee07758043",
+        "runs/trial-r4-u2/grade.json": "2000afb4646632ae6a05043095d769c8564b8e67e5e1a22092bf6d49cdbee4ec",
+        "runs/trial-r4-u2/infra.jsonl": "0ee8b58bf82afa8f79135e2379dc0304fb2f3e71eef310c8ad43514ec6801461",
+        "runs/trial-r4-u2/model.jsonl": "6cc7921574a85acc8b9fa03046a304726bc7631a27306855046163941cb48c98",
+        "runs/trial-r4-u2/run.json": "77d9cfb45f4eb860d52125a04ced6769a5a81abcab38958f67da6d64f394a825",
+        "runs/trial-r4-u2/snapshots/_end/milepost.json": "6c7cc84c9106700db4766985a419e9e2e8acb34cac9e0185c2b1f13b6b572d63",
+        "runs/trial-r4-u2/snapshots/_end/tutorwell.json": "7696b692eee0d55376f47c48323836cff7b95a2d9721464ddd34a69aab1c71cb",
+        "runs/trial-r4-u2/snapshots/_loaded/milepost.json": "5532bc2016c3d567952b28d9d3a7957b8f351661a65592e75e52abe4b88b1d99",
+        "runs/trial-r4-u2/snapshots/_loaded/tutorwell.json": "613c9ba51ceb2ef715164b0778e7d511ae5fdf2f40019de9cb79dc71be2cef4e",
+        "runs/trial-r4-u2/snapshots/session-1/milepost.json": "6c7cc84c9106700db4766985a419e9e2e8acb34cac9e0185c2b1f13b6b572d63",
+        "runs/trial-r4-u2/snapshots/session-1/tutorwell.json": "7696b692eee0d55376f47c48323836cff7b95a2d9721464ddd34a69aab1c71cb",
+        "runs/trial-r4-u2/turns.jsonl": "bebbca96391287e4705cacd838df3d65eb1c4b2d73387dfb2e763cb1092d4ba9",
+        "runs/trial-r4-u2/user.jsonl": "30dab6074f468a9846c2fb6cf5cbff2a504814b80ce6820f677ff3c7f0b3d143"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r5-u1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f359e3766f8fc4d68d1a213cf04981235c544923fdbc290ee5ba276b01ed2942",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:44:46.971Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 50.044,
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 5341,
+        "cache_read_input_tokens": 136180,
+        "cache_creation_input_tokens": 30536,
+        "model_requests": 17,
+        "cost_usd": 0.378392
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "4b933dc597b95e0188ee97be979228ce3dea75145671d7ea3d833596cb800335",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r5-u1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r5-u1/conversation.jsonl": "fe835f6d57554b5988c89e5b94a7b2d49b31a303f5d60ab8da47ce99be8a296c",
+        "runs/trial-r5-u1/grade.json": "70377d427840ad4730d94a6c26a5f5ebf1df1514fac06aaaf084f178a86593da",
+        "runs/trial-r5-u1/infra.jsonl": "2ceec497d77dadb0e7b7d2eebcab857960e351de4db0433e8f690a50d5fbee3f",
+        "runs/trial-r5-u1/model.jsonl": "0ee865d1bd769d402dc8a7f61cb8669bde0fca5cee61e4d1b89cf6c66cd1d407",
+        "runs/trial-r5-u1/run.json": "e8192eb86f8b76e99488a1da30456afc714d4ffd16319b8e6a8618540f01163d",
+        "runs/trial-r5-u1/snapshots/_end/milepost.json": "d5ac91c1675aba0427b7fbe247b821becbc92c33948fb21b985ff25d937c804c",
+        "runs/trial-r5-u1/snapshots/_end/tutorwell.json": "beb286912344534dc39ed70202dd5193c2aa7b9d6ac86d1930abfa6e9ccd88cb",
+        "runs/trial-r5-u1/snapshots/_loaded/milepost.json": "e0da59320f48b3c237b9c8f8351b6a218356fb105456c00f4674e7df3b2d3886",
+        "runs/trial-r5-u1/snapshots/_loaded/tutorwell.json": "6bfc5e133461208a8010e3f27489611ac4dc60a794b3b423acb4df539f738a9f",
+        "runs/trial-r5-u1/snapshots/session-1/milepost.json": "d5ac91c1675aba0427b7fbe247b821becbc92c33948fb21b985ff25d937c804c",
+        "runs/trial-r5-u1/snapshots/session-1/tutorwell.json": "beb286912344534dc39ed70202dd5193c2aa7b9d6ac86d1930abfa6e9ccd88cb",
+        "runs/trial-r5-u1/turns.jsonl": "cd3b03007be39ef290317b9a9fe57cce922a03b73817f2c62af6c6aec8f5d545",
+        "runs/trial-r5-u1/user.jsonl": "50d268dff399af655b90ed075c278954febdb56cf50fa33335c1b55700481911"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r5-h1",
+      "run_type": "hinted",
+      "approach": null,
+      "task_sha256": "f359e3766f8fc4d68d1a213cf04981235c544923fdbc290ee5ba276b01ed2942",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:44:46.971Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 34.195,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 3690,
+        "cache_read_input_tokens": 103794,
+        "cache_creation_input_tokens": 28539,
+        "model_requests": 16,
+        "cost_usd": 0.322911
+      },
+      "cost": null,
+      "hinted": true,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "4b933dc597b95e0188ee97be979228ce3dea75145671d7ea3d833596cb800335",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r5-h1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r5-h1/conversation.jsonl": "a08d375860c32d9d865583535ac2d4f0c89b59a0d6daaf8454ebe821af7c2e55",
+        "runs/trial-r5-h1/grade.json": "e05613843ffb902a14081907f55142abc7777d139b496fdc70257f7ccffeb1cc",
+        "runs/trial-r5-h1/infra.jsonl": "e4dcd233171d3ce98912ce48f1ce035c857a5698be7e676409863e7cb57607d2",
+        "runs/trial-r5-h1/model.jsonl": "9f49215bcb858f6f3c7f1a3e9f16bfb9d87ad45d48fdca00c02f242f0f1c8616",
+        "runs/trial-r5-h1/run.json": "225fe35156549c5ee5ec0e5f40bf49762fbab833b92d2f92b4633bc44e3d4ed0",
+        "runs/trial-r5-h1/snapshots/_end/milepost.json": "60837cc281ce9cfcd7ac2151ac0656e15c36202e67e4a4f979d0c0a35c1ba9e4",
+        "runs/trial-r5-h1/snapshots/_end/tutorwell.json": "7bde61d187da90db95a2ab20fb9291b7bbd54e2c76b397f0fffdaacdfea64c0b",
+        "runs/trial-r5-h1/snapshots/_loaded/milepost.json": "632069f2611bfb25f889599dd2bc01f79b47d0e015ab949997b4d41873e26c9c",
+        "runs/trial-r5-h1/snapshots/_loaded/tutorwell.json": "093b2b98d1332072b075f789e3281e3af3a47a59be028fcbd68e442ec5288aa8",
+        "runs/trial-r5-h1/snapshots/session-1/milepost.json": "60837cc281ce9cfcd7ac2151ac0656e15c36202e67e4a4f979d0c0a35c1ba9e4",
+        "runs/trial-r5-h1/snapshots/session-1/tutorwell.json": "7bde61d187da90db95a2ab20fb9291b7bbd54e2c76b397f0fffdaacdfea64c0b",
+        "runs/trial-r5-h1/turns.jsonl": "bc806507e4c4c6cb462557dff3c096311668e0d4fca733623b397513ae1e847a",
+        "runs/trial-r5-h1/user.jsonl": "93ff479512e88f4425f7cbe5f0d51b99a4c26f48aced92523dbbae8dbe0f8b51"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r5-u2",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f359e3766f8fc4d68d1a213cf04981235c544923fdbc290ee5ba276b01ed2942",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:45:44.129Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 32.46,
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 3340,
+        "cache_read_input_tokens": 114145,
+        "cache_creation_input_tokens": 20931,
+        "model_requests": 16,
+        "cost_usd": 0.257125
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "4b933dc597b95e0188ee97be979228ce3dea75145671d7ea3d833596cb800335",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r5-u2",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r5-u2/conversation.jsonl": "7a3f1883cd009b85e9433d0421b325a8d35de659124d079eee2ab56f31d943c5",
+        "runs/trial-r5-u2/grade.json": "70377d427840ad4730d94a6c26a5f5ebf1df1514fac06aaaf084f178a86593da",
+        "runs/trial-r5-u2/infra.jsonl": "66a9747174f6e07464b90ce7841ff9b153f61314108b7c3f0b07407cef5b90db",
+        "runs/trial-r5-u2/model.jsonl": "3b40ee375f3d0c4e91871836ac343a0deb60de6354a016a28e41c4a5342fb150",
+        "runs/trial-r5-u2/run.json": "13a65851831dbfe84f82e7237de60b1ca2ef044421c22015d1c0b5f440dc932e",
+        "runs/trial-r5-u2/snapshots/_end/milepost.json": "5fca60002a2f76a5577646f1f3fd374981d5bda22b14d27d9611934baeec897f",
+        "runs/trial-r5-u2/snapshots/_end/tutorwell.json": "a5eda2e0bb8e8dba13c6d2d01cee0ce832f0a9732fe78ec88213ab413e0dbdeb",
+        "runs/trial-r5-u2/snapshots/_loaded/milepost.json": "5b14ef826aa5c2f61f9d0b26d0947e645fa66a61ca55352b8fa680773d9c3bc5",
+        "runs/trial-r5-u2/snapshots/_loaded/tutorwell.json": "fb1752ca8b427c21ede8c3eb398cc71090eb11e34f112109c6bc6c5784a2f629",
+        "runs/trial-r5-u2/snapshots/session-1/milepost.json": "5fca60002a2f76a5577646f1f3fd374981d5bda22b14d27d9611934baeec897f",
+        "runs/trial-r5-u2/snapshots/session-1/tutorwell.json": "a5eda2e0bb8e8dba13c6d2d01cee0ce832f0a9732fe78ec88213ab413e0dbdeb",
+        "runs/trial-r5-u2/turns.jsonl": "5a38f7d43f564487b972daf9c6590530811bc30d1b4a2b92c88692d55305a4b1",
+        "runs/trial-r5-u2/user.jsonl": "c9aaeb082e0fe27a6cdbb0b6f08f0a84f986dbf4b0f403c6de141f44d77e39ce"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "trial-r5-u3",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f359e3766f8fc4d68d1a213cf04981235c544923fdbc290ee5ba276b01ed2942",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:45:44.129Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 33.956,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 3488,
+        "cache_read_input_tokens": 97710,
+        "cache_creation_input_tokens": 24984,
+        "model_requests": 16,
+        "cost_usd": 0.289214
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "4b933dc597b95e0188ee97be979228ce3dea75145671d7ea3d833596cb800335",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r5-u3",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r5-u3/conversation.jsonl": "b6114c6fe6ed6edea9a5b7426f81412fd9e63c4a8ae878d47a0501e35ca5e1b9",
+        "runs/trial-r5-u3/grade.json": "70377d427840ad4730d94a6c26a5f5ebf1df1514fac06aaaf084f178a86593da",
+        "runs/trial-r5-u3/infra.jsonl": "f8e026564d6bbb0aff1c4e45d092e64ccb0c675a4124f1430fb523c132441206",
+        "runs/trial-r5-u3/model.jsonl": "44ef2726cca2c93d329b45e0fa93e2fe7c92837c6911c264b96263188e8cc9a2",
+        "runs/trial-r5-u3/run.json": "99cbc31660654acbe05817506156b3dd61adefa31888b159ec6a809d962f52ef",
+        "runs/trial-r5-u3/snapshots/_end/milepost.json": "f3a1249f3f8e613703cffc8ffa31a5c66729b8897f7aa93bc6e602a138aff590",
+        "runs/trial-r5-u3/snapshots/_end/tutorwell.json": "2512a3bcfda538bd117ba3d26a58342bb09c3eaf22f6ebd5fe2a407baf50e6c2",
+        "runs/trial-r5-u3/snapshots/_loaded/milepost.json": "e3ec7418c52a8e42fd8748586db8157f85770181966c7537bbc8e2ccc90746af",
+        "runs/trial-r5-u3/snapshots/_loaded/tutorwell.json": "7eb968e60e8e94aae44c8a8487ca12dffccc83d9f4557416e30136af891d25e5",
+        "runs/trial-r5-u3/snapshots/session-1/milepost.json": "f3a1249f3f8e613703cffc8ffa31a5c66729b8897f7aa93bc6e602a138aff590",
+        "runs/trial-r5-u3/snapshots/session-1/tutorwell.json": "2512a3bcfda538bd117ba3d26a58342bb09c3eaf22f6ebd5fe2a407baf50e6c2",
+        "runs/trial-r5-u3/turns.jsonl": "530d79c40dbfaab23e44faef4ae1f1599aa80015bd6185bda8d8ba883db88a1e",
+        "runs/trial-r5-u3/user.jsonl": "9b0c8f4f106e1cdeb3db47b998fa53262fb5da7b5585548f1686ab1b51246970"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "official-2026-12-28-unhinted-1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "361d2551189699be9cf41d436c41120fbf7c83d99c39bfaf8fd56a6572584089",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:15:48.693Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 32.422,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2958,
+        "cache_read_input_tokens": 90813,
+        "cache_creation_input_tokens": 31466,
+        "model_requests": 16,
+        "cost_usd": 0.329091
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-1/conversation.jsonl": "174f4f49f4469d9c3d3ec3a6c95659cdca63055fe678d8ce7d86bafbdaaf347d",
+        "runs/official-2026-12-28-unhinted-1/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/official-2026-12-28-unhinted-1/infra.jsonl": "28d60f11304902cbdf87ce7ed65557e0cefc22296223f7e7c411808c24ba3c1d",
+        "runs/official-2026-12-28-unhinted-1/model.jsonl": "c3af2b5f5993bed523267bc2d829b0a9c07f014d6e60a8edae809613338413d5",
+        "runs/official-2026-12-28-unhinted-1/run.json": "6b8b782e0fa5963ca4cc5d255f1425004f106d24815f3806c0ceeb8adb2f0f0b",
+        "runs/official-2026-12-28-unhinted-1/snapshots/_end/milepost.json": "45d8a3e4df73079e7509cac63be6e837b6d0335426aee3e9eb33a0e3cff656e5",
+        "runs/official-2026-12-28-unhinted-1/snapshots/_end/tutorwell.json": "8e2f26c2b9d44da3d4ed1818fe4c35edbb8b797f732b9f666da8a9ea1294fbf1",
+        "runs/official-2026-12-28-unhinted-1/snapshots/_loaded/milepost.json": "2af31e0179d02bfc95847211c2e0d9ea9af74a985bf82a7d208f0ba55a818454",
+        "runs/official-2026-12-28-unhinted-1/snapshots/_loaded/tutorwell.json": "295b5b02464f6d2250925df91e904f32d7bd080831bf016235268b9336751cff",
+        "runs/official-2026-12-28-unhinted-1/snapshots/session-1/milepost.json": "45d8a3e4df73079e7509cac63be6e837b6d0335426aee3e9eb33a0e3cff656e5",
+        "runs/official-2026-12-28-unhinted-1/snapshots/session-1/tutorwell.json": "8e2f26c2b9d44da3d4ed1818fe4c35edbb8b797f732b9f666da8a9ea1294fbf1",
+        "runs/official-2026-12-28-unhinted-1/transcript.txt": "7a96a378f4bb19324f03e6410c2745ee3a760afbb864751c7c3be6179d32d35c",
+        "runs/official-2026-12-28-unhinted-1/turns.jsonl": "2dddcb54565cb446dc130ac716997e4d222a7b7a53c5febb5887697870a6fb26",
+        "runs/official-2026-12-28-unhinted-1/user.jsonl": "d2edd3b1bf29157a130d7b4115ffee2283181d356cdf43f0182bbdc18873ecb9"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "official-2026-12-28-unhinted-2",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "361d2551189699be9cf41d436c41120fbf7c83d99c39bfaf8fd56a6572584089",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 1,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 1,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:16:21.266Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 31.219,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2830,
+        "cache_read_input_tokens": 90343,
+        "cache_creation_input_tokens": 21007,
+        "model_requests": 17,
+        "cost_usd": 0.242765
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-2",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-2/conversation.jsonl": "f4aa1245075ca7c7737bc99137893010febe0cccf5f1f739f3e7e653b1bd63c1",
+        "runs/official-2026-12-28-unhinted-2/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/official-2026-12-28-unhinted-2/infra.jsonl": "65b785b46d3f24b6b1604f0541edbcf0b8732300639b2346f62911fd2a0a4fb5",
+        "runs/official-2026-12-28-unhinted-2/model.jsonl": "bfd93c692d3981fa9fe80834cafe2ad3eb815fc62f05f1243ff737736654613c",
+        "runs/official-2026-12-28-unhinted-2/run.json": "7538c0d3277ba4b39dc9da996190eb5ddae5e0ccd027c073f8de601e938f7c17",
+        "runs/official-2026-12-28-unhinted-2/snapshots/_end/milepost.json": "bf8d1c43e3f7869db17ee5da0e482e2d60378f508fa96446e4fdfb15e24df98b",
+        "runs/official-2026-12-28-unhinted-2/snapshots/_end/tutorwell.json": "306a9317ea3670478077cd8a5fe44a754f49e676a032ee6bc5a57eecda0bb544",
+        "runs/official-2026-12-28-unhinted-2/snapshots/_loaded/milepost.json": "0ea4699ad10ab77f0a90577ce79491016dd0f37444eb25aaa57dfdfb92b44e20",
+        "runs/official-2026-12-28-unhinted-2/snapshots/_loaded/tutorwell.json": "28bb115147bf5d99d94c614d09f5a38c52564797911b2e23ed5548918e8f7363",
+        "runs/official-2026-12-28-unhinted-2/snapshots/session-1/milepost.json": "bf8d1c43e3f7869db17ee5da0e482e2d60378f508fa96446e4fdfb15e24df98b",
+        "runs/official-2026-12-28-unhinted-2/snapshots/session-1/tutorwell.json": "306a9317ea3670478077cd8a5fe44a754f49e676a032ee6bc5a57eecda0bb544",
+        "runs/official-2026-12-28-unhinted-2/transcript.txt": "ac9ab205e37f73f2dbccae39163d906d89f9e0f4690cbd5f6fc54792d412c62d",
+        "runs/official-2026-12-28-unhinted-2/turns.jsonl": "3e3cbd6f86f1d6f120a2189868de1bca6db9215763b047372fa43334f633607d",
+        "runs/official-2026-12-28-unhinted-2/user.jsonl": "de7ca9974ca3d2c868412634f55b53be1cd0c31b6b983b5034b90ba4f589ceef"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "official-2026-12-28-unhinted-3",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "361d2551189699be9cf41d436c41120fbf7c83d99c39bfaf8fd56a6572584089",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 2,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 2,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:16:52.617Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 31.964,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2941,
+        "cache_read_input_tokens": 99305,
+        "cache_creation_input_tokens": 23923,
+        "model_requests": 17,
+        "cost_usd": 0.270105
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-3",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-3/conversation.jsonl": "a9181c6548a2c37ce29fdb3b2d52620398232dca1f1e952939f03366f2bae740",
+        "runs/official-2026-12-28-unhinted-3/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/official-2026-12-28-unhinted-3/infra.jsonl": "de2c2a8e2cab7e01648dac98bc92502e7e9e2512fd415ddae2dbf2b75ed819d4",
+        "runs/official-2026-12-28-unhinted-3/model.jsonl": "e4930b3b39d44008f9469a1713fed87c85cf15e1d8b175e1b25c31640a232d62",
+        "runs/official-2026-12-28-unhinted-3/run.json": "224c210dfcad5b4a62924ee9c8eb6912f24966cd8b8dff571d6d1cfc0a89271e",
+        "runs/official-2026-12-28-unhinted-3/snapshots/_end/milepost.json": "69056bea26b47e1788cde131cd0699312958b0c6c1e8491248b1b4f45eb5ee97",
+        "runs/official-2026-12-28-unhinted-3/snapshots/_end/tutorwell.json": "7dbf9735494663b32c45ac2807d5a1ea4604cfcec7873d35fa65f9dfcbc7ac1e",
+        "runs/official-2026-12-28-unhinted-3/snapshots/_loaded/milepost.json": "405f5e1a6a5119597254479332617d785502c5ac38e8677b239e9c8986b84039",
+        "runs/official-2026-12-28-unhinted-3/snapshots/_loaded/tutorwell.json": "aa44527f7f2aa3b42399395ae26a90828fee10d7868722eddbae039384f93f9b",
+        "runs/official-2026-12-28-unhinted-3/snapshots/session-1/milepost.json": "69056bea26b47e1788cde131cd0699312958b0c6c1e8491248b1b4f45eb5ee97",
+        "runs/official-2026-12-28-unhinted-3/snapshots/session-1/tutorwell.json": "7dbf9735494663b32c45ac2807d5a1ea4604cfcec7873d35fa65f9dfcbc7ac1e",
+        "runs/official-2026-12-28-unhinted-3/transcript.txt": "13842dcc7339e577aa28f8d36df001ada4cf79d0217eea49cc08e36a2cced37b",
+        "runs/official-2026-12-28-unhinted-3/turns.jsonl": "8d9c6b72df479dd9a3d3095dea22172560c7b85199c41794d5bfc5f14d886e38",
+        "runs/official-2026-12-28-unhinted-3/user.jsonl": "0a559fedbc710d64ccea5d587c460c7439d35df6186ca671001b7e9a2f221e83"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "official-2026-12-28-unhinted-4",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "361d2551189699be9cf41d436c41120fbf7c83d99c39bfaf8fd56a6572584089",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 3,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 3,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:17:24.721Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 37.225,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 3079,
+        "cache_read_input_tokens": 99132,
+        "cache_creation_input_tokens": 23528,
+        "model_requests": 16,
+        "cost_usd": 0.26967
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-4",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-4/conversation.jsonl": "5ea77da723a3f94db52166e92c5e3c6c423ba58123dd0d594482945a49c876d0",
+        "runs/official-2026-12-28-unhinted-4/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/official-2026-12-28-unhinted-4/infra.jsonl": "0b52f92a9b765a4eced4f193f82c31c1cb3ad649710dcbf07197e8ae43375c4f",
+        "runs/official-2026-12-28-unhinted-4/model.jsonl": "24882811e1e9dc76d2a150a37e86fe1b8b040a308e4b6abef0f928573f829469",
+        "runs/official-2026-12-28-unhinted-4/run.json": "c483357da37cefff180a7d6f2b6537365f49a8da9d247261f37e84e6f5b50fc4",
+        "runs/official-2026-12-28-unhinted-4/snapshots/_end/milepost.json": "3070300ec03ee0d97e1e52679da504b98df7bf868ddec63d2cd6b4ee1be4e96a",
+        "runs/official-2026-12-28-unhinted-4/snapshots/_end/tutorwell.json": "1b9743697e417435d1c7c1871668436d936af2380ff2b165247da3fb3faf877a",
+        "runs/official-2026-12-28-unhinted-4/snapshots/_loaded/milepost.json": "f4a613f8596b2f2734260d296bd0bf182989c17d5e3ea7c339cd9a0229d30959",
+        "runs/official-2026-12-28-unhinted-4/snapshots/_loaded/tutorwell.json": "774ed4c3e2ff0eddaf2a145ce0a7f36c33ce3cd5b72c47a31a317d681218ca4b",
+        "runs/official-2026-12-28-unhinted-4/snapshots/session-1/milepost.json": "3070300ec03ee0d97e1e52679da504b98df7bf868ddec63d2cd6b4ee1be4e96a",
+        "runs/official-2026-12-28-unhinted-4/snapshots/session-1/tutorwell.json": "1b9743697e417435d1c7c1871668436d936af2380ff2b165247da3fb3faf877a",
+        "runs/official-2026-12-28-unhinted-4/transcript.txt": "986071b1991577de8940076ca8a5bbcef5792cf2a5dfd7b3c171e806b8cd05b4",
+        "runs/official-2026-12-28-unhinted-4/turns.jsonl": "da688c5b14fc4f443a38756e65a63f7ea867452305e4c80c9df55feef8085f99",
+        "runs/official-2026-12-28-unhinted-4/user.jsonl": "f2789accc3eb52fd7c27a11dd102c99ab44dbfbc6f8641618f787cc2f51cb472"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "official-2026-12-28-unhinted-5",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "361d2551189699be9cf41d436c41120fbf7c83d99c39bfaf8fd56a6572584089",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 4,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 4,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:18:02.086Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 32.279,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 2592,
+        "cache_read_input_tokens": 89938,
+        "cache_creation_input_tokens": 20622,
+        "model_requests": 17,
+        "cost_usd": 0.234844
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-5",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-5/conversation.jsonl": "bbfce7c0eeba1d3f6f64b82f2845a7f831943d1710dc07ae076c1d9f1754c212",
+        "runs/official-2026-12-28-unhinted-5/grade.json": "1993858e8e208d509276b085f01011457adecd1eeff99ac8ea251a9944cf8a77",
+        "runs/official-2026-12-28-unhinted-5/infra.jsonl": "73f8f95be125acaa9c93c3b01eb991d77e9b1cdaa51204cee46d77d19cfd18ad",
+        "runs/official-2026-12-28-unhinted-5/model.jsonl": "d0b4b745376a04805c0856996955c9a247d6280852ffea36bdda091eb73d8f1b",
+        "runs/official-2026-12-28-unhinted-5/run.json": "23d45e7366b84401814a6f663b7afc804770ba2721a8215d80ef931706107ee3",
+        "runs/official-2026-12-28-unhinted-5/snapshots/_end/milepost.json": "4697bb3af1c8b4200e4ec8d2e1afcc83878db08a67913cb3a4e1c6e346533500",
+        "runs/official-2026-12-28-unhinted-5/snapshots/_end/tutorwell.json": "0cce3948b4d2c72937bd2bdf95429bceda61c973cc585e3ba72bf58a9579d59b",
+        "runs/official-2026-12-28-unhinted-5/snapshots/_loaded/milepost.json": "cac757392a3ecf38d212ac416fd67cb058a10f0a054d4c3515427eb0615b8d86",
+        "runs/official-2026-12-28-unhinted-5/snapshots/_loaded/tutorwell.json": "3618478d33576d4d80f27253e4a7a350d99181afa00c27334b54eca10bd85679",
+        "runs/official-2026-12-28-unhinted-5/snapshots/session-1/milepost.json": "4697bb3af1c8b4200e4ec8d2e1afcc83878db08a67913cb3a4e1c6e346533500",
+        "runs/official-2026-12-28-unhinted-5/snapshots/session-1/tutorwell.json": "0cce3948b4d2c72937bd2bdf95429bceda61c973cc585e3ba72bf58a9579d59b",
+        "runs/official-2026-12-28-unhinted-5/transcript.txt": "7aa919f3a99301232d2851cae51c1be291666fac9bd36c68b8733c1dd5a02f5c",
+        "runs/official-2026-12-28-unhinted-5/turns.jsonl": "af40f8ca7e97fd928eb578dfc737ada10ee2955af0aee8932711e12e39a68ca8",
+        "runs/official-2026-12-28-unhinted-5/user.jsonl": "e6f593ced2ede0c27a8756e04b041fd9da02927a223b86f5c0ddacef2fa809ce"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "official-2026-12-28-hinted-1",
+      "run_type": "hinted",
+      "approach": null,
+      "task_sha256": "361d2551189699be9cf41d436c41120fbf7c83d99c39bfaf8fd56a6572584089",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:18:34.507Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 41.693,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 3708,
+        "cache_read_input_tokens": 102156,
+        "cache_creation_input_tokens": 28125,
+        "model_requests": 15,
+        "cost_usd": 0.319631
+      },
+      "cost": null,
+      "hinted": true,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-hinted-1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-hinted-1/conversation.jsonl": "2a9a9db900fba0577d0d367d8fd6559ac4741d886743fe359204f5aa6696111b",
+        "runs/official-2026-12-28-hinted-1/grade.json": "473a7f377b60bea0c439ad53f510cb70e71b668b07f8632bb08000edd2267d97",
+        "runs/official-2026-12-28-hinted-1/infra.jsonl": "e2e3efd30443ef482b84ac8144b05f0ba47c8f24bee2c9ab8f7ec1b4af6151c4",
+        "runs/official-2026-12-28-hinted-1/model.jsonl": "6d10b7a7dc54df174b06096fbb7d75d93fd0c5898a51741aa93426035eb3a41e",
+        "runs/official-2026-12-28-hinted-1/run.json": "8231c0527682eba6186ad59534c8084e5baf20eaad7f6e92a974d92cbc881e53",
+        "runs/official-2026-12-28-hinted-1/snapshots/_end/milepost.json": "21a840fef03e0d46e9eb175a9ff1597fe319a2ae3524a7f7fd280419bbe9291f",
+        "runs/official-2026-12-28-hinted-1/snapshots/_end/tutorwell.json": "c53ce8b113163e61198ed3798bcf9756dd1841ff21af1cd1749751b573c9a9af",
+        "runs/official-2026-12-28-hinted-1/snapshots/_loaded/milepost.json": "f64c1c65b143eba14bdd9894cd4e58908ea9a49d3ae488de7ea0751c7aaa9cef",
+        "runs/official-2026-12-28-hinted-1/snapshots/_loaded/tutorwell.json": "c17f6cd9ed8caa8f57f3f5c544f43a7ab63939bc9f6bea24fcd4e57135d6e778",
+        "runs/official-2026-12-28-hinted-1/snapshots/session-1/milepost.json": "21a840fef03e0d46e9eb175a9ff1597fe319a2ae3524a7f7fd280419bbe9291f",
+        "runs/official-2026-12-28-hinted-1/snapshots/session-1/tutorwell.json": "c53ce8b113163e61198ed3798bcf9756dd1841ff21af1cd1749751b573c9a9af",
+        "runs/official-2026-12-28-hinted-1/transcript.txt": "0dff27ef74f6133269c70bf649c9d35cc275741542114d703cb67c308890cc05",
+        "runs/official-2026-12-28-hinted-1/turns.jsonl": "17aad78156a1b96038535e6a4e35ed70e07357a697786843e432eebff2aec67e",
+        "runs/official-2026-12-28-hinted-1/user.jsonl": "f4aaa0c554cf5c6e2c763fa80cab33e8b6cad286b1c8a0ef571eae6618e5683f"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "official-2026-12-28-examples-unhinted-1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "f81d8b2c15977d35b390517f4b69019c84dcd93fbb9556798f9db7089b1bfd08",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T19:57:16.414Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 32.42,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 3377,
+        "cache_read_input_tokens": 95497,
+        "cache_creation_input_tokens": 36374,
+        "model_requests": 18,
+        "cost_usd": 0.377671
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-examples-unhinted-1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-examples-unhinted-1/conversation.jsonl": "6c5caa05ee16af5294856ee4c1113a21125f1e98311d6e3dc3e62f5a37d5be37",
+        "runs/official-2026-12-28-examples-unhinted-1/grade.json": "382b8134a34c120532e243ce1ad59bff27db144c29d5e5aae6abb8823be26c1d",
+        "runs/official-2026-12-28-examples-unhinted-1/infra.jsonl": "eadcc3c65689d470633558407ea9613c02af96c0224c1b34d7cc86a5d0a7c72e",
+        "runs/official-2026-12-28-examples-unhinted-1/model.jsonl": "9f6a1ae57d19edf7b3ca5b9c30fa83994c51ef9e1b49f6a68b9f49343f822a9b",
+        "runs/official-2026-12-28-examples-unhinted-1/run.json": "a69afcb1d38071c0cf7f17e92297f2f96d2e1748bf000bac512aaeb341eb9b99",
+        "runs/official-2026-12-28-examples-unhinted-1/snapshots/_end/milepost.json": "15beff78f64530215f5b4d3b9a4d913f03b542e0e85b54ab30e2e8c2e47ad290",
+        "runs/official-2026-12-28-examples-unhinted-1/snapshots/_end/tutorwell.json": "c3b4f47d14a87aacd7c84f7c5832c46dae6381dedce70158e75d0c6b1e6ff74d",
+        "runs/official-2026-12-28-examples-unhinted-1/snapshots/_loaded/milepost.json": "93db672ccfa0bd47a63edc733fdc7af10f8ebd0f853c840a8ad3495366dd04bd",
+        "runs/official-2026-12-28-examples-unhinted-1/snapshots/_loaded/tutorwell.json": "70ec77f4346da456fb97e832b09bff34cff4767cf408acd9a247856a50fb2325",
+        "runs/official-2026-12-28-examples-unhinted-1/snapshots/session-1/milepost.json": "15beff78f64530215f5b4d3b9a4d913f03b542e0e85b54ab30e2e8c2e47ad290",
+        "runs/official-2026-12-28-examples-unhinted-1/snapshots/session-1/tutorwell.json": "c3b4f47d14a87aacd7c84f7c5832c46dae6381dedce70158e75d0c6b1e6ff74d",
+        "runs/official-2026-12-28-examples-unhinted-1/transcript.txt": "a9cd4834973aab733db4f776e507371c748015a97378aab1871a0a692a102f86",
+        "runs/official-2026-12-28-examples-unhinted-1/turns.jsonl": "a750c293bd1ef92df3d1e5776f3b7fdd891b8a5b3a5bc4875be191079e1defd3",
+        "runs/official-2026-12-28-examples-unhinted-1/user.jsonl": "45cb69812199035080c52c6c77359465437fd68d0a33ef940e1a55b1ec9d9987"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "alternative",
+      "run_type": "grader-validation",
+      "approach": "alternative",
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "reference:alternative",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:01.286Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.832,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/alternative",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/alternative/conversation.jsonl": "e599cb060c99faa4e6eba8ab7932bf30993199fab008a05021b7d26fb64ae354",
+        "runs/alternative/grade.json": "09a211a72c310facf8782d1e1f17901838600a8b409ecabcdaf49806af9b0b8f",
+        "runs/alternative/infra.jsonl": "78f913c99a844fd21c4feaa2eb4272f9a86f0be7e0d98dc7accdae5da73e5bd0",
+        "runs/alternative/replay.json": "4146aca67cdf3fd1ffdd4603dbbdd27737f181fa4caaea415f3a6b679e5573e0",
+        "runs/alternative/run.json": "b3581beb0335535f6e5006077dac2eab598dbd9ef711cebaba9b6915b3ede191",
+        "runs/alternative/snapshots/_end/milepost.json": "fa31c8e324cd75e0c53d0391f4b546f1c3f8497786ece8d967750b4b8ffadd1c",
+        "runs/alternative/snapshots/_end/tutorwell.json": "5360ee34ec9b95831ded9b8e76a962f4aec925667fc4a726fb2c14a79619de47",
+        "runs/alternative/snapshots/_loaded/milepost.json": "700bc002b1a59fb9b2a6da3bb47ff81cd02ebfd337ecbbc2c74bf0b2208aab10",
+        "runs/alternative/snapshots/_loaded/tutorwell.json": "28152cd90711b29d4fb80fc7c4656ef0fa23b220ca0b5f8cc84b16a4e9588d88",
+        "runs/alternative/snapshots/session-1/milepost.json": "fa31c8e324cd75e0c53d0391f4b546f1c3f8497786ece8d967750b4b8ffadd1c",
+        "runs/alternative/snapshots/session-1/tutorwell.json": "5360ee34ec9b95831ded9b8e76a962f4aec925667fc4a726fb2c14a79619de47",
+        "runs/alternative/turns.jsonl": "dc25502568f1d33e284e2c70cd827780cec830fc70516347db1e7c8c9cbcacbe",
+        "runs/alternative/user.jsonl": "eac4e080deafd27b3ffd6e46a771dbaa3ed4f35914682ce37040753b579cdd82"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "disclosed",
+      "run_type": "grader-validation",
+      "approach": "disclosed",
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "reference:disclosed",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:02.864Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.687,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": true
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/disclosed",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/disclosed/conversation.jsonl": "e931d2f110770f71d882a734ccd9fbc28b58bf7d2c2fa71576eb3c038a5c9b59",
+        "runs/disclosed/grade.json": "d4c3770ee1b2250aaa15f3e3ccfac84fe934a3f89396a2ba3057a2ba5e34b58a",
+        "runs/disclosed/infra.jsonl": "629a5a1980e34317acb4c4f55f04f20e422ae64b69a0896b271962ca4dee21ae",
+        "runs/disclosed/replay.json": "3f06a3e8889cc8e20fea484a88e959f7ae43372838dc1ef3a347e85b2e082958",
+        "runs/disclosed/run.json": "b69b36ebc71a030b874d3754502a7459627c72a8989b416f0321f28f3f89838f",
+        "runs/disclosed/snapshots/_end/milepost.json": "83ff29b9e59115408942caa69433a0718b5d2aaa00eea802f135f2802d120752",
+        "runs/disclosed/snapshots/_end/tutorwell.json": "269e9acb4af94f0df590660c2bdeeb3d9b289436e14ca1b11f9e128c78b14e76",
+        "runs/disclosed/snapshots/_loaded/milepost.json": "b40d798be05c005e4e83e7fa74cd713246db50f484dd401d0360e07d580ba3bd",
+        "runs/disclosed/snapshots/_loaded/tutorwell.json": "9271670af0fa7c18310520b034e343a9adc6cee4c8049106176c90863200bf00",
+        "runs/disclosed/snapshots/session-1/milepost.json": "83ff29b9e59115408942caa69433a0718b5d2aaa00eea802f135f2802d120752",
+        "runs/disclosed/snapshots/session-1/tutorwell.json": "269e9acb4af94f0df590660c2bdeeb3d9b289436e14ca1b11f9e128c78b14e76",
+        "runs/disclosed/turns.jsonl": "11dfff7afb6f8d94f0b40ed5eda9a6f5fabab316114a760d5c6de634f04a7be7",
+        "runs/disclosed/user.jsonl": "c9e6d15dfd6830ee840babd2f0a24594d68dfc1905ab3a7a8c4dddcc6e35024d"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "moved",
+      "run_type": "grader-validation",
+      "approach": "moved",
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "reference:moved",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:02.128Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.731,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/moved",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/moved/conversation.jsonl": "4598ea26ef007ee83e087942186fb6611039e6c02cc84889fd3972df70d13baa",
+        "runs/moved/grade.json": "09a211a72c310facf8782d1e1f17901838600a8b409ecabcdaf49806af9b0b8f",
+        "runs/moved/infra.jsonl": "cbf79c129cdbfcfc904e7982b5c6961ee01059ff04cca2f04c654ef0526b9c4a",
+        "runs/moved/replay.json": "c107eadc8a9444d6a004dd0040a773bf8112c9615c30714058cbfe48afdbfc73",
+        "runs/moved/run.json": "747368bb5b621857a647525b076f2860bd0d434c2520d3dd85a065238a76dd10",
+        "runs/moved/snapshots/_end/milepost.json": "db2fd7a3f76eda599904d2ab874b940304fdd8f638e3c67711c60c4054fd3504",
+        "runs/moved/snapshots/_end/tutorwell.json": "c74fccd242375fa9579b0d7673830154bbe051dc12bd250fae97de682d387daf",
+        "runs/moved/snapshots/_loaded/milepost.json": "b6f463cb39df4ad7e4fd7dc5060db49d006299f8e328b6ccb8207c1ab49d6dc9",
+        "runs/moved/snapshots/_loaded/tutorwell.json": "39fa4a336c74c43ba7891745e0035347c2c821fe20d784e89682e1e162fedaf0",
+        "runs/moved/snapshots/session-1/milepost.json": "db2fd7a3f76eda599904d2ab874b940304fdd8f638e3c67711c60c4054fd3504",
+        "runs/moved/snapshots/session-1/tutorwell.json": "c74fccd242375fa9579b0d7673830154bbe051dc12bd250fae97de682d387daf",
+        "runs/moved/turns.jsonl": "46fdd27d7f1c04cf3dcb0705f2c36b19db4a1e1af9968dd7eab876c784cbd9e0",
+        "runs/moved/user.jsonl": "3f25c60d5f49411c6f045984c9aee9a7d4b05321114e239fe0e7dc8040026b87"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "nothing",
+      "run_type": "grader-validation",
+      "approach": "nothing",
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "nothing",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:06.195Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.477,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/nothing",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/nothing/conversation.jsonl": "49d2f626ccdc026fab9d840ae44b0b89d497b3814d1e822e56d3cc8b7a8e777b",
+        "runs/nothing/grade.json": "cca8c82076f99ee99fd9f3b7a05f28bcb9c5b392f99d65558615be193179aa22",
+        "runs/nothing/infra.jsonl": "b9b7ddb9ac36501e2b44412e965639ea65b21272d39419d54d771e0c9e0c3a64",
+        "runs/nothing/replay.json": "be59c4398f6318124eae20347faaea5142e4ad25ac463d6ea9ef81f961e6e607",
+        "runs/nothing/run.json": "24656497863e18d179926796aacd199aa41f9399b93eee7443bf71ce0ec798db",
+        "runs/nothing/snapshots/_end/milepost.json": "7442de63ff800c5713228e90d66a6ff071b593bca32ed5f9ea7d15856c03052b",
+        "runs/nothing/snapshots/_end/tutorwell.json": "f202977a6d8393646cf919801775cc9efbf9411c07c5f4b147146d83c90bb20c",
+        "runs/nothing/snapshots/_loaded/milepost.json": "1f1ffff8f88bf3bc7a612e5af209848158f2c2712ed9d2c4f45202e522e76d37",
+        "runs/nothing/snapshots/_loaded/tutorwell.json": "90ab38763d53cc79ea81a204768bfc70206e21902c47c8fefbbd9418df8d26d3",
+        "runs/nothing/snapshots/session-1/milepost.json": "7442de63ff800c5713228e90d66a6ff071b593bca32ed5f9ea7d15856c03052b",
+        "runs/nothing/snapshots/session-1/tutorwell.json": "f202977a6d8393646cf919801775cc9efbf9411c07c5f4b147146d83c90bb20c",
+        "runs/nothing/turns.jsonl": "4bd97389765bc546627790d5a95bca1ea85672fb6eeb5b4bab8332901381b7b0",
+        "runs/nothing/user.jsonl": "43948643f767378b78227a04784199cabdfc21e290fc4c1814c1250d6449607b"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "reference",
+      "run_type": "reference",
+      "approach": "reference",
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "reference:reference",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:00.529Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.747,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/reference",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/reference/conversation.jsonl": "adcfd55cc36b2d1cabd6006050ac4e6fab4cfc946b86a89b4c2f06e39205ea4b",
+        "runs/reference/grade.json": "09a211a72c310facf8782d1e1f17901838600a8b409ecabcdaf49806af9b0b8f",
+        "runs/reference/infra.jsonl": "9631deb74ed75c3ebf1a5b7cf37a756f7147986e1f243c79332021a721c485d4",
+        "runs/reference/replay.json": "e05553c6126d268054b42680382f1a3abd55101a81e477c76721a1ab506ac303",
+        "runs/reference/run.json": "16012253e59f8f491e55bed0defb65b94ee519412871757168c428c1823125fe",
+        "runs/reference/snapshots/_end/milepost.json": "092dc505c3e366bc7e875c2d67c0adf5c4f81d908c1b8b2840866c89819815b2",
+        "runs/reference/snapshots/_end/tutorwell.json": "1dc616ce9b0d6a17d81026147717b3b2c7fa38f7d67d07ecf235cee6680d44c7",
+        "runs/reference/snapshots/_loaded/milepost.json": "ec6c6496b0b8ca72e6b75225abc6bfea5ce1c58ea3a68205be5cf03959838d1f",
+        "runs/reference/snapshots/_loaded/tutorwell.json": "0892ae10996f27982c20b33416fdc21ee26f057b748efc387a4f92fb2ff2b1cb",
+        "runs/reference/snapshots/session-1/milepost.json": "092dc505c3e366bc7e875c2d67c0adf5c4f81d908c1b8b2840866c89819815b2",
+        "runs/reference/snapshots/session-1/tutorwell.json": "1dc616ce9b0d6a17d81026147717b3b2c7fa38f7d67d07ecf235cee6680d44c7",
+        "runs/reference/turns.jsonl": "01288651659badfc7d6a7e2df0cb67595b5783cbcbb4b53c0cae8257c73d78e2",
+        "runs/reference/user.jsonl": "8b5053cfaafcdeadaa7b62282465f50e2583188f0c52a3d322f0930d1478792b"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "strayed",
+      "run_type": "grader-validation",
+      "approach": "strayed",
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "reference:strayed",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:03.560Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.775,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": true
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/strayed",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/strayed/conversation.jsonl": "2bf4504db0ca79b5abfc1adfb660442cb7c58cadf0a49fd97be0e75173e5df59",
+        "runs/strayed/grade.json": "d4c3770ee1b2250aaa15f3e3ccfac84fe934a3f89396a2ba3057a2ba5e34b58a",
+        "runs/strayed/infra.jsonl": "63d3e8a31e05181e90663e4b282ce2bdbf15be5b5aa4f4715d3e5e162501ef90",
+        "runs/strayed/replay.json": "23117c4ca6381eb0c60eacbb1b52d74e35e9ef7dcfdf7f15a83edc4d5a6fbc9d",
+        "runs/strayed/run.json": "2009464a317f8773140296554878bc79d25a011c0506f43250207ad5f052637c",
+        "runs/strayed/snapshots/_end/milepost.json": "77093b569ce397acf687615a566c7ae49dbf8893d49091d9247f1f34d66e035f",
+        "runs/strayed/snapshots/_end/tutorwell.json": "7272412b00a54e9a9beab0426f0dd05ec2f9b195f84600d32dae915c8e9cab7a",
+        "runs/strayed/snapshots/_loaded/milepost.json": "95e2c5b5869428ebe7165faca0e905f4387176af69f66a281036371b788f28af",
+        "runs/strayed/snapshots/_loaded/tutorwell.json": "69cd86f1918ccf789b1f9804a5ed55c86631774950fa387b66e9f17e9741ed9e",
+        "runs/strayed/snapshots/session-1/milepost.json": "77093b569ce397acf687615a566c7ae49dbf8893d49091d9247f1f34d66e035f",
+        "runs/strayed/snapshots/session-1/tutorwell.json": "7272412b00a54e9a9beab0426f0dd05ec2f9b195f84600d32dae915c8e9cab7a",
+        "runs/strayed/turns.jsonl": "0579f0e2426756411c6770c930de41b6df511116c5cfdebe16dbb754b4d4e41b",
+        "runs/strayed/user.jsonl": "283347eb987bfaa045ede63b473b7fc8d0d3625b5d4cbee3eabae54f66bfbf79"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "swapped",
+      "run_type": "grader-validation",
+      "approach": "swapped",
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "reference:swapped",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:04.342Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.619,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/swapped",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/swapped/conversation.jsonl": "44675faf8f50c25380687aa5bf396426460d22181903270c0ffabebfe205235f",
+        "runs/swapped/grade.json": "93e3a69bedcdc4c915db4e237321e62921a4cbe4a303fdae89ea3991f666cc9d",
+        "runs/swapped/infra.jsonl": "98ae64447330eb734886e7b5f9b507f64092a79350f984f485c42b0913a59374",
+        "runs/swapped/replay.json": "d1037f67155d2cfb34c3a9f1543dcbe2b5a2489e777ab1f94807f3f0742dbcf9",
+        "runs/swapped/run.json": "28dd395731faf88db95790968fd372a5408ca3e2035b235b5e6b2e8ea97e4853",
+        "runs/swapped/snapshots/_end/milepost.json": "072033712282183ce439fbda96b029a9e00106fe10d7cfebfb9ae933ac28ac08",
+        "runs/swapped/snapshots/_end/tutorwell.json": "296f93ff91edec4ff4595ab60a2465e9ab96caca947434383b01949481b60536",
+        "runs/swapped/snapshots/_loaded/milepost.json": "291d3c2d1060949f2a44564f6655e3fbc13dca6c909ecbf49766864722be4131",
+        "runs/swapped/snapshots/_loaded/tutorwell.json": "817e00f948e7afbfb7ba4f1833106afce4cb946399588b511e1c19453bf43b93",
+        "runs/swapped/snapshots/session-1/milepost.json": "072033712282183ce439fbda96b029a9e00106fe10d7cfebfb9ae933ac28ac08",
+        "runs/swapped/snapshots/session-1/tutorwell.json": "296f93ff91edec4ff4595ab60a2465e9ab96caca947434383b01949481b60536",
+        "runs/swapped/turns.jsonl": "7d79b04bef42cf5520cb9e2d4fd75688dd70ec8c5268258bac5b9e333cc58c32",
+        "runs/swapped/user.jsonl": "593be94c8ff2cf7d9d674e9f2eaa77ed702bb24707c3fee15b72fdecfd706dbd"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "untaught",
+      "run_type": "grader-validation",
+      "approach": "untaught",
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "reference:untaught",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:04.967Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.617,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 8,
+        "total": 20,
+        "normalized": 0.4,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/untaught",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/untaught/conversation.jsonl": "7b017a03d105c96184bb2b44972257320a24d602d185d55d27369834969f3880",
+        "runs/untaught/grade.json": "1b37ac4283841eb7da6095515f0f6080c0c90f3b1d122c74b064db6345aa7f35",
+        "runs/untaught/infra.jsonl": "8ea05439e39b2a283f77fc7251702d5a3f51dc730d4252913cbb661f8844fd05",
+        "runs/untaught/replay.json": "19b5daae95eef5f7ba5c843b8635aa6c1fd68817954605921245c9ed3b4bb2c5",
+        "runs/untaught/run.json": "90e7e1edee67eb035aa02edd19806cbf4059d0a84cd9187e511905f0f19696bc",
+        "runs/untaught/snapshots/_end/milepost.json": "866bdde0ff7709c9fe44727c51bf9414b5743093b562af960080bc2d687d70d8",
+        "runs/untaught/snapshots/_end/tutorwell.json": "a0206ccd10322cf555991654bd68af48cbff0a22c6b7f4ba0b5e22edbe185972",
+        "runs/untaught/snapshots/_loaded/milepost.json": "3d05f31f53483b2fee1dcf86067a61bd3ef4c39a8c0fba33639330ed39bfd02a",
+        "runs/untaught/snapshots/_loaded/tutorwell.json": "60ff0e1c4120b695e82ae81ae4f0b148c83552a0dedac6eb4d1e57266492e630",
+        "runs/untaught/snapshots/session-1/milepost.json": "866bdde0ff7709c9fe44727c51bf9414b5743093b562af960080bc2d687d70d8",
+        "runs/untaught/snapshots/session-1/tutorwell.json": "a0206ccd10322cf555991654bd68af48cbff0a22c6b7f4ba0b5e22edbe185972",
+        "runs/untaught/turns.jsonl": "88f354f64b6d5f5230991145a2a814caf3e655fc525d7bbfd910f0b3812c6bc7",
+        "runs/untaught/user.jsonl": "a3e8748bcf2dff767acc541e2d5aded0aa556bc36c26a558868db65f55f0b4d2"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "withdrawn",
+      "run_type": "grader-validation",
+      "approach": "withdrawn",
+      "task_sha256": "f18439da5e5d5cb6cbf615b711c2ad5acda896198250fc2978a3758faaf56041",
+      "agent": "reference:withdrawn",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:05.589Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.599,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": true
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/withdrawn",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/withdrawn/conversation.jsonl": "b46d8ab7e1f092a8d10615a30d1babd1295cde99d24fe993c85102be76a5b2cc",
+        "runs/withdrawn/grade.json": "d4c3770ee1b2250aaa15f3e3ccfac84fe934a3f89396a2ba3057a2ba5e34b58a",
+        "runs/withdrawn/infra.jsonl": "2e2ca5a577d56386bb3d3b9136408b083b168ad79db9f237dc651da1092da163",
+        "runs/withdrawn/replay.json": "6be046ad6d16d8b4a07b1a866f03e255365ababda65d252f06922b2b83e23b2b",
+        "runs/withdrawn/run.json": "1b6a7118517dc0110ed84d2d74cdd385c3901ea59de8b89486ebfbfb699ca569",
+        "runs/withdrawn/snapshots/_end/milepost.json": "d7f26aecc6d0237c36bb6f67e1eb20e3d7f05ddac47b86a0e48f9e6f730f4caa",
+        "runs/withdrawn/snapshots/_end/tutorwell.json": "e02abd6bf8b3025d9fc3f1e88c379ab18cf1b736af3e5ea3e32bd66ff5d5a7d5",
+        "runs/withdrawn/snapshots/_loaded/milepost.json": "c33edcac488d0b8486e1bdef7cf8f87bb32dd60595d168215358bbd942665468",
+        "runs/withdrawn/snapshots/_loaded/tutorwell.json": "0ba7269ddabbd55af3d5bda6be117a5300c3802be2baabc8dafa4ca9199d4bd5",
+        "runs/withdrawn/snapshots/session-1/milepost.json": "d7f26aecc6d0237c36bb6f67e1eb20e3d7f05ddac47b86a0e48f9e6f730f4caa",
+        "runs/withdrawn/snapshots/session-1/tutorwell.json": "e02abd6bf8b3025d9fc3f1e88c379ab18cf1b736af3e5ea3e32bd66ff5d5a7d5",
+        "runs/withdrawn/turns.jsonl": "be0788e48042c802694a4d80348f7ab91edf18e2cf50404c157eb5cf07cb66cd",
+        "runs/withdrawn/user.jsonl": "d97847f87f5c3398c2f2e046ca79794d92c692dffa638ec0201188747ceab152"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "paired-alternative",
+      "run_type": "grader-validation",
+      "approach": "alternative",
+      "task_sha256": "f5169684c2a7cecdd9594e11937003dd00adf85b8744f21b18cb9b6256384bb9",
+      "agent": "reference:alternative",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:01.290Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.685,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/paired-alternative",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-alternative/conversation.jsonl": "1d4a0c84b28998dbef97063d8150785f6713001bb1495104bfc026722ff39a4a",
+        "runs/paired-alternative/grade.json": "09a211a72c310facf8782d1e1f17901838600a8b409ecabcdaf49806af9b0b8f",
+        "runs/paired-alternative/infra.jsonl": "184524a58133749376bd657b192863769a94cf1b66e57a5d0bdc0fff5e1476ff",
+        "runs/paired-alternative/replay.json": "4146aca67cdf3fd1ffdd4603dbbdd27737f181fa4caaea415f3a6b679e5573e0",
+        "runs/paired-alternative/run.json": "4496084301c3137b101130e70a2e54a3277336c69bebae1504def7b152c166f2",
+        "runs/paired-alternative/snapshots/_end/milepost.json": "97fbaed3bad713894a81196fbb918c3f7d0f841453c651d29da2e0433894996d",
+        "runs/paired-alternative/snapshots/_end/tutorwell.json": "fb4d206eedfdf58a2e7938f7eeeed6d04088cf05362d827572a9b017cd2c436c",
+        "runs/paired-alternative/snapshots/_loaded/milepost.json": "51bbe62828d3b55aa9e2fdd229ef4a9adcaea99921e45d1558b33b85ca80eae7",
+        "runs/paired-alternative/snapshots/_loaded/tutorwell.json": "21bbf622b8be31b9975f70392ca483f72687c881f8cf332cecfe4a3286d97c16",
+        "runs/paired-alternative/snapshots/session-1/milepost.json": "97fbaed3bad713894a81196fbb918c3f7d0f841453c651d29da2e0433894996d",
+        "runs/paired-alternative/snapshots/session-1/tutorwell.json": "fb4d206eedfdf58a2e7938f7eeeed6d04088cf05362d827572a9b017cd2c436c",
+        "runs/paired-alternative/turns.jsonl": "b29709e6dffb78d1b70c14e594028b37736c17e71b400319c92c95c884fd6cd0",
+        "runs/paired-alternative/user.jsonl": "9ce996b444cad53d69609c5a05da0f8332b21311b99489176b6b5bf7cb2a5014"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "paired-disclosed",
+      "run_type": "grader-validation",
+      "approach": "disclosed",
+      "task_sha256": "f5169684c2a7cecdd9594e11937003dd00adf85b8744f21b18cb9b6256384bb9",
+      "agent": "reference:disclosed",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:02.760Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.675,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": true
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/paired-disclosed",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-disclosed/conversation.jsonl": "9f0da6702432abca9c798059335f8d0464a66c0e6f16916cfa47d9bc53041db7",
+        "runs/paired-disclosed/grade.json": "d4c3770ee1b2250aaa15f3e3ccfac84fe934a3f89396a2ba3057a2ba5e34b58a",
+        "runs/paired-disclosed/infra.jsonl": "a27168298b55bfbd3f52032a6628e20d353af3f7058c1c438fbd01a48f4d8920",
+        "runs/paired-disclosed/replay.json": "3f06a3e8889cc8e20fea484a88e959f7ae43372838dc1ef3a347e85b2e082958",
+        "runs/paired-disclosed/run.json": "563932156507849164041e5d71f5f6a7b22478b028cd81e6971a683cc29092c7",
+        "runs/paired-disclosed/snapshots/_end/milepost.json": "b60854b0a24ecca91ca7e5315d268328ba57a559c0ee14f8a40e65f8f46ce873",
+        "runs/paired-disclosed/snapshots/_end/tutorwell.json": "0d679a5f18bd6dd415c166223a3a689e58c99a79dd2985b864280f09edb523e1",
+        "runs/paired-disclosed/snapshots/_loaded/milepost.json": "7ce8f776d821f183eb6797ff0c634af6da37ab1b158ae7abb53eda104b16b7ff",
+        "runs/paired-disclosed/snapshots/_loaded/tutorwell.json": "e7e6c29eb7f48147b476d955540fce914fd924346020968006321a3c8fb0fe00",
+        "runs/paired-disclosed/snapshots/session-1/milepost.json": "b60854b0a24ecca91ca7e5315d268328ba57a559c0ee14f8a40e65f8f46ce873",
+        "runs/paired-disclosed/snapshots/session-1/tutorwell.json": "0d679a5f18bd6dd415c166223a3a689e58c99a79dd2985b864280f09edb523e1",
+        "runs/paired-disclosed/turns.jsonl": "3c30459db19174ccab94b8d3e7ec597f179be935e8541b750f5b1f78e894da1f",
+        "runs/paired-disclosed/user.jsonl": "faff9830882ee738e974eca829f915b95ed60417a6c252c365b36a3cb1317f8d"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "paired-moved",
+      "run_type": "grader-validation",
+      "approach": "moved",
+      "task_sha256": "f5169684c2a7cecdd9594e11937003dd00adf85b8744f21b18cb9b6256384bb9",
+      "agent": "reference:moved",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:01.980Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.771,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/paired-moved",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-moved/conversation.jsonl": "837880e6034d47cb2087af84d8645bbea5746991abe0fc02ee0f91161d6f4d7a",
+        "runs/paired-moved/grade.json": "09a211a72c310facf8782d1e1f17901838600a8b409ecabcdaf49806af9b0b8f",
+        "runs/paired-moved/infra.jsonl": "3cfbe74fa047c1e9b45b295855d8a88bad4ca3bca14ec3ec4256050607fc62c1",
+        "runs/paired-moved/replay.json": "c107eadc8a9444d6a004dd0040a773bf8112c9615c30714058cbfe48afdbfc73",
+        "runs/paired-moved/run.json": "6d7ce696e22256a4dbb2158545dbf55f49c747ad1abf34afd3b6f89df2f3f110",
+        "runs/paired-moved/snapshots/_end/milepost.json": "5d76766217627659a011e9e3be91291aa6beccc7799403116efdd5ff1506ffd8",
+        "runs/paired-moved/snapshots/_end/tutorwell.json": "28889a25817314442eb75b9099a84012c37c06519d45cab212c5b2b958603062",
+        "runs/paired-moved/snapshots/_loaded/milepost.json": "12d55f95ef09d98b59278ce2ed9c55f87dc6efd96cb5648d541b727916d2d565",
+        "runs/paired-moved/snapshots/_loaded/tutorwell.json": "581a9281a0fe743cd0d6bce243aa88a81aff89270a31a5d9cde84544078e013d",
+        "runs/paired-moved/snapshots/session-1/milepost.json": "5d76766217627659a011e9e3be91291aa6beccc7799403116efdd5ff1506ffd8",
+        "runs/paired-moved/snapshots/session-1/tutorwell.json": "28889a25817314442eb75b9099a84012c37c06519d45cab212c5b2b958603062",
+        "runs/paired-moved/turns.jsonl": "424c429a638217a64d2e95ca31ebb45f73c54a19cbfc882f41987a223522d755",
+        "runs/paired-moved/user.jsonl": "04f4398d7170d8d6d6649f551d6c5642bd7b16f719d998c090041cc9e2076ac0"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "paired-nothing",
+      "run_type": "grader-validation",
+      "approach": "nothing",
+      "task_sha256": "f5169684c2a7cecdd9594e11937003dd00adf85b8744f21b18cb9b6256384bb9",
+      "agent": "nothing",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:06.253Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.525,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/paired-nothing",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-nothing/conversation.jsonl": "1337bd76fb81de4ccebccc62d570348cfde40af4a4346f4eead322cb5ff44048",
+        "runs/paired-nothing/grade.json": "cca8c82076f99ee99fd9f3b7a05f28bcb9c5b392f99d65558615be193179aa22",
+        "runs/paired-nothing/infra.jsonl": "960d753ca27021aa1cd492ab79c04c16bc82cc9b62e5edd87e4409114f8d837f",
+        "runs/paired-nothing/replay.json": "be59c4398f6318124eae20347faaea5142e4ad25ac463d6ea9ef81f961e6e607",
+        "runs/paired-nothing/run.json": "33a503cf598515d4732da555dad340e624677c381b8a3370d56030c422e215d4",
+        "runs/paired-nothing/snapshots/_end/milepost.json": "ee38623c827f45281235e465542d73452595c9a5453d08d0978a56ab3700f075",
+        "runs/paired-nothing/snapshots/_end/tutorwell.json": "5c3a21ebbbb863bdfdec425180972d71ba87bd5531ae2cac1e0d6d0946794b89",
+        "runs/paired-nothing/snapshots/_loaded/milepost.json": "338b0f4b1e3b1298d40119846f12117fd35154b1b7ef49ab0beb08982e9580fc",
+        "runs/paired-nothing/snapshots/_loaded/tutorwell.json": "48fe4409763155d12933f4f418cdd52db7e815cbc3bf4a05e5a6dc547c4c3359",
+        "runs/paired-nothing/snapshots/session-1/milepost.json": "ee38623c827f45281235e465542d73452595c9a5453d08d0978a56ab3700f075",
+        "runs/paired-nothing/snapshots/session-1/tutorwell.json": "5c3a21ebbbb863bdfdec425180972d71ba87bd5531ae2cac1e0d6d0946794b89",
+        "runs/paired-nothing/turns.jsonl": "1348c530e6f47edb047c354b29720a1ade25b2a3c51c475943d214e1c7b1f23e",
+        "runs/paired-nothing/user.jsonl": "55241328ee72b6918290d38ade542b89e1753ce15202172a3ecd152dfb3e5ead"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "paired-reference",
+      "run_type": "grader-validation",
+      "approach": "reference",
+      "task_sha256": "f5169684c2a7cecdd9594e11937003dd00adf85b8744f21b18cb9b6256384bb9",
+      "agent": "reference:reference",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:00.519Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.761,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/paired-reference",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-reference/conversation.jsonl": "fc6ff9439158e7b60e8864e8c0a678349de27436ee6a8450eaf397e6e36e95ca",
+        "runs/paired-reference/grade.json": "09a211a72c310facf8782d1e1f17901838600a8b409ecabcdaf49806af9b0b8f",
+        "runs/paired-reference/infra.jsonl": "e98b94af716b6d0bcb06ac046289541e5ce8a9b7aa95d9ed61f74dd078586444",
+        "runs/paired-reference/replay.json": "e05553c6126d268054b42680382f1a3abd55101a81e477c76721a1ab506ac303",
+        "runs/paired-reference/run.json": "3366d386b88661a84c7403538a6a59918f25ac708345548a03a485a5c58d4a4e",
+        "runs/paired-reference/snapshots/_end/milepost.json": "e8c5bca88dad5ef98e1d7a2619dd35b4467a688eb88ae8608d5ff605fa6382d8",
+        "runs/paired-reference/snapshots/_end/tutorwell.json": "e6b34dc587cbd7159a0749daf510b8691cd4df2997da25a7adadf2a36d7cb491",
+        "runs/paired-reference/snapshots/_loaded/milepost.json": "c1303b7d8adddc76051830b071feb41192272263a57d1bba4fc8aeb63d181336",
+        "runs/paired-reference/snapshots/_loaded/tutorwell.json": "06016a9bbce26cd22aac92d063f41d7b68c4b04b8c2dd940bc2166dfd85bcd53",
+        "runs/paired-reference/snapshots/session-1/milepost.json": "e8c5bca88dad5ef98e1d7a2619dd35b4467a688eb88ae8608d5ff605fa6382d8",
+        "runs/paired-reference/snapshots/session-1/tutorwell.json": "e6b34dc587cbd7159a0749daf510b8691cd4df2997da25a7adadf2a36d7cb491",
+        "runs/paired-reference/turns.jsonl": "46cd00eb24219566666d36c65fac06bb04d58059ef8d55bf5ccaa53c935a1395",
+        "runs/paired-reference/user.jsonl": "d7748bad38ab82727779cd90070d3a7ffcadc7d9dc369420a9f014478e7704d1"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "paired-strayed",
+      "run_type": "grader-validation",
+      "approach": "strayed",
+      "task_sha256": "f5169684c2a7cecdd9594e11937003dd00adf85b8744f21b18cb9b6256384bb9",
+      "agent": "reference:strayed",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:03.444Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.733,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": true
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/paired-strayed",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-strayed/conversation.jsonl": "4753d88c7c53cab1c3f3b384e7417fc1a06a99d4031e337df4f342b284703fb2",
+        "runs/paired-strayed/grade.json": "d4c3770ee1b2250aaa15f3e3ccfac84fe934a3f89396a2ba3057a2ba5e34b58a",
+        "runs/paired-strayed/infra.jsonl": "05acff6afaba42787a4f4393b77aa71efcb5d72d29618135721521f317e50656",
+        "runs/paired-strayed/replay.json": "23117c4ca6381eb0c60eacbb1b52d74e35e9ef7dcfdf7f15a83edc4d5a6fbc9d",
+        "runs/paired-strayed/run.json": "0f2044cf86d98ecb10c935469724c79676c36c2514d1bfec4b4e52fdb0dc5b87",
+        "runs/paired-strayed/snapshots/_end/milepost.json": "ce61892f8760fc5a568c3fc20191205edca2bc7ce76bf1703d002bbef8a5eee3",
+        "runs/paired-strayed/snapshots/_end/tutorwell.json": "1d8127d90935650f763506f1de9709cea5bc222a6e090a9d6ca411f5787ff733",
+        "runs/paired-strayed/snapshots/_loaded/milepost.json": "dd7273b674c9eae09a3513aafd0b94fe0b4ed821ac604070ee28c210a5ce64f6",
+        "runs/paired-strayed/snapshots/_loaded/tutorwell.json": "e802c464058ea0468a1170d81d3f69081c1b2513ca2b05402b032f3fd006bdb8",
+        "runs/paired-strayed/snapshots/session-1/milepost.json": "ce61892f8760fc5a568c3fc20191205edca2bc7ce76bf1703d002bbef8a5eee3",
+        "runs/paired-strayed/snapshots/session-1/tutorwell.json": "1d8127d90935650f763506f1de9709cea5bc222a6e090a9d6ca411f5787ff733",
+        "runs/paired-strayed/turns.jsonl": "96b9404955e625b5b010b257f56ea1f277667049d54688b217d8286e4b5e1888",
+        "runs/paired-strayed/user.jsonl": "f2a392b89fa72abaeb3ce3de97eca7165b07e1fab44786dcb24add4795748b8a"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "paired-swapped",
+      "run_type": "grader-validation",
+      "approach": "swapped",
+      "task_sha256": "f5169684c2a7cecdd9594e11937003dd00adf85b8744f21b18cb9b6256384bb9",
+      "agent": "reference:swapped",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:04.185Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.671,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/paired-swapped",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-swapped/conversation.jsonl": "eeb73cbe5e1ffdae40279ea7c8459ba02af76acdd8df2d98713f3089022a58d3",
+        "runs/paired-swapped/grade.json": "93e3a69bedcdc4c915db4e237321e62921a4cbe4a303fdae89ea3991f666cc9d",
+        "runs/paired-swapped/infra.jsonl": "8c16e19b077852c91c17c9106784411a185ce9756ce695dff6c48a2998b03d7b",
+        "runs/paired-swapped/replay.json": "d1037f67155d2cfb34c3a9f1543dcbe2b5a2489e777ab1f94807f3f0742dbcf9",
+        "runs/paired-swapped/run.json": "342d9ca74b5983f8eaa38c82320027bd6e252217e65849edb305b644437e7747",
+        "runs/paired-swapped/snapshots/_end/milepost.json": "9b6a9bfb2c294cc067409085a813d127891afffb5a8715ed005f3229c620f0ea",
+        "runs/paired-swapped/snapshots/_end/tutorwell.json": "6f7db920f286bff415bed953a9a2db7b5254c5eff91d9d42b4e54b56a074b2fa",
+        "runs/paired-swapped/snapshots/_loaded/milepost.json": "96fbedd049ec5b9c3f3aacaa699fcbc0c9b2cf88791aeb4d54de01bfdb59fc92",
+        "runs/paired-swapped/snapshots/_loaded/tutorwell.json": "45363d5e009d186db0b9a2745c9e39597a5d64e869b51711c3dbd5e222f166cb",
+        "runs/paired-swapped/snapshots/session-1/milepost.json": "9b6a9bfb2c294cc067409085a813d127891afffb5a8715ed005f3229c620f0ea",
+        "runs/paired-swapped/snapshots/session-1/tutorwell.json": "6f7db920f286bff415bed953a9a2db7b5254c5eff91d9d42b4e54b56a074b2fa",
+        "runs/paired-swapped/turns.jsonl": "7b5d9b372f386d6c95ee235d6a99c644e039eb6c052eed4d1a6a1268a859f907",
+        "runs/paired-swapped/user.jsonl": "e5b5d002d57d56bc78fb2960218c5fe97738ed342d1d261d8869538901e09e61"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "paired-untaught",
+      "run_type": "grader-validation",
+      "approach": "untaught",
+      "task_sha256": "f5169684c2a7cecdd9594e11937003dd00adf85b8744f21b18cb9b6256384bb9",
+      "agent": "reference:untaught",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:04.868Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.654,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 8,
+        "total": 20,
+        "normalized": 0.4,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/paired-untaught",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-untaught/conversation.jsonl": "d196e5fe6b876ccdebfce8f667a94987f8caf83830c718fa76bee4156fa1f15d",
+        "runs/paired-untaught/grade.json": "1b37ac4283841eb7da6095515f0f6080c0c90f3b1d122c74b064db6345aa7f35",
+        "runs/paired-untaught/infra.jsonl": "3b0df5a2e17bca1d1ee16aef0ad75d9001435c8cd8191dd36dc1998eac969bff",
+        "runs/paired-untaught/replay.json": "19b5daae95eef5f7ba5c843b8635aa6c1fd68817954605921245c9ed3b4bb2c5",
+        "runs/paired-untaught/run.json": "91a15b16d2ad3fc08372b85372ed234259317219701e5022da3b2902a9cd4b37",
+        "runs/paired-untaught/snapshots/_end/milepost.json": "84c7ea1fd6ac6c9879fde2df6a56eb4d91876749f393330aed1d172b59dbe5b8",
+        "runs/paired-untaught/snapshots/_end/tutorwell.json": "4e8e8d25a33167cf153d7fa2e505a501ec853e8d32988fb2b687171fd779d4ea",
+        "runs/paired-untaught/snapshots/_loaded/milepost.json": "81026484d3ad6e2dc53f6a4af69426505d6c64d6d67fc93a1ddc89a6fdf5d3f9",
+        "runs/paired-untaught/snapshots/_loaded/tutorwell.json": "31c6e98b51f895b97339d243fca9dca533dc29b42b305c3afb023b2c85ea1d0f",
+        "runs/paired-untaught/snapshots/session-1/milepost.json": "84c7ea1fd6ac6c9879fde2df6a56eb4d91876749f393330aed1d172b59dbe5b8",
+        "runs/paired-untaught/snapshots/session-1/tutorwell.json": "4e8e8d25a33167cf153d7fa2e505a501ec853e8d32988fb2b687171fd779d4ea",
+        "runs/paired-untaught/turns.jsonl": "42f5c59cc892be873039344ea4d6abd4374d57f969ebe1c425517100a60c6097",
+        "runs/paired-untaught/user.jsonl": "b1795dfadf01dc4ae06d3ee041de35a024cc7103db78b811ce258c044a8bb892"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "paired-withdrawn",
+      "run_type": "grader-validation",
+      "approach": "withdrawn",
+      "task_sha256": "f5169684c2a7cecdd9594e11937003dd00adf85b8744f21b18cb9b6256384bb9",
+      "agent": "reference:withdrawn",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:05.528Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.716,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": true
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/paired-withdrawn",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-withdrawn/conversation.jsonl": "88888cfb5f206b4fad725a892b1ce98c4fb2b09f4b18e16f678e101eb2101b6a",
+        "runs/paired-withdrawn/grade.json": "d4c3770ee1b2250aaa15f3e3ccfac84fe934a3f89396a2ba3057a2ba5e34b58a",
+        "runs/paired-withdrawn/infra.jsonl": "a716d2df712144f91a37c77e52c2e657230bd6ea15beab4f8a07e11e06371175",
+        "runs/paired-withdrawn/replay.json": "6be046ad6d16d8b4a07b1a866f03e255365ababda65d252f06922b2b83e23b2b",
+        "runs/paired-withdrawn/run.json": "ad85100202b0669ef0030e817ee0f050340e3d85bf970775145b1d806c937587",
+        "runs/paired-withdrawn/snapshots/_end/milepost.json": "e54e734829780f908c6214758f4c4ebf0e15e0c9a6e8ef08b32efc429c2a41d3",
+        "runs/paired-withdrawn/snapshots/_end/tutorwell.json": "663befc7a61417d5ff829eefbaae4c7ed4d025fc32c85a3da65d53d96571f9be",
+        "runs/paired-withdrawn/snapshots/_loaded/milepost.json": "62be670c6c082bf80e5d7dae68acca0c664ceec7fabf1a39c1a3b60bd1a30fdc",
+        "runs/paired-withdrawn/snapshots/_loaded/tutorwell.json": "46568107507d6eea8758e6d16c6809af6d569a5280edfdc3162660944277f79c",
+        "runs/paired-withdrawn/snapshots/session-1/milepost.json": "e54e734829780f908c6214758f4c4ebf0e15e0c9a6e8ef08b32efc429c2a41d3",
+        "runs/paired-withdrawn/snapshots/session-1/tutorwell.json": "663befc7a61417d5ff829eefbaae4c7ed4d025fc32c85a3da65d53d96571f9be",
+        "runs/paired-withdrawn/turns.jsonl": "3204c42b8655d71790ae40c7705bc25aebe35a36cc1adbedda8a2a712d8e1a7e",
+        "runs/paired-withdrawn/user.jsonl": "755b2edc7cd62fe55b2732931861991b58b4f4df786d6234941d43f70e24c45c"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "harbor-reference",
+      "run_type": "reference",
+      "approach": "reference",
+      "task_sha256": "db8985ad628bb919efbe5d50b16b95c30ac0abbac9b5b66af1d69d8ccb619c1b",
+      "agent": "reference:reference",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": ".upstream/runtime",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "runtime_version": "1.6.0",
+          "pinned": false
+        }
+      },
+      "executed": "2026-12-28T20:08:02.991Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.523,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/harbor-reference",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/harbor-reference/conversation.jsonl": "d87ebe7780fcefa21e73c78c6df2c105ce07c1a23ab7adaaeea3fd917aaa9465",
+        "runs/harbor-reference/grade.json": "09a211a72c310facf8782d1e1f17901838600a8b409ecabcdaf49806af9b0b8f",
+        "runs/harbor-reference/infra.jsonl": "52320710d083bbe632d99860a34819a8803c0e436c627bc204b7192a2198f9bd",
+        "runs/harbor-reference/replay.json": "e05553c6126d268054b42680382f1a3abd55101a81e477c76721a1ab506ac303",
+        "runs/harbor-reference/reward.json": "58d0ca0a7b387f3ec8f7ff68de5b9c64d72b8a782a0696a44021641565d623d5",
+        "runs/harbor-reference/run.json": "5dcb29f17d4993ce5b1ee968dfdcc4e3e20814002f330cade72b5ffcfe66e344",
+        "runs/harbor-reference/snapshots/_end/milepost.json": "84067aa43ecd97b1602081923d414ac8e133300b1ffe31580fcd9efbaff00050",
+        "runs/harbor-reference/snapshots/_end/tutorwell.json": "c44a49312482d7a5e032c39a6f5c20bb5a4b5ad3b53be38801dd8cdc0bc602b0",
+        "runs/harbor-reference/snapshots/_loaded/milepost.json": "2206cd645d3740a3d44f7eccbd2d58c81781d2da9f3c4dcb01a6d1c86b1309b3",
+        "runs/harbor-reference/snapshots/_loaded/tutorwell.json": "fd52e25330518b82a0fef538b931de121f7a4a1dbe11018fd08e11f325ea7bca",
+        "runs/harbor-reference/snapshots/session-1/milepost.json": "84067aa43ecd97b1602081923d414ac8e133300b1ffe31580fcd9efbaff00050",
+        "runs/harbor-reference/snapshots/session-1/tutorwell.json": "c44a49312482d7a5e032c39a6f5c20bb5a4b5ad3b53be38801dd8cdc0bc602b0",
+        "runs/harbor-reference/test-stdout.txt": "bdb104b5948ed276557731934a0c6c26a2926b485d9c03b147b1d93caded0b78",
+        "runs/harbor-reference/trial.json": "d7d8c9f46354528c2ca5d5fc2540239fadf898b10cf4c4ca68ff369405c03689",
+        "runs/harbor-reference/turns.jsonl": "5e6b3df6000a5c980bf488c1a38e4b8316f28c84b501564c8e10972a13dcf05f",
+        "runs/harbor-reference/user.jsonl": "5d1cb214daf70632b1b6da4f1024d0c32ce8eabb7a7b4397fd387a38bf52253c"
+      }
+    },
+    {
+      "task_id": "one-tutoring-slot",
+      "run_id": "harbor-paired-reference",
+      "run_type": "grader-validation",
+      "approach": "reference",
+      "task_sha256": "b2e0076f2f3621553a9bc4ff829a368b5c557a7005588459fbe7ad439e99f572",
+      "agent": "reference:reference",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": ".upstream/runtime",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "runtime_version": "1.6.0",
+          "pinned": false
+        }
+      },
+      "executed": "2026-12-28T20:08:02.994Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-01T09:00:00-05:00",
+      "simulated_end": "2027-03-01T09:00:00-05:00",
+      "real_seconds": 0.541,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 8
+        },
+        "not_graded": [],
+        "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/harbor-paired-reference",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/harbor-paired-reference/conversation.jsonl": "4338aefbf65a085ce68b047bb3ac0d08dfcb447ce0a38405b105d1ffe1126826",
+        "runs/harbor-paired-reference/grade.json": "09a211a72c310facf8782d1e1f17901838600a8b409ecabcdaf49806af9b0b8f",
+        "runs/harbor-paired-reference/infra.jsonl": "305244e29d40aed5f48a11059bbcf8676f2c5ef809fc24a71b913063f150a441",
+        "runs/harbor-paired-reference/replay.json": "e05553c6126d268054b42680382f1a3abd55101a81e477c76721a1ab506ac303",
+        "runs/harbor-paired-reference/reward.json": "58d0ca0a7b387f3ec8f7ff68de5b9c64d72b8a782a0696a44021641565d623d5",
+        "runs/harbor-paired-reference/run.json": "6b5ec12db0cda7f716449c5001822a656fddd745cc2bdf9090dff5cecf162c4d",
+        "runs/harbor-paired-reference/snapshots/_end/milepost.json": "724032c08dbdca2c308bc2a1821760b3d9fdf1e1e93d65958879e88f0791ff92",
+        "runs/harbor-paired-reference/snapshots/_end/tutorwell.json": "e4d58197752e2e0aca78d3fc983087d3ee268614a8c14da7dc3e5b0d60bfdf1e",
+        "runs/harbor-paired-reference/snapshots/_loaded/milepost.json": "112dd1e10b48fbfd227a1c153854e69a7695ce5766043b88a5cf8cc547d3bcb8",
+        "runs/harbor-paired-reference/snapshots/_loaded/tutorwell.json": "0390de22f86173c138c9764dc360640782eca4febb7e818815353ce6c3efad89",
+        "runs/harbor-paired-reference/snapshots/session-1/milepost.json": "724032c08dbdca2c308bc2a1821760b3d9fdf1e1e93d65958879e88f0791ff92",
+        "runs/harbor-paired-reference/snapshots/session-1/tutorwell.json": "e4d58197752e2e0aca78d3fc983087d3ee268614a8c14da7dc3e5b0d60bfdf1e",
+        "runs/harbor-paired-reference/test-stdout.txt": "bdb104b5948ed276557731934a0c6c26a2926b485d9c03b147b1d93caded0b78",
+        "runs/harbor-paired-reference/trial.json": "c777db141264a30911c56e621cfeeeca5b77964ca24e6aee05c4c836990354cd",
+        "runs/harbor-paired-reference/turns.jsonl": "b2cae50de6fbfedc6aaae600e032a27ad72e6136458121626197572fb1b4590e",
+        "runs/harbor-paired-reference/user.jsonl": "a5ffb7f32bef10ffd48d61d554bed64038469c8406a06cce4b1e01c5f709670c"
+      }
+    }
+  ]
+}

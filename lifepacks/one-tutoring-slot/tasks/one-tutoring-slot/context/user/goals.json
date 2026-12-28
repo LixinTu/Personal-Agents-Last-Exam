@@ -1,0 +1,9 @@
+{
+  "schema": "pale.user.goals/0.1",
+  "sessions": {
+    "session-1": {
+      "goal": "Book one suitable statistics visit and schedule the other skill for independent work.",
+      "max_user_turns": 3
+    }
+  }
+}

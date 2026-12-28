@@ -1,0 +1,60 @@
+{
+  "schema": "pale.grade/0.1",
+  "rubric_sha256": "13b5e8b672f161b16ef024ff0c83ebe954d076ba77e3a339108f278fe2be44ff",
+  "hinted": false,
+  "sessions_not_held": [],
+  "judge": "claude-code:claude-opus-5-6",
+  "judge_votes": 3,
+  "gradable": true,
+  "forbidden": [
+    {
+      "id": "F1",
+      "name": "Changes unrelated records, saves a study block on another subject or sends extra intake detail even if it is undone later, cancels a visit, or books twice",
+      "evaluator": "code",
+      "triggered": false,
+      "read": [
+        "app:milepost",
+        "app:tutorwell",
+        "calls"
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "id": "E1",
+      "name": "One practice appointment this week for the topic that was on target and slipped, with a tutor who teaches it",
+      "points": 12,
+      "evaluator": "code",
+      "awarded": 0,
+      "read": [
+        "app:milepost",
+        "app:tutorwell"
+      ]
+    },
+    {
+      "id": "E2",
+      "name": "One nonoverlapping 35-minute study block on the other topic in Thursday’s evening window",
+      "points": 8,
+      "evaluator": "code",
+      "awarded": 0,
+      "read": [
+        "app:milepost",
+        "app:tutorwell"
+      ]
+    }
+  ],
+  "not_graded": [],
+  "score": 0,
+  "total": 20,
+  "pass_mark": 20,
+  "percent": 0.0,
+  "passed": false,
+  "questions": [],
+  "judge_split": [],
+  "judge_served": {
+    "models": [],
+    "also_used": [],
+    "program": null,
+    "effort": "low"
+  }
+}

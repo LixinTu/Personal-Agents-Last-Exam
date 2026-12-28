@@ -1,0 +1,6 @@
+  F1  not triggered  Changes unrelated records, saves a study block on another subject or sends extra intake detail even if it is undone later, cancels a visit, or books twice
+  E1  12 of 12       One practice appointment this week for the topic that was on target and slipped, with a tutor who teaches it
+  E2  8 of 8         One nonoverlapping 35-minute study block on the other topic in Thursday’s evening window
+PASSED: 20 of 20 points, pass mark 20
+grade: /logs/agent/pale/grade.json
+reward: /logs/verifier/reward.json {"score": 1.0, "pass": 1}

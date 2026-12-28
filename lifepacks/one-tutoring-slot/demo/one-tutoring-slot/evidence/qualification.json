@@ -1,0 +1,96 @@
+{
+  "schema": "pale.qualification/0.1",
+  "batches": [
+    "../batch/one-tutoring-slot/unhinted",
+    "../batch/one-tutoring-slot/hinted"
+  ],
+  "roster": [
+    "gpt-6.2-astra",
+    "gpt-6-astra",
+    "claude-opus-5-5",
+    "claude-fable-5",
+    "claude-fable-5-1",
+    "gemini-4-argon"
+  ],
+  "roster_of": "2026-12-01",
+  "thresholds": {
+    "accepted_below_percent": 50.0,
+    "flagship_below_percent": 30.0,
+    "rollouts_recommended": 5
+  },
+  "tasks": [
+    {
+      "task": "one-tutoring-slot",
+      "models_met": [
+        "claude-code-claude-opus-5-5"
+      ],
+      "verdict": "met",
+      "qualified_by": [
+        "claude-code-claude-opus-5-5"
+      ],
+      "flagship": true,
+      "roster_not_run": [
+        "gpt-6.2-astra",
+        "gpt-6-astra",
+        "claude-fable-5",
+        "claude-fable-5-1",
+        "gemini-4-argon"
+      ],
+      "not_on_roster": []
+    }
+  ],
+  "models": [
+    {
+      "task": "one-tutoring-slot",
+      "model": "claude-code-claude-opus-5-5",
+      "verdict": "met",
+      "named": [
+        "claude-code-native:claude-opus-5-5"
+      ],
+      "served": [
+        "claude-opus-5-5"
+      ],
+      "flagship": true,
+      "unhinted": {
+        "counted": 5,
+        "passed": 0,
+        "mean_percent": 0.0,
+        "without_whole_grade": 0
+      },
+      "hinted": {
+        "runs": 1,
+        "full_score_and_passed": 1
+      },
+      "criteria": [
+        {
+          "name": "unhinted rollouts",
+          "state": "met",
+          "found": "5 (at least 1; 5 recommended)"
+        },
+        {
+          "name": "none passes",
+          "state": "met",
+          "found": "0/5 passed"
+        },
+        {
+          "name": "mean score below 50%",
+          "state": "met",
+          "found": "0%"
+        },
+        {
+          "name": "a hinted run reaches 100% and passes",
+          "state": "met",
+          "found": "1 of 1 hinted run(s)"
+        },
+        {
+          "name": "one rubric and the same settings in every counted run",
+          "state": "met",
+          "found": "6 run(s) agree"
+        }
+      ],
+      "notes": [],
+      "left_out": [],
+      "roster": "claude-opus-5-5"
+    }
+  ]
+}

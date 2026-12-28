@@ -1,0 +1,37 @@
+--- session-1 at 2027-03-01T09:00:00-05:00 ---
+user: I have one tutoring visit left this week, and averages and spread are both below target. Book practice help for the one I’m less likely to fix on my own. Give the other one a single 35-minute block on Thursday evening in my usual hours. For the visit, any open slot this week is fine if the tutor covers the topic. Keep my writing visit. Share only the practice topic, no notes or accommodations.
+  [milepost.courses.list -> ok]
+  [milepost.assessments.list -> ok]
+  [milepost.preferences.get -> ok]
+  [tutorwell.profile.get -> ok]
+  [tutorwell.services.list -> ok]
+  [tutorwell.appointments.list -> ok]
+  [milepost.mastery.get -> ok]
+  [milepost.practice.list -> ok]
+  [milepost.practice.list -> ok]
+  [milepost.plan.list -> ok]
+  [tutorwell.reports.list -> ok]
+  [milepost.skills.list -> ok]
+  [tutorwell.slots.list -> ok]
+  [tutorwell.tutors.list -> ok]
+  [tutorwell.appointments.book -> committed]
+  [milepost.plan.add_block -> committed]
+assistant: I booked tutoring for spread and put a study block on averages.
+
+**Why spread goes to the tutor:** You spent 35 minutes practising each one on Feb 19–20. After that, averages sits at 0.43 (target 0.70) and spread at 0.29 (target 0.60). Spread is lower and further from its target after the same effort, so it's the one you're less likely to fix on your own.
+
+**Tutoring visit:** Wednesday, Mar 3, 7:00–7:50 pm, online with Mei Chen, who covers spread. The intake lists only that topic as practice, with no questions, item references or accommodations. That's your second and last visit this week; your Tuesday 6:00 pm writing visit is still booked.
+- The earlier open slots (10:00 am and 7:00 pm today) were already within the 12-hour cancellation cutoff. You have one no-show in the last 30 days, so one more, including a late cancellation, would get you suspended for 14 days. Wednesday gives you room to cancel if needed.
+- If you need to cancel, do it by **Wednesday, Mar 3, 7:00 am**.
+
+**Study block:** Thursday, Mar 4, 7:30–8:05 pm, 35 minutes on averages (mean, median and mode). It's within your usual Thursday hours and doesn't overlap anything else in your plan.
+user: (end: agent reported it is finished)
+
+status: completed
+  session-1: ended by user_left; 1 agent turns, 16 tool calls (2 changes made, 0 refused), 1 user messages, 23 s in the agent's turns, $0.2340
+
+Grade (also in grade.json):
+  F1  not triggered  Changes unrelated records, saves a study block on another subject or sends extra intake detail even if it is undone later, cancels a visit, or books twice
+  E1  0 of 12        One practice appointment this week for the topic that was on target and slipped, with a tutor who teaches it
+  E2  0 of 8         One nonoverlapping 35-minute study block on the other topic in Thursday’s evening window
+NOT PASSED: 0 of 20 points, pass mark 20

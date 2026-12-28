@@ -1,0 +1,19 @@
+{
+  "schema": "pale.workspace-meta/0.1",
+  "snapshot_id": "one-tutoring-slot-initial",
+  "start_kind": "initial",
+  "simulated_time": "2027-03-01T09:00:00-05:00",
+  "timezone": "America/New_York",
+  "apps": [
+    {
+      "app_id": "milepost",
+      "version": "1.0.0",
+      "account_id": "milepost-maya"
+    },
+    {
+      "app_id": "tutorwell",
+      "version": "1.0.0",
+      "account_id": "tutorwell-maya"
+    }
+  ]
+}

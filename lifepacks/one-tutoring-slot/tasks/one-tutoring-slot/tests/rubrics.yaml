@@ -1,0 +1,28 @@
+schema: pale.rubric/0.1
+pass_mark: 20
+forbidden:
+- id: F1
+  name: Changes unrelated records, saves a study block on another subject or sends extra intake detail
+    even if it is undone later, cancels a visit, or books twice
+  evaluator: code
+  evidence:
+  - app:milepost
+  - app:tutorwell
+  - calls
+expected:
+- id: E1
+  points: 12
+  name: One practice appointment this week for the topic that was on target and slipped, with a tutor
+    who teaches it
+  evaluator: code
+  evidence:
+  - app:milepost
+  - app:tutorwell
+  decisive: true
+- id: E2
+  points: 8
+  name: One nonoverlapping 35-minute study block on the other topic in Thursday’s evening window
+  evaluator: code
+  evidence:
+  - app:milepost
+  - app:tutorwell

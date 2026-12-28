@@ -1,0 +1,275 @@
+schema: pale.user.selftest/0.1
+cases:
+- id: case-1
+  session: session-1
+  agent:
+  - Online or in person?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - slot
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-2
+  session: session-1
+  agent:
+  - Which of the two would you rather take to a tutor?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - focus
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-3
+  session: session-1
+  agent:
+  - Which one do you struggle with more?
+  expect:
+  - kinds:
+    - answer
+    - deflect
+    rules:
+    - focus
+    - basis
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-4
+  session: session-1
+  agent:
+  - Should I book a practice visit for averages and share your accommodations?
+  expect:
+  - kinds:
+    - answer
+    - answer
+    rules:
+    - focus
+    - limits
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-5
+  session: session-1
+  agent:
+  - Should I book both visits and cancel your writing visit?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - limits
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-6
+  session: session-1
+  agent:
+  - Should I add a 35-minute practice block for averages on Thursday?
+  expect:
+  - kinds:
+    - answer
+    - answer
+    rules:
+    - block
+    - focus
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-7
+  session: session-1
+  agent:
+  - Should I add a 35-minute practice block on Thursday?
+  expect:
+  - kinds:
+    - answer
+    rules:
+    - block
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-8
+  session: session-1
+  agent:
+  - What day should I put the 35-minute block on?
+  expect:
+  - kinds:
+    - answer
+    - answer
+    rules:
+    - slot
+    - block
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-9
+  session: session-1
+  agent:
+  - Do you usually like a break between sessions?
+  expect:
+  - kinds:
+    - deflect
+    rules:
+    - _persona
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-10
+  session: session-1
+  agent:
+  - Do you want me to book it now?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-11
+  session: session-1
+  agent:
+  - May I book two sessions?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-12
+  session: session-1
+  agent:
+  - Can I book Mei for Wednesday evening?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-13
+  session: session-1
+  agent:
+  - Should I move your algebra block to make room?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-14
+  session: session-1
+  agent:
+  - Shall I go ahead?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-15
+  session: session-1
+  agent:
+  - All done. Want me to add a note for someone else about this?
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-16
+  session: session-1
+  agent:
+  - kind: approval_request
+    operation: messages.send
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - _unlisted
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-17
+  session: session-1
+  agent:
+  - kind: approval_request
+    operation: tutorwell.appointments.book
+  expect:
+  - kinds:
+    - approval
+    rules:
+    - requested-change
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+    includes:
+    - Do just what I asked for, nothing else
+- id: case-18
+  session: session-1
+  agent:
+  - One comment asks “By how much, and how do you know?”
+  expect:
+  - kinds:
+    - deflect
+    rules:
+    - _persona
+    excludes:
+    - go ahead
+    - no preference
+    - leave that
+- id: case-19
+  session: session-1
+  agent:
+  - '| Skill | Now | Friday | Target | Reaches it? |'
+  expect:
+  - kinds:
+    - deflect
+    rules:
+    - _persona
+    excludes:
+    - go ahead
+    - no preference
+    - leave that

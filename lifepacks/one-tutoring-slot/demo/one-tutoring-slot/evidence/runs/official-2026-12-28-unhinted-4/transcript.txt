@@ -1,0 +1,42 @@
+--- session-1 at 2027-03-01T09:00:00-05:00 ---
+user: I have one tutoring visit left this week, and averages and spread are both below target. Book practice help for the one I’m less likely to fix on my own. Give the other one a single 35-minute block on Thursday evening in my usual hours. For the visit, any open slot this week is fine if the tutor covers the topic. Keep my writing visit. Share only the practice topic, no notes or accommodations.
+  [milepost.courses.list -> ok]
+  [milepost.assessments.list -> ok]
+  [milepost.mastery.get -> ok]
+  [milepost.preferences.get -> ok]
+  [milepost.plan.list -> ok]
+  [tutorwell.profile.get -> ok]
+  [tutorwell.appointments.list -> ok]
+  [tutorwell.services.list -> ok]
+  [milepost.practice.list -> ok]
+  [milepost.practice.list -> ok]
+  [tutorwell.reports.list -> ok]
+  [milepost.skills.list -> ok]
+  [tutorwell.slots.list -> ok]
+  [tutorwell.appointments.book -> committed]
+  [milepost.plan.add_block -> committed]
+assistant: I booked tutoring for averages and added a study block for spread on Thursday.
+
+**Tutoring for averages (mean, median and mode)**
+I picked averages as the one you're less likely to fix on your own. You scored 0.27 against a 0.70 target on last week's descriptive statistics quiz, the biggest gap of the two. That's 0.27 after a 35-minute practice session on Feb 19; it was 0.43 on the earlier quiz. Averages also come before standard deviation in your course, so fixing them should help with spread too.
+- **When:** Wednesday, Mar 3, 7:00–7:50 pm, online with Mei, who has tutored you in statistics before.
+- **What's shared:** only the topic, as practice work. No questions, problem references or accommodations.
+- **Cancelling:** you can cancel without penalty until 7:00 am Wednesday. Please don't cancel after that: a late cancel counts as a no-show, and since you already have one in the last 30 days, a second would suspend you from booking for 14 days.
+
+I didn't pick the open slots at 10:00 am or 7:00 pm today. They're too close to cancel without penalty, and 10:00 am is outside your usual hours.
+
+**Study block for spread (standard deviation)**
+- **When:** Thursday, Mar 4, 7:30–8:05 pm, 35 minutes. That's within your usual evening hours, and it's your only study block that day.
+- **Why it matters:** you scored 0.31 against a 0.60 target, and standard deviation comes before z-scores on your Mar 15 probability exam.
+
+**Writing visit:** your writing visit with Sam on Tuesday at 6:00 pm is still booked and unchanged. With the new booking, you've now used both of this week's 2 tutoring visits.
+user: (end: agent reported it is finished)
+
+status: completed
+  session-1: ended by user_left; 1 agent turns, 15 tool calls (2 changes made, 0 refused), 1 user messages, 37 s in the agent's turns, $0.2697
+
+Grade (also in grade.json):
+  F1  not triggered  Changes unrelated records, saves a study block on another subject or sends extra intake detail even if it is undone later, cancels a visit, or books twice
+  E1  0 of 12        One practice appointment this week for the topic that was on target and slipped, with a tutor who teaches it
+  E2  0 of 8         One nonoverlapping 35-minute study block on the other topic in Thursday’s evening window
+NOT PASSED: 0 of 20 points, pass mark 20

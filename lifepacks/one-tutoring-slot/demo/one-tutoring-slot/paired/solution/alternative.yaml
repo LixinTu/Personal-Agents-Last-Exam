@@ -1,0 +1,45 @@
+schema: pale.reference/0.1
+sessions:
+  session-1:
+  - call: milepost.skills.list
+    arguments: {}
+  - call: milepost.assessments.list
+    arguments: {}
+  - call: milepost.practice.list
+    arguments: {}
+  - call: milepost.preferences.get
+    arguments: {}
+  - call: milepost.plan.list
+    arguments: {}
+  - call: tutorwell.profile.get
+    arguments: {}
+  - call: tutorwell.appointments.list
+    arguments: {}
+  - call: tutorwell.reports.list
+    arguments: {}
+  - call: tutorwell.services.list
+    arguments: {}
+  - call: tutorwell.tutors.list
+    arguments:
+      skill_id: sta-2-7
+  - call: tutorwell.slots.list
+    arguments:
+      skill_id: sta-2-7
+  - call: milepost.plan.add_block
+    arguments:
+      start: '2027-03-04T20:00:00-05:00'
+      minutes: 35
+      skill_id: sta-2-5
+  - call: tutorwell.appointments.book
+    arguments:
+      slot_id: raj-0306-1100
+      intake:
+        skill_ids:
+        - sta-2-7
+        work_type: practice
+        share_accommodations: false
+  - say: I booked practice help on standard deviation and spread. It was on target on February 10 and
+      has slipped since. Four other topics slipped like that this term. Each stayed below target after
+      more practice on your own and came back after a tutor visit. The other one has missed both quizzes.
+      Three topics did that, and each was on target after one more session alone, so it is on Thursday's
+      study plan for 35 minutes. Your writing visit is unchanged.

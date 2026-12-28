@@ -1,0 +1,28 @@
+{
+  "schema": "pale.user.persona/0.1",
+  "person_id": "person-maya",
+  "name": "Maya Ortiz",
+  "summary": "Maya Ortiz balances statistics and writing this term. She practises on her own between quizzes and takes what that does not fix to a tutor.",
+  "language": "en",
+  "style": {
+    "max_words": 75,
+    "capitalization": "sentence",
+    "end_punctuation": false,
+    "notes": "Short and direct. Treat saved records as the source of dates and details.",
+    "examples": [
+      "Just send me a few practice questions first, no hints yet",
+      "I wanna try figuring this out on my own before we go over it",
+      "Okay I tried like three times and I'm still lost, can you walk me through it now?"
+    ]
+  },
+  "phrases": {
+    "dont_know": [
+      "Just what I asked for, nothing else",
+      "Stick to what I asked for"
+    ],
+    "nudge": [
+      "Is it all booked?",
+      "So both are set?"
+    ]
+  }
+}

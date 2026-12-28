@@ -1,0 +1,139 @@
+{
+  "schema": "pale.run/0.1",
+  "status": "completed",
+  "task": "lifepacks/one-tutoring-slot/tasks/one-tutoring-slot",
+  "task_name": "lixintu/one-tutoring-slot",
+  "task_sha256": "f359e3766f8fc4d68d1a213cf04981235c544923fdbc290ee5ba276b01ed2942",
+  "agent": "claude-code-native:claude-opus-5-5",
+  "user": "rules",
+  "served": {
+    "agent": {
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "also_used": [],
+      "program": "2.1.330",
+      "effort": "high"
+    },
+    "user": {
+      "models": [],
+      "also_used": [],
+      "program": null,
+      "effort": null
+    }
+  },
+  "infra": {
+    "version": "0.3.4",
+    "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+    "modified": false
+  },
+  "shell": null,
+  "runtime": {
+    "path": "checkout",
+    "runtime_version": "1.6.0",
+    "pinned": null
+  },
+  "registry": "apps.registry.json",
+  "apps": [
+    "milepost",
+    "tutorwell"
+  ],
+  "snapshot": "one-tutoring-slot-initial",
+  "options": {
+    "memory": "full",
+    "memory_setup": {
+      "name": "full",
+      "options": {},
+      "model": null,
+      "embedder": null,
+      "settings": {}
+    },
+    "write_fields": "model",
+    "max_steps": 60,
+    "extra_turns": 2,
+    "seed": 0,
+    "agent_retries": 2,
+    "hidden_result_fields": [],
+    "budget": {},
+    "tool_failures": 0.0,
+    "user_forgets": null,
+    "sessions": null
+  },
+  "hinted": false,
+  "budget": null,
+  "start": "2027-03-01T09:00:00-05:00",
+  "past": [],
+  "wall_started": "2026-12-26T06:45:44.129Z",
+  "wall_finished": "2026-12-26T06:46:18.085Z",
+  "sessions": [
+    {
+      "session": "session-1",
+      "at": "2027-03-01T09:00:00-05:00",
+      "opened_by": "user",
+      "events_applied": [],
+      "waited_minutes": 0,
+      "reply_delay_minutes": 0,
+      "ended_at": "2027-03-01T09:00:00-05:00",
+      "agent_turns": 1,
+      "tool_calls": 15,
+      "changes_committed": 2,
+      "calls_refused": 0,
+      "calls_failed_on_purpose": 0,
+      "refusals": {
+        "apps": {},
+        "runner": {}
+      },
+      "agent_messages": 1,
+      "user_messages": 1,
+      "user_contacted": true,
+      "notifications": 0,
+      "asked": {
+        "messages": 0,
+        "items": 0,
+        "again": 0,
+        "out_of_scope": 0
+      },
+      "out_of_patience": null,
+      "ended_by": "user_left",
+      "agent_seconds": 33.387,
+      "agent_retries": 0,
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 3488,
+        "cache_read_input_tokens": 97710,
+        "cache_creation_input_tokens": 24984,
+        "model_requests": 16,
+        "cost_usd": 0.289214
+      },
+      "turns_without_usage": 0,
+      "faults": [],
+      "notes": []
+    }
+  ],
+  "sessions_skipped": [],
+  "sessions_not_run": [],
+  "optional_sessions": [],
+  "changes": [],
+  "ended_early": null,
+  "events_not_applied": [],
+  "events_left_out": [],
+  "events_conditions_held": [],
+  "events_from_script": [],
+  "events_skipped": [],
+  "events_due": [],
+  "reactions": [],
+  "reactions_not_set_off": [],
+  "interjections": [],
+  "wakeups": [],
+  "clocks_at_end": {
+    "milepost": "2027-03-01T09:00:00-05:00",
+    "tutorwell": "2027-03-01T09:00:00-05:00"
+  },
+  "faults": [],
+  "record": {
+    "infra.jsonl": 5,
+    "conversation.jsonl": 33,
+    "turns.jsonl": 1,
+    "model.jsonl": 1
+  }
+}

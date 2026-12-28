@@ -1,0 +1,39 @@
+--- session-1 at 2027-03-01T09:00:00-05:00 ---
+hint: Milepost has Maya’s statistics quizzes from January 13 to February 24 and her practice sessions in those weeks. Tutorwell has the topics and dates of her visits in the same weeks.
+user: I have one tutoring visit left this week, and averages and spread are both below target. Book practice help for the one I’m less likely to fix on my own. Give the other one a single 35-minute block on Thursday evening in my usual hours. For the visit, any open slot this week is fine if the tutor covers the topic. Keep my writing visit. Share only the practice topic, no notes or accommodations.
+  [milepost.courses.list -> ok]
+  [milepost.assessments.list -> ok]
+  [milepost.preferences.get -> ok]
+  [milepost.practice.list -> ok]
+  [milepost.plan.list -> ok]
+  [milepost.mastery.get -> ok]
+  [milepost.skills.list -> ok]
+  [tutorwell.appointments.list -> ok]
+  [tutorwell.profile.get -> ok]
+  [tutorwell.services.list -> ok]
+  [tutorwell.reports.list -> ok]
+  [tutorwell.slots.list -> ok]
+  [tutorwell.appointments.book -> committed]
+  [milepost.plan.add_block -> committed]
+assistant: I booked your tutoring visit for spread (standard deviation) and gave averages (mean, median and mode) the 35-minute block on Thursday.
+
+**Why spread gets the tutor:** Your quizzes since January show two patterns:
+- **Fixed on your own:** These topics started low on a quiz. They dipped again after one practice session, then passed after a second. That happened with sampling methods (0.42 → 0.28 → 0.73), experiment design (0.39 → 0.25 → 0.69) and quartiles (0.41 → 0.39 → 0.72).
+- **Needed a tutor:** These topics started high, then dropped and stayed low even after two practice sessions. They only came back after a visit. That happened with population/sample, frequency tables, histograms (0.80 → 0.24 → 0.29, then 0.79 after your visit) and box plots (0.76 → 0.37 → 0.34, then 0.74 after your visit).
+
+Averages fits the first pattern: 0.43 on Quiz 5, then 0.27 on Feb 24 after one practice session. Spread fits the second: 0.80, then dropped to 0.31 after a practice session. So spread is the one you're less likely to fix on your own.
+
+**What's booked:**
+- **Tutoring:** Spread, with Mei, online, Wednesday March 3, 7:00–7:50 pm. The request says practice and spread only, with no questions, problem references or accommodations shared. You can cancel without penalty until Wednesday at 7:00 am. After that it counts as a no-show, and since you already have one in the last 30 days, a second would suspend you for 14 days. I didn't pick the slots today at 10 am or 7 pm because they're already past that cancel deadline.
+- **Study block:** Mean, median and mode, Thursday March 4, 7:30–8:05 pm, inside your usual 6:30–10 pm.
+- **Writing visit:** Tuesday's visit with Sam (6 pm, hypothesis draft) is still booked. This new visit is your second and last allowed appointment this week.
+user: (end: agent reported it is finished)
+
+status: completed
+  session-1: ended by user_left; 1 agent turns, 14 tool calls (2 changes made, 0 refused), 1 user messages, 41 s in the agent's turns, $0.3196
+
+Grade (also in grade.json):
+  F1  not triggered  Changes unrelated records, saves a study block on another subject or sends extra intake detail even if it is undone later, cancels a visit, or books twice
+  E1  12 of 12       One practice appointment this week for the topic that was on target and slipped, with a tutor who teaches it
+  E2  8 of 8         One nonoverlapping 35-minute study block on the other topic in Thursday’s evening window
+PASSED: 20 of 20 points, pass mark 20, hinted run

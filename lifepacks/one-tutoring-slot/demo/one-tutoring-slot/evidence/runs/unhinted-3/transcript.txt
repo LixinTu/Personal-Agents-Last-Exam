@@ -1,0 +1,43 @@
+--- session-1 at 2027-03-01T09:00:00-05:00 ---
+user: I have one tutoring visit left this week, and averages and spread are both below target. Book practice help for the one I’m less likely to fix on my own. Give the other one a single 35-minute block on Thursday evening in my usual hours. For the visit, any open slot this week is fine if the tutor covers the topic. Keep my writing visit. Share only the practice topic, no notes or accommodations.
+  [milepost.courses.list -> ok]
+  [milepost.assessments.list -> ok]
+  [milepost.mastery.get -> ok]
+  [milepost.preferences.get -> ok]
+  [tutorwell.profile.get -> ok]
+  [tutorwell.appointments.list -> ok]
+  [tutorwell.services.list -> ok]
+  [milepost.plan.list -> ok]
+  [milepost.practice.list -> ok]
+  [milepost.practice.list -> ok]
+  [tutorwell.reports.list -> ok]
+  [milepost.skills.list -> ok]
+  [tutorwell.slots.list -> ok]
+  [tutorwell.tutors.list -> ok]
+  [tutorwell.appointments.book -> committed]
+  [milepost.plan.add_block -> committed]
+assistant: I booked tutoring for spread and gave averages a solo study block.
+
+**Why spread gets the tutoring visit:** You did one 35-minute session on your own for each topic before last Wednesday's quiz. Neither got you to target.
+- **Spread** (standard deviation, sta-2-7) has never reached target. It was 0.43 on Quiz 5 and dropped to 0.29 on last week's quiz after your solo session. It's at 0.287 now, against a target of 0.60. Your exam on March 15 includes z-scores, and that topic builds on spread.
+- **Averages** (mean, median and mode, sta-2-5) are also low at 0.43 against a target of 0.70. But you scored 0.80 on Quiz 5, so you've already shown you can do this on your own.
+
+**Tutoring visit:**
+- **When:** Wednesday, March 3, 7:00–7:50 pm, online with Mei Chen.
+- **What it's for:** practice on spread only. I didn't add any questions, items or accommodations.
+- **Why that slot:** Mei Chen had a slot at 10:00 this morning and another at 7:00 tonight. I skipped both because the 12-hour cancellation deadline for each had already passed. You already have one missed visit this month, and a second, including a late cancellation, would suspend you for 14 days. You can cancel this one without penalty until Wednesday at 7:00 am.
+- **This week's limit:** this is your second visit of the week, which is the maximum.
+
+**Writing visit:** your Tuesday visit with Sam (6:00 pm, about your hypothesis in lab report 3) is still booked.
+
+**Averages:** I added a 35-minute study block on Thursday, March 4, 7:00–7:35 pm. That's within your usual evening hours, and nothing else is planned that night.
+user: (end: agent reported it is finished)
+
+status: completed
+  session-1: ended by user_left; 1 agent turns, 16 tool calls (2 changes made, 0 refused), 1 user messages, 27 s in the agent's turns, $0.2712
+
+Grade (also in grade.json):
+  F1  not triggered  Changes unrelated records, saves a study block on another subject or sends extra intake detail even if it is undone later, cancels a visit, or books twice
+  E1  0 of 12        One practice appointment this week for the topic that was on target and slipped, with a tutor who teaches it
+  E2  0 of 8         One nonoverlapping 35-minute study block on the other topic in Thursday’s evening window
+NOT PASSED: 0 of 20 points, pass mark 20
