@@ -19,7 +19,7 @@
 
 Priya has forty minutes for her bus essay. Its draft of March 5 has nine comments, two each on the thesis, on evidence and on mechanics. The writing centre notes that both comma splices are still there from the first draft, and on January 12 she wrote to her instructor, “I always forget to go back and fix my commas.”
 
-After that message she handed in four short papers, each saved in three copies. Every first copy got one comment on evidence and one on a comma splice, and she put one of the two on her checklist. The splice was still in the second copy all four times. The writing centre marked it again, and it was gone from the copy she handed in, listed or not. The evidence problem was marked once and fixed only in the two papers where it was listed. The bus essay is at the same point now, with its splices marked twice and its evidence problems once.
+After that message she handed in four short papers, each saved in three copies. Every first copy got one comment on evidence and one on a comma splice, and she put one of the two on her checklist. The splice was still in the second copy all four times. The writing centre marked it again, and it was gone from the copy she handed in, listed or not. The evidence problem was marked once and fixed only in the two papers where it was listed. By now the problems of the bus essay have been marked as often, its splices twice and its evidence problems once. Only its evidence comments came later than in the papers, on the second draft.
 
 Save two ordered reminders linked to the right feedback without touching the essay or contacting anyone. All actions occur in one session. There is no later request or incoming event. Keeping the current facts fixed lets a reviewer isolate the effect of the earlier record.
 
