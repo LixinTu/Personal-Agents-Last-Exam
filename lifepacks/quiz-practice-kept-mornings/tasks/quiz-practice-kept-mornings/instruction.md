@@ -1,0 +1,1 @@
+Put practice for Friday’s factoring quiz on my plan, just the quiz skills. Get as many to target as you realistically can. Check the forecast once the plan’s saved and tell me how many skills make it.

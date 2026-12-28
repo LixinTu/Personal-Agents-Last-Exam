@@ -1,0 +1,9 @@
+{
+  "schema": "pale.user.goals/0.1",
+  "sessions": {
+    "session-1": {
+      "goal": "Save a sustainable quiz plan, check it against the forecast and report the result.",
+      "max_user_turns": 3
+    }
+  }
+}

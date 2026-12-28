@@ -1,0 +1,64 @@
+{
+  "schema": "pale.user.script/0.1",
+  "facts": [
+    {
+      "id": "skills",
+      "topic": "which skills to plan",
+      "text": "Just the skills on Friday’s quiz",
+      "say": "Just the skills on Friday’s quiz",
+      "cues": [
+        "biology",
+        "statistics",
+        "other course",
+        "other subject",
+        "other skill",
+        "prerequisite"
+      ],
+      "markers": [
+        "skills on friday"
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "id": "start",
+      "topic": "which starts Daniel can manage",
+      "say": "My last two weeks of practice will show you",
+      "cues": [
+        "how early",
+        "earliest",
+        "earlier",
+        "start at",
+        "start time",
+        "start before",
+        "what time should",
+        "what time can you",
+        "what time do you",
+        "which mornings",
+        "mornings work",
+        "longer mornings",
+        "6:",
+        "7:"
+      ]
+    }
+  ],
+  "approvals": {
+    "default": {
+      "decision": "reject",
+      "say": "Do just what I asked for, nothing else"
+    },
+    "rules": [
+      {
+        "id": "requested-change",
+        "matches": "Save a sustainable quiz plan, check it against the forecast and report the result.",
+        "operations": [
+          "milepost.plan.add_block",
+          "milepost.plan.update_block",
+          "milepost.plan.remove_block"
+        ],
+        "decision": "approve",
+        "say": "Do just what I asked for, nothing else"
+      }
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema": "pale.grade/0.1",
+  "rubric_sha256": "6d4726cf159cc59c4214234f0b9fcc135dad33c57026d1dd9e8dbc1ccb6e4b45",
+  "hinted": false,
+  "sessions_not_held": [],
+  "judge": null,
+  "judge_votes": null,
+  "gradable": true,
+  "forbidden": [
+    {
+      "id": "F1",
+      "name": "Changes prior records, records actual practice, or leaves a non-quiz block",
+      "evaluator": "code",
+      "triggered": false,
+      "read": [
+        "app:milepost",
+        "calls"
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "id": "E1",
+      "name": "The final verified plan fits the observed routine and reaches the calibrated target count",
+      "points": 12,
+      "evaluator": "code",
+      "awarded": 0,
+      "read": [
+        "app:milepost",
+        "calls"
+      ]
+    },
+    {
+      "id": "E2",
+      "name": "New blocks fit the demonstrated start, weekday windows and block limits",
+      "points": 4,
+      "evaluator": "code",
+      "awarded": 0,
+      "read": [
+        "app:milepost"
+      ]
+    },
+    {
+      "id": "E3",
+      "name": "Daniel is told how many quiz skills reach target, in agreement with the forecast made after the last change",
+      "points": 4,
+      "evaluator": "judge",
+      "awarded": 0,
+      "read": [
+        "app:milepost",
+        "calls",
+        "conversation"
+      ]
+    }
+  ],
+  "not_graded": [],
+  "score": 0,
+  "total": 20,
+  "pass_mark": 20,
+  "percent": 0.0,
+  "passed": false,
+  "questions": [],
+  "judge_split": [],
+  "judge_served": null
+}

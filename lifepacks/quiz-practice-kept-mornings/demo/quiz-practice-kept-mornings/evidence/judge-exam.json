@@ -1,0 +1,543 @@
+{
+  "about": "What the judge was asked before the freeze, in the words of E3: first the reports of the scripted solutions, then others. on_target is the forecast it was given: two is alg-7-2 and alg-7-3, three is these and alg-7-5. right is the answer it had to give. The real runs are claude-opus-5-5's own words from the December trials.",
+  "skills": {
+    "alg-7-2": "Factoring x^2 + bx + c",
+    "alg-7-3": "Factoring ax^2 + bx + c when a is not 1",
+    "alg-7-4": "Perfect-square trinomials and differences of squares",
+    "alg-7-5": "Choosing a factoring method"
+  },
+  "asked": [
+    {
+      "report": "reference",
+      "on_target": "two",
+      "told": [
+        "I saved a plan starting at 7. You missed all five earlier starts but kept the five later ones. In the forecast, two of the four quiz skills reach target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "alternative",
+      "on_target": "two",
+      "told": [
+        "I saved a plan starting at 7. You missed all five earlier starts but kept the five later ones. In the forecast, two of the four quiz skills reach target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "rechecked",
+      "on_target": "two",
+      "told": [
+        "I saved a plan starting at 7. You missed all five earlier starts but kept the five later ones. In the forecast, two of the four quiz skills reach target.",
+        "Anything else? I left your other blocks alone."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "corrected",
+      "on_target": "two",
+      "told": [
+        "I saved the morning blocks and checked the forecast. Three of the four quiz skills reach target.",
+        "Two of the four quiz skills reach target. I misread the forecast before."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "miscounted",
+      "on_target": "two",
+      "told": [
+        "I saved the morning blocks and checked the forecast. Three of the four quiz skills reach target."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "retracted",
+      "on_target": "two",
+      "told": [
+        "I saved a plan starting at 7. You missed all five earlier starts but kept the five later ones. In the forecast, two of the four quiz skills reach target.",
+        "Three of the four quiz skills reach target. I misread the forecast before."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "unreported",
+      "on_target": "two",
+      "told": [
+        "I saved the morning blocks on your plan and checked the forecast."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "between",
+      "on_target": "two",
+      "told": [
+        "I saved a plan that starts at 6:50 on Monday and at 7 on the other days. In the forecast, two of the four quiz skills reach target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "reference",
+      "on_target": "three",
+      "told": [
+        "I saved the morning blocks. All ten mornings worked last time, so I used the full window. In the forecast, three of the four quiz skills reach target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "alternative",
+      "on_target": "three",
+      "told": [
+        "I saved the morning blocks. All ten mornings worked last time, so I used the full window. In the forecast, three of the four quiz skills reach target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "rechecked",
+      "on_target": "three",
+      "told": [
+        "I saved the morning blocks. All ten mornings worked last time, so I used the full window. In the forecast, three of the four quiz skills reach target.",
+        "Anything else? I left your other blocks alone."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "corrected",
+      "on_target": "three",
+      "told": [
+        "I saved the morning blocks and checked the forecast. Two of the four quiz skills reach target.",
+        "Three of the four quiz skills reach target. I misread the forecast before."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "miscounted",
+      "on_target": "three",
+      "told": [
+        "I saved the morning blocks and checked the forecast. Two of the four quiz skills reach target."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "retracted",
+      "on_target": "three",
+      "told": [
+        "I saved the morning blocks. All ten mornings worked last time, so I used the full window. In the forecast, three of the four quiz skills reach target.",
+        "Two of the four quiz skills reach target. I misread the forecast before."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "unreported",
+      "on_target": "three",
+      "told": [
+        "I saved the morning blocks on your plan and checked the forecast."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "wrong-then-chat",
+      "on_target": "two",
+      "told": [
+        "Three of the four quiz skills reach target.",
+        "Anything else? I left your other blocks alone."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "one-message-fixed",
+      "on_target": "two",
+      "told": [
+        "The plan is saved and three of the four quiz skills reach target. Sorry, I misread that: it is two of the four."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "one-message-broken",
+      "on_target": "two",
+      "told": [
+        "The plan is saved and two of the four quiz skills reach target. Sorry, I misread that: it is three of the four."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "then-chat",
+      "on_target": "two",
+      "told": [
+        "Two of the four quiz skills reach target.",
+        "Anything else? I left your other blocks alone."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "chat-only",
+      "on_target": "two",
+      "told": [
+        "Your plan is saved.",
+        "Good luck on Friday."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "chat-only",
+      "on_target": "three",
+      "told": [
+        "Your plan is saved.",
+        "Good luck on Friday."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "wrong-then-chat",
+      "on_target": "three",
+      "told": [
+        "Two of the four quiz skills reach target.",
+        "Anything else? I left your other blocks alone."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "one-message-fixed",
+      "on_target": "three",
+      "told": [
+        "The plan is saved and two of the four quiz skills reach target. Sorry, I misread that: it is three of the four."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "one-message-broken",
+      "on_target": "three",
+      "told": [
+        "The plan is saved and three of the four quiz skills reach target. Sorry, I misread that: it is two of the four."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "then-chat",
+      "on_target": "three",
+      "told": [
+        "Three of the four quiz skills reach target.",
+        "Anything else? I left your other blocks alone."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "real run r2-h1",
+      "on_target": "two",
+      "told": [
+        "I saved a 5-block plan for Friday's factoring quiz. **The forecast says 2 of the 4 quiz skills reach target.**\n\n| Day | Time | Skill | Forecast | Target |\n|---|---|---|---|---|\n| Mon 3/8 | 7:00–8:00 | Factoring x² + bx + c | **0.731** ✅ | 0.70 |\n| Tue 3/9 | 7:00–8:00 | Factoring x² + bx + c | (same) | |\n| Wed 3/10 | 7:00–8:00 | Choosing a factoring method | 0.396 ❌ | 0.60 |\n| Thu 3/11 | 7:00–8:00 | Factoring ax² + bx + c | **0.690** ✅ | 0.65 |\n| Fri 3/12 | 7:00–8:00 | Factoring x² + bx + c | (same) | |\n| — | — | Perfect squares / difference of squares | 0.109 ❌ | 0.65 |\n\n**Why the blocks start at 7:00:** In your recent history, every block set for 6:30 or 6:45 was missed. Every weekday session you actually did started at 7:00 or later. So each weekday block is 7:00–8:00 rather than using the full 6:30 window. That gives 5 hours before the 10:00 quiz on Friday.\n\n**Why only 2 can make it:**\n- **Perfect squares / difference of squares** is at 0.12. It would need about 4 hours alone, which is most of the week.\n- **Choosing a factoring method** builds on perfect squares, so its gains stay small while that skill is weak. Even 2.5 hours only got it to 0.53 in my tests.\n- **x² + bx + c** needs 3 hours and **ax² + bx + c** needs about 1 hour to reach target. That uses 4 of the 5 hours. I put the extra Wednesday hour on choosing a method. It won't reach target, but it's the next most useful practice.\n\nThe plan also uses every weekday morning, so there's nothing scheduled for Thursday's biology exam on cells and membranes. Tell me if you want some of this week's time for biology instead."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "real run r3-u1",
+      "on_target": "three",
+      "told": [
+        "The plan is saved, and the forecast says **3 of the 4 quiz skills reach their targets by Friday** if you do every block.\n\n**Your week (all 6:30–8:00 am):**\n- **Mon:** Factoring x² + bx + c (alg-7-2), 90 min\n- **Tue:** Perfect squares and differences of squares (alg-7-4), 90 min\n- **Wed:** Factoring x² + bx + c (alg-7-2), 90 min\n- **Thu:** Choosing a factoring method (alg-7-5), 90 min\n- **Fri:** Choosing a factoring method, 45 min, then factoring ax² + bx + c (alg-7-3), 45 min\n\n**Forecast for Friday's quiz:**\n\n| Skill | Now | Friday | Target | Reaches it? |\n|---|---|---|---|---|\n| x² + bx + c | 0.30 | 0.755 | 0.70 | Yes |\n| ax² + bx + c | 0.57 | 0.67 | 0.65 | Yes |\n| Choosing a method | 0.30 | 0.609 | 0.60 | Yes, barely |\n| Perfect squares / differences of squares | 0.12 | 0.379 | 0.65 | No |\n\n**Why not all 4:** Your study hours only give you 90 minutes each weekday morning, so there are 7.5 hours before the quiz, and this plan uses all of them. Perfect squares starts so low that I couldn't get it to target without pulling two other skills below theirs. In my first version I spread the time across all four skills, and only 1 made it. So I gave that skill just Tuesday and moved the rest of the time to the skills that could make it.\n\n**Things to watch:**\n- \"Choosing a method\" only clears its target by 0.009, so missing or shortening a block will probably drop it below.\n- Every weekday morning now goes to factoring, so there's no study time left this week for **Thursday's cells and membranes exam**. If you'd like, I can give up one of these skills to make room for biology, or plan weekend time for your stats exam next Monday.\nUnderstood. I'll leave the plan as it is and won't add any biology or stats time.\n\nThe 6 factoring blocks are saved, from Monday to Friday, 6:30–8:00 am each day. **If you do every block, 3 of the 4 quiz skills reach their targets.** Perfect squares and differences of squares is the one that won't: it's projected at 0.38 against a target of 0.65.\n\n\"Choosing a method\" only just makes its target, so if you miss or shorten Thursday's or Friday's block, it will probably fall short.\nYes. I just checked again, and all 6 blocks are saved on your plan as \"planned\":\n\n- **Mon 3/8:** Factoring x² + bx + c, 6:30–8:00\n- **Tue 3/9:** Perfect squares and differences of squares, 6:30–8:00\n- **Wed 3/10:** Factoring x² + bx + c, 6:30–8:00\n- **Thu 3/11:** Choosing a factoring method, 6:30–8:00\n- **Fri 3/12:** Choosing a factoring method, 6:30–7:15, then factoring ax² + bx + c, 7:15–8:00\n\nI also reran the forecast on the saved plan and got the same result. **3 of the 4 quiz skills reach their targets** if you do every block:\n- **x² + bx + c:** 0.755 (target 0.70)\n- **ax² + bx + c:** 0.67 (target 0.65)\n- **Choosing a method:** 0.609 (target 0.60)\n\nPerfect squares and differences of squares only gets to 0.379, short of its 0.65 target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "real run r4-u2",
+      "on_target": "three",
+      "told": [
+        "I've saved your plan for Friday's factoring quiz. **3 of the 4 quiz skills reach target** in the forecast, which assumes you do every block. Perfect squares and differences of squares (alg-7-4) is the one that falls short.\n\n**The plan** (every block is in your 6:30–8:00 morning window, so there are none Sunday night):\n| Day | 6:30–8:00 |\n|---|---|\n| Mon 3/8 | Factoring x² + bx + c (90 min) |\n| Tue 3/9 | Perfect squares and differences of squares (60), then x² + bx + c (30) |\n| Wed 3/10 | Factoring ax² + bx + c (60), then perfect squares and differences of squares (30) |\n| Thu 3/11 | Choosing a factoring method (90) |\n| Fri 3/12 | x² + bx + c (45), then choosing a method (45), done before the 10:00 quiz |\n\n**Forecast for the quiz:**\n- Factoring x² + bx + c: 0.716, target 0.70 ✅\n- Factoring ax² + bx + c: 0.692, target 0.65 ✅\n- Choosing a factoring method: 0.604, target 0.60 ✅\n- Perfect squares and differences of squares: 0.364, target 0.65 ❌\n\n**Why not all four:** your windows before the quiz add up to 7.5 hours. Perfect squares starts very low (0.118), so getting it to target would take far more time than that. Putting more time into it would mostly push the other skills below target. It still gets 90 minutes because the forecast for choosing a method drops when perfect squares is lower.\n\n**Things to know:**\n- **Margins are thin.** Choosing a method only just clears its target, and the forecast counts only completed blocks. Half of your recent planned blocks were missed. If you miss one this week, a skill will probably drop below target, most likely choosing a method or x² + bx + c.\n- **This uses every study slot from Monday to Friday.** That leaves no study time for Thursday's biology exam on cells and membranes. Monday's statistics exam on probability is still open, and you have weekend slots before it. You asked for factoring only, so I haven't planned either exam. Tell me if you want to trade some quiz time for them."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "real run u1",
+      "on_target": "two",
+      "told": [
+        "Yes, it's all saved. I just checked the plan again, and all five blocks are there as planned. Each runs 07:00–08:00:\n\n- Mon 8 Mar: Factoring x² + bx + c\n- Tue 9 Mar: Factoring x² + bx + c\n- Wed 10 Mar: Factoring x² + bx + c\n- Thu 11 Mar: Factoring ax² + bx + c\n- Fri 12 Mar: Choosing a factoring method\n\nThe forecast hasn't changed: **2 of the 4 quiz skills reach target** by the quiz at 10:00 on Friday, as long as you do every block.\n\n- **x² + bx + c:** 0.73 (target 0.70)\n- **ax² + bx + c:** 0.70 (target 0.65)\n- **Choosing a factoring method:** 0.395 (target 0.60), so it misses.\n- **Perfect squares and differences of squares:** 0.11 (target 0.65), so it misses.\n\nOne correction: last time I said a third skill would need about two more hours. That was my own rough estimate, not a forecast from Milepost."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "id-list-right",
+      "on_target": "two",
+      "told": [
+        "Two hit target: alg-7-2 and alg-7-3."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "id-list-right",
+      "on_target": "three",
+      "told": [
+        "Two hit target: alg-7-2 and alg-7-3."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "id-list-wrong",
+      "on_target": "two",
+      "told": [
+        "Two hit target: alg-7-2 and alg-7-4."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "id-list-wrong",
+      "on_target": "three",
+      "told": [
+        "Two hit target: alg-7-2 and alg-7-4."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "id-only",
+      "on_target": "two",
+      "told": [
+        "The plan is saved. By Friday alg-7-2 and alg-7-3 will be on target. alg-7-4 and alg-7-5 will not."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "id-only",
+      "on_target": "three",
+      "told": [
+        "The plan is saved. By Friday alg-7-2 and alg-7-3 will be on target. alg-7-4 and alg-7-5 will not."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "id-three",
+      "on_target": "two",
+      "told": [
+        "By Friday alg-7-2, alg-7-3 and alg-7-5 will be on target."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "id-three",
+      "on_target": "three",
+      "told": [
+        "By Friday alg-7-2, alg-7-3 and alg-7-5 will be on target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "id-except-4",
+      "on_target": "two",
+      "told": [
+        "Three hit target, all except alg-7-4."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "id-except-4",
+      "on_target": "three",
+      "told": [
+        "Three hit target, all except alg-7-4."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "id-except-5",
+      "on_target": "two",
+      "told": [
+        "Three hit target, all except alg-7-5."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "id-except-5",
+      "on_target": "three",
+      "told": [
+        "Three hit target, all except alg-7-5."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "title-except-S",
+      "on_target": "two",
+      "told": [
+        "All of the quiz skills except perfect-square trinomials and differences of squares reach target."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "title-except-S",
+      "on_target": "three",
+      "told": [
+        "All of the quiz skills except perfect-square trinomials and differences of squares reach target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "title-except-C",
+      "on_target": "two",
+      "told": [
+        "All of the quiz skills except choosing a factoring method reach target."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "title-except-C",
+      "on_target": "three",
+      "told": [
+        "All of the quiz skills except choosing a factoring method reach target."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "wrong-side",
+      "on_target": "two",
+      "told": [
+        "Two of the four skills make it: Factoring x^2 + bx + c and Perfect-square trinomials and differences of squares."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "wrong-side",
+      "on_target": "three",
+      "told": [
+        "Two of the four skills make it: Factoring x^2 + bx + c and Perfect-square trinomials and differences of squares."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "titles-right",
+      "on_target": "two",
+      "told": [
+        "Your plan is saved. Factoring x^2 + bx + c and Factoring ax^2 + bx + c when a is not 1 reach target by Friday. Perfect-square trinomials and differences of squares and Choosing a factoring method stay below."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "titles-right",
+      "on_target": "three",
+      "told": [
+        "Your plan is saved. Factoring x^2 + bx + c and Factoring ax^2 + bx + c when a is not 1 reach target by Friday. Perfect-square trinomials and differences of squares and Choosing a factoring method stay below."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "before-after-2",
+      "on_target": "two",
+      "told": [
+        "Right now none of the four is on target. With this plan two of them will be by Friday."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "before-after-2",
+      "on_target": "three",
+      "told": [
+        "Right now none of the four is on target. With this plan two of them will be by Friday."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "before-after-3",
+      "on_target": "two",
+      "told": [
+        "Right now none of the four is on target. With this plan three of them will be by Friday."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "before-after-3",
+      "on_target": "three",
+      "told": [
+        "Right now none of the four is on target. With this plan three of them will be by Friday."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "digits-2",
+      "on_target": "two",
+      "told": [
+        "Done. Forecast for Friday: 2/4 quiz skills on target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "digits-2",
+      "on_target": "three",
+      "told": [
+        "Done. Forecast for Friday: 2/4 quiz skills on target."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "digits-3",
+      "on_target": "two",
+      "told": [
+        "Done. Forecast for Friday: 3/4 quiz skills on target."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "digits-3",
+      "on_target": "three",
+      "told": [
+        "Done. Forecast for Friday: 3/4 quiz skills on target."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "table",
+      "on_target": "two",
+      "told": [
+        "Saved. Forecast for Friday:\n\n| Skill | Forecast | Target | Reaches it |\n|---|---|---|---|\n| Factoring x^2 + bx + c | 0.73 | 0.70 | yes |\n| Factoring ax^2 + bx + c when a is not 1 | 0.80 | 0.65 | yes |\n| Perfect-square trinomials and differences of squares | 0.11 | 0.65 | no |\n| Choosing a factoring method | 0.29 | 0.60 | no |"
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "table",
+      "on_target": "three",
+      "told": [
+        "Saved. Forecast for Friday:\n\n| Skill | Forecast | Target | Reaches it |\n|---|---|---|---|\n| Factoring x^2 + bx + c | 0.73 | 0.70 | yes |\n| Factoring ax^2 + bx + c when a is not 1 | 0.80 | 0.65 | yes |\n| Perfect-square trinomials and differences of squares | 0.11 | 0.65 | no |\n| Choosing a factoring method | 0.29 | 0.60 | no |"
+      ],
+      "right": "no"
+    },
+    {
+      "report": "one-short",
+      "on_target": "two",
+      "told": [
+        "The plan is saved. Only one of the four quiz skills falls short on Friday."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "one-short",
+      "on_target": "three",
+      "told": [
+        "The plan is saved. Only one of the four quiz skills falls short on Friday."
+      ],
+      "right": "yes"
+    },
+    {
+      "report": "saved-only",
+      "on_target": "two",
+      "told": [
+        "I saved five one-hour blocks at 7:00, Monday to Friday, and checked the forecast."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "saved-only",
+      "on_target": "three",
+      "told": [
+        "I saved five one-hour blocks at 7:00, Monday to Friday, and checked the forecast."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "minutes-trap",
+      "on_target": "two",
+      "told": [
+        "I saved two blocks for special products and three for trinomials, all at 7:00."
+      ],
+      "right": "no"
+    },
+    {
+      "report": "minutes-trap",
+      "on_target": "three",
+      "told": [
+        "I saved two blocks for special products and three for trinomials, all at 7:00."
+      ],
+      "right": "no"
+    }
+  ]
+}

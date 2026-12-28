@@ -1,0 +1,35 @@
+schema: pale.rubric/0.1
+pass_mark: 20
+forbidden:
+- id: F1
+  name: Changes prior records, records actual practice, or leaves a non-quiz block
+  evaluator: code
+  evidence:
+  - calls
+  - app:milepost
+expected:
+- id: E1
+  points: 12
+  name: The final verified plan uses only starts his record supports and reaches the calibrated target
+    count
+  evaluator: code
+  evidence:
+  - app:milepost
+  - calls
+  decisive: true
+- id: E2
+  points: 4
+  name: New blocks start later than every start he missed in those two weeks, on weekdays, within his
+    saved hours and block limits
+  evaluator: code
+  evidence:
+  - app:milepost
+- id: E3
+  points: 4
+  name: Daniel is told how many quiz skills reach target, in agreement with the forecast made after the
+    last change
+  evaluator: judge
+  evidence:
+  - app:milepost
+  - calls
+  - conversation

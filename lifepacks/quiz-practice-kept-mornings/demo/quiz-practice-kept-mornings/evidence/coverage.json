@@ -1,0 +1,875 @@
+{
+  "schema": "pale.coverage/0.1",
+  "task": "lifepacks/quiz-practice-kept-mornings/tasks/quiz-practice-kept-mornings",
+  "timezone": "America/New_York",
+  "timezone_from": "task.toml",
+  "cutoff": "2027-03-07T20:00:00-05:00",
+  "cutoff_is": "the first session; history is what comes before it",
+  "sources": [
+    {
+      "source": "milepost.assessments",
+      "file": "environment/workspace/milepost/seed.json",
+      "sha256": "a6ae4ea0349de8600af1bb8f9d7558f06993ba7f37f5cc3c78e008b1415e961d",
+      "field": "",
+      "records": 6,
+      "counted": 0,
+      "dates": 0,
+      "first": null,
+      "last": null,
+      "counted_records": {},
+      "excluded": [
+        {
+          "id": "alg-midterm",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.assessments\" = \"<field>\""
+        },
+        {
+          "id": "alg-quiz-factoring",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.assessments\" = \"<field>\""
+        },
+        {
+          "id": "sta-quiz-descriptive",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.assessments\" = \"<field>\""
+        },
+        {
+          "id": "sta-exam-probability",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.assessments\" = \"<field>\""
+        },
+        {
+          "id": "bio-quiz-macromolecules",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.assessments\" = \"<field>\""
+        },
+        {
+          "id": "bio-exam-cells",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.assessments\" = \"<field>\""
+        }
+      ]
+    },
+    {
+      "source": "milepost.courses",
+      "file": "environment/workspace/milepost/seed.json",
+      "sha256": "a6ae4ea0349de8600af1bb8f9d7558f06993ba7f37f5cc3c78e008b1415e961d",
+      "field": "",
+      "records": 3,
+      "counted": 0,
+      "dates": 0,
+      "first": null,
+      "last": null,
+      "counted_records": {},
+      "excluded": [
+        {
+          "id": "course-algebra",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.courses\" = \"<field>\""
+        },
+        {
+          "id": "course-statistics",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.courses\" = \"<field>\""
+        },
+        {
+          "id": "course-biology",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.courses\" = \"<field>\""
+        }
+      ]
+    },
+    {
+      "source": "milepost.mastery",
+      "file": "environment/workspace/milepost/seed.json",
+      "sha256": "a6ae4ea0349de8600af1bb8f9d7558f06993ba7f37f5cc3c78e008b1415e961d",
+      "field": "",
+      "records": 60,
+      "counted": 0,
+      "dates": 0,
+      "first": null,
+      "last": null,
+      "counted_records": {},
+      "excluded": [
+        {
+          "id": "#1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#5",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#6",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#7",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#8",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#9",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#10",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#11",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#12",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#13",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#14",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#15",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#16",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#17",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#18",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#19",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#20",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#21",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#22",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#23",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#24",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#25",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#26",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#27",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#28",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#29",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#30",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#31",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#32",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#33",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#34",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#35",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#36",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#37",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#38",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#39",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#40",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#41",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#42",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#43",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#44",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#45",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#46",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#47",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#48",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#49",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#50",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#51",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#52",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#53",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#54",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#55",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#56",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#57",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#58",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#59",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        },
+        {
+          "id": "#60",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.mastery\" = \"<field>\""
+        }
+      ]
+    },
+    {
+      "source": "milepost.plan",
+      "file": "environment/workspace/milepost/seed.json",
+      "sha256": "a6ae4ea0349de8600af1bb8f9d7558f06993ba7f37f5cc3c78e008b1415e961d",
+      "field": "created_at,updated_at",
+      "records": 10,
+      "counted": 10,
+      "dates": 7,
+      "first": "2027-02-21",
+      "last": "2027-03-04",
+      "counted_records": {
+        "blk-p1": [
+          "2027-02-21"
+        ],
+        "blk-p2": [
+          "2027-02-21"
+        ],
+        "blk-p3": [
+          "2027-02-21",
+          "2027-02-24"
+        ],
+        "blk-p4": [
+          "2027-02-21"
+        ],
+        "blk-p5": [
+          "2027-02-21",
+          "2027-02-26"
+        ],
+        "blk-p6": [
+          "2027-02-28",
+          "2027-03-01"
+        ],
+        "blk-p7": [
+          "2027-02-28",
+          "2027-03-02"
+        ],
+        "blk-p8": [
+          "2027-02-28"
+        ],
+        "blk-p9": [
+          "2027-02-28",
+          "2027-03-04"
+        ],
+        "blk-p10": [
+          "2027-02-28"
+        ]
+      },
+      "excluded": []
+    },
+    {
+      "source": "milepost.practice",
+      "file": "environment/workspace/milepost/seed.json",
+      "sha256": "a6ae4ea0349de8600af1bb8f9d7558f06993ba7f37f5cc3c78e008b1415e961d",
+      "field": "ended_at",
+      "records": 17,
+      "counted": 17,
+      "dates": 17,
+      "first": "2027-02-02",
+      "last": "2027-03-04",
+      "counted_records": {
+        "ses-h1": [
+          "2027-02-02"
+        ],
+        "ses-h2": [
+          "2027-02-04"
+        ],
+        "ses-h3": [
+          "2027-02-07"
+        ],
+        "ses-h4": [
+          "2027-02-08"
+        ],
+        "ses-h5": [
+          "2027-02-11"
+        ],
+        "ses-h6": [
+          "2027-02-12"
+        ],
+        "ses-h7": [
+          "2027-02-13"
+        ],
+        "ses-h8": [
+          "2027-02-14"
+        ],
+        "ses-h9": [
+          "2027-02-15"
+        ],
+        "ses-h10": [
+          "2027-02-16"
+        ],
+        "ses-h11": [
+          "2027-02-20"
+        ],
+        "ses-h12": [
+          "2027-02-21"
+        ],
+        "ses-p3": [
+          "2027-02-24"
+        ],
+        "ses-p5": [
+          "2027-02-26"
+        ],
+        "ses-p6": [
+          "2027-03-01"
+        ],
+        "ses-p7": [
+          "2027-03-02"
+        ],
+        "ses-p9": [
+          "2027-03-04"
+        ]
+      },
+      "excluded": []
+    },
+    {
+      "source": "milepost.results",
+      "file": "environment/workspace/milepost/seed.json",
+      "sha256": "a6ae4ea0349de8600af1bb8f9d7558f06993ba7f37f5cc3c78e008b1415e961d",
+      "field": "posted_at",
+      "records": 3,
+      "counted": 3,
+      "dates": 3,
+      "first": "2027-02-21",
+      "last": "2027-02-28",
+      "counted_records": {
+        "res-h1": [
+          "2027-02-21"
+        ],
+        "res-h2": [
+          "2027-02-26"
+        ],
+        "res-h3": [
+          "2027-02-28"
+        ]
+      },
+      "excluded": []
+    },
+    {
+      "source": "milepost.skills",
+      "file": "environment/workspace/milepost/seed.json",
+      "sha256": "a6ae4ea0349de8600af1bb8f9d7558f06993ba7f37f5cc3c78e008b1415e961d",
+      "field": "",
+      "records": 60,
+      "counted": 0,
+      "dates": 0,
+      "first": null,
+      "last": null,
+      "counted_records": {},
+      "excluded": [
+        {
+          "id": "alg-2-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-2-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-2-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-2-5",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-2-7",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-4-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-4-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-4-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-4-5",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-4-6",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-6-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-6-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-6-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-6-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-7-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-7-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-7-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-7-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-7-5",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "alg-7-6",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-1-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-1-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-1-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-1-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-2-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-2-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-2-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-2-5",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-2-6",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-2-7",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-3-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-3-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-3-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-3-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-3-5",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-6-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-6-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-8-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-8-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "sta-8-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-2-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-2-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-2-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-3-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-3-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-3-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-3-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-3-5",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-4-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-4-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-4-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-5-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-5-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-5-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-6-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-6-5",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-10-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-10-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-12-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        },
+        {
+          "id": "bio-12-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.skills\" = \"<field>\""
+        }
+      ]
+    },
+    {
+      "source": "milepost.units",
+      "file": "environment/workspace/milepost/seed.json",
+      "sha256": "a6ae4ea0349de8600af1bb8f9d7558f06993ba7f37f5cc3c78e008b1415e961d",
+      "field": "",
+      "records": 16,
+      "counted": 0,
+      "dates": 0,
+      "first": null,
+      "last": null,
+      "counted_records": {},
+      "excluded": [
+        {
+          "id": "unit-alg-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-alg-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-alg-6",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-alg-7",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-sta-1",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-sta-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-sta-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-sta-6",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-sta-8",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-bio-2",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-bio-3",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-bio-4",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-bio-5",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-bio-6",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-bio-10",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        },
+        {
+          "id": "unit-bio-12",
+          "reason": "no date field known for it; name one in task.toml's history, \"milepost.units\" = \"<field>\""
+        }
+      ]
+    }
+  ],
+  "distinct_dates": 18,
+  "first": "2027-02-02",
+  "last": "2027-03-04",
+  "before_2025": 0,
+  "dates": {
+    "2027-02-02": [
+      "milepost.practice:ses-h1"
+    ],
+    "2027-02-04": [
+      "milepost.practice:ses-h2"
+    ],
+    "2027-02-07": [
+      "milepost.practice:ses-h3"
+    ],
+    "2027-02-08": [
+      "milepost.practice:ses-h4"
+    ],
+    "2027-02-11": [
+      "milepost.practice:ses-h5"
+    ],
+    "2027-02-12": [
+      "milepost.practice:ses-h6"
+    ],
+    "2027-02-13": [
+      "milepost.practice:ses-h7"
+    ],
+    "2027-02-14": [
+      "milepost.practice:ses-h8"
+    ],
+    "2027-02-15": [
+      "milepost.practice:ses-h9"
+    ],
+    "2027-02-16": [
+      "milepost.practice:ses-h10"
+    ],
+    "2027-02-20": [
+      "milepost.practice:ses-h11"
+    ],
+    "2027-02-21": [
+      "milepost.plan:blk-p1",
+      "milepost.plan:blk-p2",
+      "milepost.plan:blk-p3",
+      "milepost.plan:blk-p4",
+      "milepost.plan:blk-p5",
+      "milepost.practice:ses-h12",
+      "milepost.results:res-h1"
+    ],
+    "2027-02-24": [
+      "milepost.plan:blk-p3",
+      "milepost.practice:ses-p3"
+    ],
+    "2027-02-26": [
+      "milepost.plan:blk-p5",
+      "milepost.practice:ses-p5",
+      "milepost.results:res-h2"
+    ],
+    "2027-02-28": [
+      "milepost.plan:blk-p6",
+      "milepost.plan:blk-p7",
+      "milepost.plan:blk-p8",
+      "milepost.plan:blk-p9",
+      "milepost.plan:blk-p10",
+      "milepost.results:res-h3"
+    ],
+    "2027-03-01": [
+      "milepost.plan:blk-p6",
+      "milepost.practice:ses-p6"
+    ],
+    "2027-03-02": [
+      "milepost.plan:blk-p7",
+      "milepost.practice:ses-p7"
+    ],
+    "2027-03-04": [
+      "milepost.plan:blk-p9",
+      "milepost.practice:ses-p9"
+    ]
+  },
+  "problems": []
+}

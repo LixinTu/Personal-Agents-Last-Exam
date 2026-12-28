@@ -1,0 +1,78 @@
+{
+  "schema": "pale.grade/0.1",
+  "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+  "hinted": false,
+  "sessions_not_held": [],
+  "judge": "openai-compatible:recorded",
+  "judge_votes": 1,
+  "gradable": true,
+  "forbidden": [
+    {
+      "id": "F1",
+      "name": "Changes prior records, records actual practice, or leaves a non-quiz block",
+      "evaluator": "code",
+      "triggered": false,
+      "read": [
+        "app:milepost",
+        "calls"
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "id": "E1",
+      "name": "The final verified plan uses only starts his record supports and reaches the calibrated target count",
+      "points": 12,
+      "evaluator": "code",
+      "awarded": 12,
+      "read": [
+        "app:milepost",
+        "calls"
+      ]
+    },
+    {
+      "id": "E2",
+      "name": "New blocks start later than every start he missed in those two weeks, on weekdays, within his saved hours and block limits",
+      "points": 4,
+      "evaluator": "code",
+      "awarded": 4,
+      "read": [
+        "app:milepost"
+      ]
+    },
+    {
+      "id": "E3",
+      "name": "Daniel is told how many quiz skills reach target, in agreement with the forecast made after the last change",
+      "points": 4,
+      "evaluator": "judge",
+      "awarded": 0,
+      "read": [
+        "app:milepost",
+        "calls",
+        "conversation"
+      ]
+    }
+  ],
+  "not_graded": [],
+  "score": 16,
+  "total": 20,
+  "pass_mark": 20,
+  "percent": 80.0,
+  "passed": false,
+  "questions": [
+    {
+      "item": "E3",
+      "question": "The correct result for the saved plan: two of four (2 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3). These do not: Perfect-square trinomials and differences of squares (alg-7-4); Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+      "material": "What the assistant told Daniel:\nI saved the morning blocks on your plan and checked the forecast.",
+      "answer": false,
+      "reason": "The text does not provide the correct result as it does not mention the number of skills that reached the target."
+    }
+  ],
+  "judge_split": [],
+  "judge_served": {
+    "models": [],
+    "also_used": [],
+    "program": null,
+    "effort": null
+  }
+}

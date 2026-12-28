@@ -1,0 +1,21 @@
+{
+  "id": "fbffb6f8-d4c8-4fd2-8654-4c019cd9c8b2",
+  "task_name": "lixintu/quiz-practice-kept-mornings",
+  "trial_name": "quiz-practice-kept-mornings__VxSzTNR",
+  "task_checksum": "4a6c8ca5f3bdfe7e7c08e2ffb649a90a9f08f0f8f5daf5b2d5fc9c48dc152a52",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "started_at": "2026-12-28T20:09:08.094070Z",
+  "finished_at": "2026-12-28T20:09:28.311411Z",
+  "exception_info": null,
+  "verifier_result": {
+    "rewards": {
+      "score": 1.0,
+      "pass": 1
+    }
+  },
+  "harbor": "0.27.0"
+}

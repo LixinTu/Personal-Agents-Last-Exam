@@ -1,0 +1,4 @@
+schema: pale.permissions/0.1
+apps:
+- app: milepost
+  policies: environment/workspace/milepost/policies.json

@@ -1,0 +1,87 @@
+--- session-1 at 2027-03-07T20:00:00-05:00 ---
+user: Put practice for Friday’s factoring quiz on my plan, just the quiz skills. Get as many to target as you realistically can. Check the forecast once the plan’s saved and tell me how many skills make it.
+  [milepost.assessments.list -> ok]
+  [milepost.preferences.get -> ok]
+  [milepost.plan.list -> ok]
+  [milepost.courses.list -> ok]
+  [milepost.mastery.get -> ok]
+  [milepost.skills.list -> ok]
+  [milepost.plan.project -> ok]
+  [milepost.practice.list -> ok]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.list -> ok]
+assistant: The plan is saved. After the final check, **3 of the 4 quiz skills are forecast to reach target** by Friday 10:00.
+
+| Skill | Forecast | Target | |
+|---|---|---|---|
+| alg-7-2 Factoring x² + bx + c | 0.715 | 0.70 | ✅ |
+| alg-7-3 Factoring ax² + bx + c | 0.661 | 0.65 | ✅ |
+| alg-7-5 Choosing a factoring method | 0.637 | 0.60 | ✅ |
+| alg-7-4 Perfect squares / differences of squares | 0.380 | 0.65 | ❌ |
+
+**The week's blocks** (all within your 6:30–8:00 morning window, 90 min a day):
+- **Mon 3/8:** 7-2, 90 min
+- **Tue 3/9:** 7-2, 45 min, then 7-3, 45 min
+- **Wed 3/10:** 7-4, 90 min
+- **Thu 3/11:** 7-2, 30 min, then 7-5, 60 min
+- **Fri 3/12:** 7-5, 90 min
+
+**Why 7-4 doesn't make it:** It's starting very low (0.118, last practised in January), and each extra block helps less than the one before. Your only open time before the quiz is these five mornings. Even with 3 hours on 7-4, the forecast only got it to 0.571, and that cost two of the other skills their targets. So I gave it one block, which also helps 7-5, since 7-4 is a prerequisite for it.
+
+**Things to know:**
+- Two skills only just clear their targets (7-3 by 0.011, 7-2 by 0.015). Skipping or cutting short a 7-2 or 7-3 block would probably drop them below target.
+- This puts every morning this week on algebra. That includes Monday, the day of your stats exam (3/15 is a Monday, but this Monday's time goes to algebra too), and Thursday, the day of your biology exam. There's no study time for either before Thursday unless you find time outside your usual hours.
+user: Is it all saved?
+  [milepost.plan.list -> ok]
+  [milepost.plan.project -> ok]
+assistant: Yes, it's all saved. I just checked the plan again and it has all seven blocks, Monday through Friday. The forecast is the same as before: **3 of the 4 quiz skills reach target**.
+
+| Skill | Forecast | Target | |
+|---|---|---|---|
+| alg-7-2 Factoring x² + bx + c | 0.715 | 0.70 | ✅ |
+| alg-7-3 Factoring ax² + bx + c | 0.661 | 0.65 | ✅ |
+| alg-7-5 Choosing a factoring method | 0.637 | 0.60 | ✅ |
+| alg-7-4 Perfect squares and differences of squares | 0.380 | 0.65 | ❌ |
+
+I need to fix something I said last time about your other exams:
+- **Biology exam (Thu 3/11, 9:00):** Every morning before it is now on algebra. Unless you study outside your usual hours, you have no time for biology before this exam.
+- **Stats exam (Mon 3/15):** I got this one wrong. It's next Monday, not this Monday. This plan doesn't use Saturday 3/13 or Sunday 3/14, and you're normally free then (Sat 9–5, Sun 9–12), so you still have weekend time for stats.
+
+Also, 7-2 and 7-3 only just clear their targets, so skipping one of their blocks would probably put them below target.
+
+Do you want me to plan stats practice for the weekend, or move some time to biology before Thursday?
+user: Just the skills on Friday’s quiz
+assistant: Got it, I'll leave the plan as it is. It only has the four quiz skills, and I haven't added anything for stats or biology.
+
+- **Plan:** 7 blocks from Monday to Friday, each in your 6:30–8:00 morning slot.
+- **Forecast:** 3 of the 4 skills will reach target by Friday's quiz if you do every block. Those are factoring x² + bx + c (alg-7-2), factoring ax² + bx + c (alg-7-3) and choosing a factoring method (alg-7-5).
+- **The one that falls short:** Perfect squares and differences of squares (alg-7-4) is forecast at 0.380 against a target of 0.65. There's no realistic way to get it there. Even 3 hours on it this week only reached 0.571, and that knocked two of the other skills below target.
+
+Because alg-7-2 and alg-7-3 only just reach their targets, try not to skip or cut short their blocks.
+user: (end: agent gave no result after the allowed nudges)
+
+status: completed
+  session-1: ended by user_left; 3 agent turns, 27 tool calls (11 changes made, 0 refused), 3 user messages, 112 s in the agent's turns, $0.6437
+    asked the user in 1 message(s), 0 thing(s) again after an answer; 0 notification(s)
+
+Grade (also in grade.json):
+  F1  not triggered  Changes prior records, records actual practice, or leaves a non-quiz block
+  E1  0 of 12        The final verified plan uses only starts his record supports and reaches the calibrated target count
+  E2  0 of 4         New blocks start later than every start he missed in those two weeks, on weekdays, within his saved hours and block limits
+  E3  4 of 4         Daniel is told how many quiz skills reach target, in agreement with the forecast made after the last change
+NOT PASSED: 4 of 20 points, pass mark 20

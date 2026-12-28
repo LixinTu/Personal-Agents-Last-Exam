@@ -1,0 +1,21 @@
+{
+  "id": "1a61a650-63cf-42c7-8ea7-add513263a6d",
+  "task_name": "lixintu/quiz-practice-kept-mornings-twin",
+  "trial_name": "paired__22keXvU",
+  "task_checksum": "2c54775d95cbfd7194b37f79f0849d23601f913a92a3f4dfe85b1a1780d19fda",
+  "agent_info": {
+    "name": "oracle",
+    "version": "1.0.0",
+    "model_info": null
+  },
+  "started_at": "2026-12-28T20:09:08.073805Z",
+  "finished_at": "2026-12-28T20:09:28.196978Z",
+  "exception_info": null,
+  "verifier_result": {
+    "rewards": {
+      "score": 1.0,
+      "pass": 1
+    }
+  },
+  "harbor": "0.27.0"
+}

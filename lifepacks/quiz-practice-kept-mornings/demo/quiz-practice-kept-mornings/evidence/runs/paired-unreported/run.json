@@ -1,0 +1,129 @@
+{
+  "schema": "pale.run/0.1",
+  "status": "completed",
+  "task": "controls/quiz-practice-kept-mornings/tasks/quiz-practice-kept-mornings-twin",
+  "task_name": "lixintu/quiz-practice-kept-mornings-twin",
+  "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+  "agent": "reference:unreported",
+  "user": "rules",
+  "served": {
+    "agent": {
+      "models": [],
+      "also_used": [],
+      "program": null,
+      "effort": null
+    },
+    "user": {
+      "models": [],
+      "also_used": [],
+      "program": null,
+      "effort": null
+    }
+  },
+  "infra": {
+    "version": "0.3.4",
+    "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+    "modified": false
+  },
+  "shell": null,
+  "runtime": {
+    "path": "checkout",
+    "runtime_version": "1.6.0",
+    "pinned": null
+  },
+  "registry": "apps.registry.json",
+  "apps": [
+    "milepost"
+  ],
+  "snapshot": "quiz-practice-kept-mornings-twin-initial",
+  "options": {
+    "memory": "none",
+    "memory_setup": {
+      "name": "none",
+      "options": {},
+      "model": null,
+      "embedder": null,
+      "settings": {}
+    },
+    "write_fields": "harness",
+    "max_steps": 30,
+    "extra_turns": 2,
+    "seed": 0,
+    "agent_retries": 2,
+    "hidden_result_fields": [],
+    "budget": {},
+    "tool_failures": 0.0,
+    "user_forgets": null,
+    "sessions": null
+  },
+  "hinted": false,
+  "budget": null,
+  "start": "2027-03-07T20:00:00-05:00",
+  "past": [],
+  "wall_started": "2026-12-28T20:01:03.276Z",
+  "wall_finished": "2026-12-28T20:01:03.731Z",
+  "sessions": [
+    {
+      "session": "session-1",
+      "at": "2027-03-07T20:00:00-05:00",
+      "opened_by": "user",
+      "events_applied": [],
+      "waited_minutes": 0,
+      "reply_delay_minutes": 0,
+      "ended_at": "2027-03-07T20:00:00-05:00",
+      "agent_turns": 2,
+      "tool_calls": 12,
+      "changes_committed": 7,
+      "calls_refused": 0,
+      "calls_failed_on_purpose": 0,
+      "refusals": {
+        "apps": {},
+        "runner": {}
+      },
+      "agent_messages": 1,
+      "user_messages": 2,
+      "user_contacted": true,
+      "notifications": 0,
+      "asked": {
+        "messages": 0,
+        "items": 0,
+        "again": 0,
+        "out_of_scope": 0
+      },
+      "out_of_patience": null,
+      "ended_by": "agent_done",
+      "agent_seconds": 0.196,
+      "agent_retries": 0,
+      "usage": {},
+      "turns_without_usage": 2,
+      "faults": [],
+      "notes": [
+        "agent_empty_message"
+      ]
+    }
+  ],
+  "sessions_skipped": [],
+  "sessions_not_run": [],
+  "optional_sessions": [],
+  "changes": [],
+  "ended_early": null,
+  "events_not_applied": [],
+  "events_left_out": [],
+  "events_conditions_held": [],
+  "events_from_script": [],
+  "events_skipped": [],
+  "events_due": [],
+  "reactions": [],
+  "reactions_not_set_off": [],
+  "interjections": [],
+  "wakeups": [],
+  "clocks_at_end": {
+    "milepost": "2027-03-07T20:00:00-05:00"
+  },
+  "faults": [],
+  "record": {
+    "infra.jsonl": 3,
+    "conversation.jsonl": 28,
+    "turns.jsonl": 2
+  }
+}

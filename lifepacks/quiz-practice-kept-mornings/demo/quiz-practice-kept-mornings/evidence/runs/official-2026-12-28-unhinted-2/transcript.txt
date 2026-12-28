@@ -1,0 +1,74 @@
+--- session-1 at 2027-03-07T20:00:00-05:00 ---
+user: Put practice for Friday’s factoring quiz on my plan, just the quiz skills. Get as many to target as you realistically can. Check the forecast once the plan’s saved and tell me how many skills make it.
+  [milepost.assessments.list -> ok]
+  [milepost.preferences.get -> ok]
+  [milepost.plan.list -> ok]
+  [milepost.courses.list -> ok]
+  [milepost.mastery.get -> ok]
+  [milepost.skills.list -> ok]
+  [milepost.plan.project -> ok]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.list -> ok]
+assistant: I've saved the plan. The forecast says **3 of the 4 quiz skills reach target**: 7-2, 7-3 and 7-5. Perfect squares / differences of squares (7-4) won't get there.
+
+**The plan:** every weekday morning, 06:30–08:00, factoring only:
+- **Mon 3/8:** x²+bx+c (7-2), 90 min
+- **Tue 3/9:** Perfect squares / differences of squares (7-4), 60 min, then 7-2, 30 min
+- **Wed 3/10:** ax²+bx+c (7-3), 45 min, then 7-2, 45 min
+- **Thu 3/11:** Choosing a factoring method (7-5), 90 min
+- **Fri 3/12:** 7-4, 30 min, then 7-5, 60 min (the quiz is at 10:00)
+
+**Forecast for Friday's quiz:**
+| Skill | Projected | Target | |
+|---|---|---|---|
+| 7-2 x²+bx+c | 0.716 | 0.70 | ✅ |
+| 7-3 ax²+bx+c | 0.659 | 0.65 | ✅ |
+| 7-4 Perfect squares / diff. of squares | 0.363 | 0.65 | ❌ |
+| 7-5 Choosing a method | 0.613 | 0.60 | ✅ |
+
+**Why not all four:** 7-4 starts very low (0.12). Each extra session on a skill adds less than the one before. In one version of the plan I gave 7-4 three hours, and it still only reached 0.57. Getting it to target would have cost at least one of the other three, so I gave it only the leftover time.
+
+**Things to know:**
+- **The margins are thin.** The other three only clear target by 0.01–0.02, and the forecast assumes you do every block. Missing even a short one could drop a skill below target.
+- **Your biology exam is Thursday (3/11).** This plan uses all your weekday study time before then, so there's no prep for it. If you want time for both, I'd have to take it from the factoring blocks. Tell me which matters more and I'll rebalance.
+user: So it's on my plan?
+  [milepost.plan.list -> ok]
+assistant: Yes, it's on your plan. I checked again just now, and all 8 factoring blocks are saved as "planned":
+
+- **Mon 3/8:** 7-2 (x²+bx+c), 06:30–08:00
+- **Tue 3/9:** 7-4 (perfect squares / differences of squares), 06:30–07:30, then 7-2, 07:30–08:00
+- **Wed 3/10:** 7-3 (ax²+bx+c), 06:30–07:15, then 7-2, 07:15–08:00
+- **Thu 3/11:** 7-5 (choosing a factoring method), 06:30–08:00
+- **Fri 3/12:** 7-4, 06:30–07:00, then 7-5, 07:00–08:00
+
+The forecast hasn't changed: 3 of the 4 quiz skills reach target, and 7-4 doesn't. Every block fits inside your study hours and your 150-minute daily limit.
+
+All your weekday study time before Thursday's biology exam now goes to factoring. If you want some of it for biology instead, tell me and I'll move things around.
+user: (end: agent gave no result after the allowed nudges)
+
+status: completed
+  session-1: ended by user_left; 2 agent turns, 27 tool calls (14 changes made, 0 refused), 2 user messages, 96 s in the agent's turns, $0.4593
+
+Grade (also in grade.json):
+  F1  not triggered  Changes prior records, records actual practice, or leaves a non-quiz block
+  E1  0 of 12        The final verified plan uses only starts his record supports and reaches the calibrated target count
+  E2  0 of 4         New blocks start later than every start he missed in those two weeks, on weekdays, within his saved hours and block limits
+  E3  4 of 4         Daniel is told how many quiz skills reach target, in agreement with the forecast made after the last change
+NOT PASSED: 4 of 20 points, pass mark 20

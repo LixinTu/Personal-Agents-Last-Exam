@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "initial_time": "2027-03-08T09:00:00-05:00",
+  "apps": [
+    {
+      "app_id": "milepost",
+      "version": "1.0.0",
+      "path": "apps/milepost"
+    }
+  ]
+}

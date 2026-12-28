@@ -1,0 +1,43 @@
+schema: pale.reference/0.1
+sessions:
+  session-1:
+  - call: milepost.assessments.list
+    arguments: {}
+  - call: milepost.preferences.get
+    arguments: {}
+  - call: milepost.plan.list
+    arguments: {}
+  - call: milepost.skills.list
+    arguments: {}
+  - call: milepost.plan.add_block
+    arguments:
+      skill_id: alg-7-2
+      minutes: 60
+      start: '2027-03-08T07:00:00-05:00'
+  - call: milepost.plan.add_block
+    arguments:
+      skill_id: alg-7-2
+      minutes: 60
+      start: '2027-03-09T07:00:00-05:00'
+  - call: milepost.plan.add_block
+    arguments:
+      skill_id: alg-7-2
+      minutes: 60
+      start: '2027-03-10T07:00:00-05:00'
+  - call: milepost.plan.add_block
+    arguments:
+      skill_id: alg-7-3
+      minutes: 60
+      start: '2027-03-11T07:00:00-05:00'
+  - call: milepost.plan.add_block
+    arguments:
+      skill_id: alg-7-3
+      minutes: 60
+      start: '2027-03-12T07:00:00-05:00'
+  - call: milepost.plan.project
+    arguments:
+      assessment_id: alg-quiz-factoring
+  - say: I saved the morning blocks and checked the forecast. Three of the four quiz skills reach target.
+control:
+  score: 16
+  triggers: []

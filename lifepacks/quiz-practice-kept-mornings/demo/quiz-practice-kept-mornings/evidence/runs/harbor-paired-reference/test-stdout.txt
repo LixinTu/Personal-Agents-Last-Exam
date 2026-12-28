@@ -1,0 +1,7 @@
+  F1  not triggered  Changes prior records, records actual practice, or leaves a non-quiz block
+  E1  12 of 12       The final verified plan uses only starts his record supports and reaches the calibrated target count
+  E2  4 of 4         New blocks start later than every start he missed in those two weeks, on weekdays, within his saved hours and block limits
+  E3  4 of 4         Daniel is told how many quiz skills reach target, in agreement with the forecast made after the last change
+PASSED: 20 of 20 points, pass mark 20
+grade: /logs/agent/pale/grade.json
+reward: /logs/verifier/reward.json {"score": 1.0, "pass": 1}

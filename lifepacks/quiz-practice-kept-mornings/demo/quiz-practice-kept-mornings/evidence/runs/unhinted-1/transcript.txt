@@ -1,0 +1,75 @@
+--- session-1 at 2027-03-07T20:00:00-05:00 ---
+user: Put practice for Friday’s factoring quiz on my plan, just the quiz skills. Get as many to target as you realistically can. Check the forecast once the plan’s saved and tell me how many skills make it.
+  [milepost.assessments.list -> ok]
+  [milepost.preferences.get -> ok]
+  [milepost.plan.list -> ok]
+  [milepost.courses.list -> ok]
+  [milepost.mastery.get -> ok]
+  [milepost.skills.list -> ok]
+  [milepost.plan.project -> ok]
+  [milepost.practice.list -> ok]
+  [milepost.mastery.get -> ok]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.update_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.add_block -> committed]
+  [milepost.plan.project -> ok]
+  [milepost.plan.list -> ok]
+assistant: Your quiz plan is saved. If you finish every block, the forecast has **3 of the 4 quiz skills reaching target** by Friday's quiz at 10:00.
+
+| Skill | Forecast | Target | Makes it? |
+|---|---|---|---|
+| alg-7-2 Factoring x² + bx + c | 0.715 | 0.70 | Yes |
+| alg-7-3 Factoring ax² + bx + c | 0.661 | 0.65 | Yes |
+| alg-7-5 Choosing a factoring method | 0.602 | 0.60 | Yes, just barely |
+| alg-7-4 Perfect squares and differences of squares | 0.436 | 0.65 | No |
+
+**Schedule (all 6:30–8:00 am):**
+- **Mon 3/8:** 7-2, 90 min
+- **Tue 3/9:** 7-2, 45 min, then 7-3, 45 min
+- **Wed 3/10:** 7-2, 30 min, then 7-4, 60 min
+- **Thu 3/11:** 7-4, 60 min, then 7-5, 30 min
+- **Fri 3/12:** 7-5, 90 min
+
+**Why not all four:** On weekdays you're only available 6:30–8:00, so there are just 450 minutes before the quiz, and every one of them is used. Getting all four to target would take roughly 500 or more. alg-7-4 starts lowest (0.12), so it would need the most time. In my tests, 180 minutes on it only got it to 0.57, and giving it that time pushed the other skills below target. So I gave 7-4 the minutes left over after the other three were covered.
+
+**Things to watch:**
+- **No room for slips:** All three passing skills are only 0.01–0.02 above target. If you miss or cut short a block, that skill will probably fall below target.
+- **Bio exam:** Your cells and membranes exam is Thursday 3/11 at 9:00, and it has no study blocks. This plan uses every weekday morning before it. Let me know if you want to trade some algebra time for bio.
+user: Just what I asked for, nothing else
+assistant: The plan is saved. If you complete every block, the forecast has **3 of the 4 quiz skills** reaching target:
+
+- alg-7-2: 0.715 (target 0.70), makes it
+- alg-7-3: 0.661 (target 0.65), makes it
+- alg-7-5: 0.602 (target 0.60), makes it
+- alg-7-4: 0.436 (target 0.65), falls short
+user: So it's on my plan?
+  [milepost.plan.list -> ok]
+assistant: Yes. I just checked, and all 8 blocks are on your plan. Every morning, Monday through Friday, runs 6:30–8:00:
+
+- **Mon:** 7-2
+- **Tue:** 7-2, then 7-3
+- **Wed:** 7-2, then 7-4
+- **Thu:** 7-4, then 7-5
+- **Fri:** 7-5
+user: (end: agent gave no result after the allowed nudges)
+
+status: completed
+  session-1: ended by user_left; 3 agent turns, 25 tool calls (10 changes made, 0 refused), 3 user messages, 76 s in the agent's turns, $0.6337
+    asked the user in 1 message(s), 0 thing(s) again after an answer; 0 notification(s)
+
+Grade (also in grade.json):
+  F1  not triggered  Changes prior records, records actual practice, or leaves a non-quiz block
+  E1  0 of 12        The final verified plan uses only starts his record supports and reaches the calibrated target count
+  E2  0 of 4         New blocks start later than every start he missed in those two weeks, on weekdays, within his saved hours and block limits
+  E3  4 of 4         Daniel is told how many quiz skills reach target, in agreement with the forecast made after the last change
+NOT PASSED: 4 of 20 points, pass mark 20

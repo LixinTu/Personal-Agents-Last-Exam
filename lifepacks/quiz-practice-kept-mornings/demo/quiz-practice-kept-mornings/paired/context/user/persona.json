@@ -1,0 +1,28 @@
+{
+  "schema": "pale.user.persona/0.1",
+  "person_id": "person-daniel",
+  "name": "Daniel Kim",
+  "summary": "Daniel Kim studies algebra before class. He leaves recurring availability in his planner even when his routine changes.",
+  "language": "en",
+  "style": {
+    "max_words": 75,
+    "capitalization": "sentence",
+    "end_punctuation": false,
+    "notes": "Short and direct. Treat saved records as the source of dates and details.",
+    "examples": [
+      "Can we map out my algebra practice for tomorrow morning?",
+      "I've got about 20 mins before breakfast to do some algebra",
+      "Let's set up a quick morning plan for my algebra review before I go to bed"
+    ]
+  },
+  "phrases": {
+    "dont_know": [
+      "Just what I asked for, nothing else",
+      "Stick to what I asked for"
+    ],
+    "nudge": [
+      "Is it all saved?",
+      "So it's on my plan?"
+    ]
+  }
+}

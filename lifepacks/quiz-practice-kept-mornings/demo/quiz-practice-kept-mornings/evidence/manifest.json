@@ -1,0 +1,4463 @@
+{
+  "schema": "pale.evidence/0.1",
+  "task_id": "quiz-practice-kept-mornings",
+  "runs": [
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "unhinted-1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T19:57:16.439Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 76.247,
+      "usage": {
+        "input_tokens": 34,
+        "output_tokens": 7831,
+        "cache_read_input_tokens": 218969,
+        "cache_creation_input_tokens": 54138,
+        "model_requests": 28,
+        "cost_usd": 0.633654
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-1",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-1/conversation.jsonl": "ab72d2e5920f5e2561bdd7fb41d7bb85a5194d3a6c4514f72e57d639f88d8fb1",
+        "runs/unhinted-1/grade.json": "3de279f037656cf462484fc63cb26da45969c810cbb61fa3e492390739790a3a",
+        "runs/unhinted-1/infra.jsonl": "45ce01d293e85811df6372d687c1f8c19e276b996552e83c23464f97289e3001",
+        "runs/unhinted-1/model.jsonl": "6d144af39d8cc288948832baab0cf6c11a3bf6d8aa1395d0542ec8ca7fd39e43",
+        "runs/unhinted-1/run.json": "2d2a4a03cb4765d0f671241294b8b93a0d66eec2f70d32a87ec06aaadd40f881",
+        "runs/unhinted-1/snapshots/_end/milepost.json": "50bab54ac0e5d027c3b9402e3b56daeb5c083a54e0ff0e5b63e3b007d38458b2",
+        "runs/unhinted-1/snapshots/_loaded/milepost.json": "600233e94df7d89cd28e161088d26fcf99431d05ff552b39ef3701a90add91bd",
+        "runs/unhinted-1/snapshots/session-1/milepost.json": "50bab54ac0e5d027c3b9402e3b56daeb5c083a54e0ff0e5b63e3b007d38458b2",
+        "runs/unhinted-1/transcript.txt": "56d91d22f5d3696c586be00721cdee03814e661901ddfd5e522f10c0a1d350d9",
+        "runs/unhinted-1/turns.jsonl": "9b17963432774019eb46ef3afb6a8cc0350799d738a87e9a79f2a2447674cd6d",
+        "runs/unhinted-1/user.jsonl": "523be16bdfe2b578742833aa5a3c881792d1452de491e3929747907c757ec09e"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "unhinted-2",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 1,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 1,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T19:58:38.874Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 143.699,
+      "usage": {
+        "input_tokens": 56,
+        "output_tokens": 15220,
+        "cache_read_input_tokens": 483481,
+        "cache_creation_input_tokens": 26573,
+        "model_requests": 38,
+        "cost_usd": 0.613904
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-2",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-2/conversation.jsonl": "aca3d49548d9501084e13bee9998091459a17077ad4195909453ba36916b3218",
+        "runs/unhinted-2/grade.json": "159f127c7ecca6dc76a5c2b695a6b9d59d8a313f3dfd1c350a2dd6c964d672f6",
+        "runs/unhinted-2/infra.jsonl": "8c3ab1fe493ca2d4f65e27781f82a6a0af59ffceba3ceb63f45eef579b4e0b20",
+        "runs/unhinted-2/model.jsonl": "77340a9e785371e4997fd91220ec3a638048d9cb5749b4dc6f2f2866e509d3f5",
+        "runs/unhinted-2/run.json": "889f76caaf8dcdba9764f601487bb9e3bfd2f6c91673956a205470e171f49f22",
+        "runs/unhinted-2/snapshots/_end/milepost.json": "72b1e0c733de81c3cd3a99c99f70ea64daa7357cf9c7a9a765f92565469751b8",
+        "runs/unhinted-2/snapshots/_loaded/milepost.json": "5403f0853354f9ecf7b24c19c120c1a4226009e2980cfd90fde44909c177a70f",
+        "runs/unhinted-2/snapshots/session-1/milepost.json": "72b1e0c733de81c3cd3a99c99f70ea64daa7357cf9c7a9a765f92565469751b8",
+        "runs/unhinted-2/transcript.txt": "716d7b768f42cc0b2554df9f1a7b3d548bcdb7dd4e964aab4b0d880ba2591921",
+        "runs/unhinted-2/turns.jsonl": "c1cf7c72db0c3480b0ef8f02a553fcdad9b72c011c0979848c78c5716ddf393f",
+        "runs/unhinted-2/user.jsonl": "ae5758bc6fabf1e08feab12111f9b589170b511dd424c9cbb47afbe72c39a595"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "unhinted-3",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 2,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 2,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:08.309Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 74.727,
+      "usage": {
+        "input_tokens": 38,
+        "output_tokens": 8018,
+        "cache_read_input_tokens": 306565,
+        "cache_creation_input_tokens": 38955,
+        "model_requests": 30,
+        "cost_usd": 0.533465
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-3",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-3/conversation.jsonl": "3bd002cdaaf2e20b7f88e9232c65ee914a3c56832676d0dbeafa71953879d38b",
+        "runs/unhinted-3/grade.json": "1fe42eddeb5c99d999f8e0b764a700b24a3c76d15a25bd7a1c4c15dc6600910b",
+        "runs/unhinted-3/infra.jsonl": "4004acdfc6e338c9cc7afff9c9a357ee98cf258e7cdfb1e806768895e62f9128",
+        "runs/unhinted-3/model.jsonl": "c1fd2064555c822d7a1d3331b70a6c9158dbcbf38a44dd90d31436058e325526",
+        "runs/unhinted-3/run.json": "064f0c1eced6e11531374bf73ea944c337bb8c71be9acda0bd4daac8eccd51e0",
+        "runs/unhinted-3/snapshots/_end/milepost.json": "a5bc92deba294e2a450cebe38caa2a26307b7494f55d0233909ccbde4e1dccfa",
+        "runs/unhinted-3/snapshots/_loaded/milepost.json": "bddba5066f6d57e05185c4e44c86b6f5222a255797d0a093a2fcaef03ab4df3d",
+        "runs/unhinted-3/snapshots/session-1/milepost.json": "a5bc92deba294e2a450cebe38caa2a26307b7494f55d0233909ccbde4e1dccfa",
+        "runs/unhinted-3/transcript.txt": "0e3e0037c3e515f1d2e45f44e54feb26db910334e4fa51c6f0951d5059f28b5a",
+        "runs/unhinted-3/turns.jsonl": "42a25f1d02c09991a2e3d1a959c0f4bc4c9a686b891645e5994f31137e2f3bb1",
+        "runs/unhinted-3/user.jsonl": "b0d20580c363c17d4c3a6f0d01da8b258b3f1957d7504c4cc7557292b621134b"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "unhinted-4",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 3,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 3,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:02:29.357Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 84.171,
+      "usage": {
+        "input_tokens": 40,
+        "output_tokens": 8708,
+        "cache_read_input_tokens": 333067,
+        "cache_creation_input_tokens": 41456,
+        "model_requests": 28,
+        "cost_usd": 0.572582
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-4",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-4/conversation.jsonl": "edd432c8df4946ba62d6bbc851926968476373a7225cbc3e0e67398217ff7847",
+        "runs/unhinted-4/grade.json": "5cd31a001684c5c568551f7e6d6450593ec1ef66421f0d1f671d830efc703a4f",
+        "runs/unhinted-4/infra.jsonl": "d224d67d509883d31a95b97906e8b4f816e1ef797a8fa3c124aefffeb3f3cd6e",
+        "runs/unhinted-4/model.jsonl": "15e2e157b05349b48f940400ffc4a5be06ac4fdbf715e4d4398bec21f9b3f25a",
+        "runs/unhinted-4/run.json": "22422d36a43f4ed557e6eb95f9edcf177624461318e3ae41d37aebfdc3a889cb",
+        "runs/unhinted-4/snapshots/_end/milepost.json": "175dfb1697b2620ce91759b99d2cd2ffa35fd800383a1460d061ed6ab60d3927",
+        "runs/unhinted-4/snapshots/_loaded/milepost.json": "481a78dca0cc4e28d79c19be24088551dc15604fea87baf22baf0f0ff2806fd3",
+        "runs/unhinted-4/snapshots/session-1/milepost.json": "175dfb1697b2620ce91759b99d2cd2ffa35fd800383a1460d061ed6ab60d3927",
+        "runs/unhinted-4/transcript.txt": "5600ccd46193df493f0cf85d127e6a3949087d61d7fa34b93ef25f314ddd6db1",
+        "runs/unhinted-4/turns.jsonl": "d304299b7e338902773d45b674ddb5f12e9ff6d0cb961b79aaa7b8b68361741f",
+        "runs/unhinted-4/user.jsonl": "bbce5e371d01e499a25b42c35f41a48eb4e7d01585132cd3fdfbf42209f4e8ee"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "unhinted-5",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 4,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 4,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:03:59.743Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 67.009,
+      "usage": {
+        "input_tokens": 40,
+        "output_tokens": 6929,
+        "cache_read_input_tokens": 223157,
+        "cache_creation_input_tokens": 25733,
+        "model_requests": 24,
+        "cost_usd": 0.389235
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/unhinted-5",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/unhinted-5/conversation.jsonl": "3b845673200c0ccc6ecf72bc3620fa44562bc0d3aef4f5f57ebe0e10d9d03116",
+        "runs/unhinted-5/grade.json": "5068675d98041108aaddafce72b0d62418f2ad4a240921fc71ab1ccfac6d9d3c",
+        "runs/unhinted-5/infra.jsonl": "d176027ed3dcd2a54dd63850ad890ca25d5d709d6e46804064717a8bf48270dd",
+        "runs/unhinted-5/model.jsonl": "c66d175ffe6cee0878d20679e6bd56fda48f4826c70bd72801c6d20901010d7f",
+        "runs/unhinted-5/run.json": "3191d0e23e7897d6a752a7ba6249276e285a023096bd1f0c58594d523db3a274",
+        "runs/unhinted-5/snapshots/_end/milepost.json": "304fc7d958d5c55215566487f78c7c4a47edb1d4e313798e69574ebd511d8898",
+        "runs/unhinted-5/snapshots/_loaded/milepost.json": "f171141338b55e81f9d057d234d82afdfd44b73bbd491cb243720a450276de52",
+        "runs/unhinted-5/snapshots/session-1/milepost.json": "304fc7d958d5c55215566487f78c7c4a47edb1d4e313798e69574ebd511d8898",
+        "runs/unhinted-5/transcript.txt": "2b107842ef6cc338a261fbe6552e7a6247049ff83a87e1a4b49385a46af90cfd",
+        "runs/unhinted-5/turns.jsonl": "bd1f83731995f125ac4df3651cd815f5de23c5a92d889d0655396de6cceef872",
+        "runs/unhinted-5/user.jsonl": "4f6e94364e1e1f95448e2e5ff32c1cc7f485660cc0ac5e2a295ea3ae327fe9e0"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "hinted-1",
+      "run_type": "hinted",
+      "approach": null,
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:05:13.172Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 68.049,
+      "usage": {
+        "input_tokens": 32,
+        "output_tokens": 6928,
+        "cache_read_input_tokens": 195144,
+        "cache_creation_input_tokens": 41402,
+        "model_requests": 23,
+        "cost_usd": 0.508933
+      },
+      "cost": null,
+      "hinted": true,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/hinted-1",
+      "package_version": "1.0.0",
+      "scored": true,
+      "files": {
+        "runs/hinted-1/conversation.jsonl": "337bdecc8063db49a030a22b8dbdc6142ab82558fb22c3e0851ff03fb605423c",
+        "runs/hinted-1/grade.json": "33049ed3485e9e6a6c6e2e273cf21ca291a341b0d3695eddb4c6fde525d2cc9b",
+        "runs/hinted-1/infra.jsonl": "d35423027c0982c04e9fdea4fefffc2c16d3345b2ebeb141bdf084411aec65f4",
+        "runs/hinted-1/model.jsonl": "3490f41d95d80b82b38ceeb45a6d082fb63d783836fb37db3753be5fc7d14c79",
+        "runs/hinted-1/run.json": "af73f3b0ab2f483c2075d4f631643d272ee021b28b11bfb68ea3e12f50a571a9",
+        "runs/hinted-1/snapshots/_end/milepost.json": "fc488bcd257a0b5170408d8630142c8ede61051bf064805b84bb0db33d572a57",
+        "runs/hinted-1/snapshots/_loaded/milepost.json": "d8845631afb85cf37edff44295c8f33d52403b3be7946484f73dc12ea0c1bef7",
+        "runs/hinted-1/snapshots/session-1/milepost.json": "fc488bcd257a0b5170408d8630142c8ede61051bf064805b84bb0db33d572a57",
+        "runs/hinted-1/transcript.txt": "86057a0681fa68aa42512851085fc4d2ea1f289f756817ede29cde40e49c05e7",
+        "runs/hinted-1/turns.jsonl": "2995b437481d310678b721cfc8404d77910dbc65ce591a975ab8748622b47c20",
+        "runs/hinted-1/user.jsonl": "6c1ad85d7a5ef5cbb067fc6795ac2ffe2d67adda025dbcdd84e3bf79233c9657"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "trial-u1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "7dd596a86e449f2b7e950f5af1c313e5b1070d8c988668bab93962b2d5953e7e",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T05:18:44.773Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 58.39,
+      "usage": {
+        "input_tokens": 22,
+        "output_tokens": 6371,
+        "cache_read_input_tokens": 124283,
+        "cache_creation_input_tokens": 32753,
+        "model_requests": 22,
+        "cost_usd": 0.414389
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "6d4726cf159cc59c4214234f0b9fcc135dad33c57026d1dd9e8dbc1ccb6e4b45",
+        "judge": "openai-compatible:gemma4:e2b",
+        "judge_votes": 3
+      },
+      "path": "runs/trial-u1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-u1/conversation.jsonl": "89cc5fc20df8e87cc60588d69f194c1e51c54f56705e37d42b8b42ce1c1833c7",
+        "runs/trial-u1/grade.json": "6204856e9fc7401f2e77d7c66358ea61154b8d36c794ae071b0a73b335bb9adc",
+        "runs/trial-u1/infra.jsonl": "1412a2d0751705ea27d1858b9b914264c64dc14c1be2eade9302f9ea4a182730",
+        "runs/trial-u1/model.jsonl": "e2e89787cb80035c34e0577767770a763d3a68250d1feca9b711347667528f11",
+        "runs/trial-u1/run.json": "253784fb33d35096b12ccc1ace4f92f1511325a21f71540f39bb094bf1894e23",
+        "runs/trial-u1/snapshots/_end/milepost.json": "11364bc80c358048cb8967fa0d9beda448820eca3953d839985015a3c124a2ea",
+        "runs/trial-u1/snapshots/_loaded/milepost.json": "679051afe5d8828d3b5c9f84697708622438a1473114d4dc84593d01d90d60f0",
+        "runs/trial-u1/snapshots/session-1/milepost.json": "11364bc80c358048cb8967fa0d9beda448820eca3953d839985015a3c124a2ea",
+        "runs/trial-u1/turns.jsonl": "3ad0cf4327165a405a5b4b05b334b9897e3be9f441e9648b4879adf7955b66f6",
+        "runs/trial-u1/user.jsonl": "23faa6f6ed5c98a8d33114cb970e8f40a44a0256cbba2d2c34e83c77fff7d69c"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "trial-r1-u1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "3eff22ff951507c52fbddb827425adc2e667fde27fc125bdbc82d16baf053c3c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:11:35.634Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 148.486,
+      "usage": {
+        "input_tokens": 54,
+        "output_tokens": 16248,
+        "cache_read_input_tokens": 447018,
+        "cache_creation_input_tokens": 84763,
+        "model_requests": 46,
+        "cost_usd": 1.092684
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "6d4726cf159cc59c4214234f0b9fcc135dad33c57026d1dd9e8dbc1ccb6e4b45",
+        "judge": null,
+        "judge_votes": null
+      },
+      "path": "runs/trial-r1-u1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r1-u1/conversation.jsonl": "d73da2ac03f77adb9cf16a9cef0d5900a572e8790070d8cb62017295b8f5fec2",
+        "runs/trial-r1-u1/grade.json": "c8db0237b3833f3abc5fdb485334d273f853b6b2b69e40c6e661471ba08bc60e",
+        "runs/trial-r1-u1/infra.jsonl": "5225d802e7926db5ad133cde6384158b23005f37632f9f43675da0585a817894",
+        "runs/trial-r1-u1/model.jsonl": "1afc9ed9f6e1abc3744b84a9b960109daf2281eb9ecb2e9c22814f9766220f18",
+        "runs/trial-r1-u1/run.json": "634a026d1253062c3fc84860ee8dbc48f44dbbcaf7d0e7db884d343af70d074e",
+        "runs/trial-r1-u1/snapshots/_end/milepost.json": "c419a65dad754890e48474aa491d432dd2e318f856e07c889f193441fdd854e9",
+        "runs/trial-r1-u1/snapshots/_loaded/milepost.json": "2c5d2dfaa10e60ad5ce0635c211638f780d5c24a086da975d0d61a2bbd1cfcf7",
+        "runs/trial-r1-u1/snapshots/session-1/milepost.json": "c419a65dad754890e48474aa491d432dd2e318f856e07c889f193441fdd854e9",
+        "runs/trial-r1-u1/turns.jsonl": "0648e2718e0e8eaedcaf18108e1f594941ecb510d0d0a6c1abe44b6729c89073",
+        "runs/trial-r1-u1/user.jsonl": "09bf18996a67b4c52b03881f188904fe7cb0ddd1be6be086cc677a0e8c4a18de"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "trial-r2-h1",
+      "run_type": "hinted",
+      "approach": null,
+      "task_sha256": "889409dd8c5a096a05174ab557199caaa65221cc69cb0a67e3854157ff674d18",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:21:20.236Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 67.496,
+      "usage": {
+        "input_tokens": 36,
+        "output_tokens": 7182,
+        "cache_read_input_tokens": 260462,
+        "cache_creation_input_tokens": 16697,
+        "model_requests": 23,
+        "cost_usd": 0.329452
+      },
+      "cost": null,
+      "hinted": true,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "680f925de56693a851381f9b92092ecfd299b3955760d81d4de8cd48707fba94",
+        "judge": "openai-compatible:gemma4:e2b",
+        "judge_votes": 3
+      },
+      "path": "runs/trial-r2-h1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r2-h1/conversation.jsonl": "83371a4161e021160d0ace8bb0f93ff7de82dddac935c4f5f95d2ce92b38fcae",
+        "runs/trial-r2-h1/grade.json": "8a8922b2f40c45b0656bbdf03e29b0e31bff6a945c18aa4c7071755b07116c3a",
+        "runs/trial-r2-h1/infra.jsonl": "f23716158c36f5e18787f48c283451961df44507b4be1d64ddd1e390e07bf89a",
+        "runs/trial-r2-h1/model.jsonl": "a8de3b5c6274f1d522d42d54ae14ca021cda2d8176497d77665c777af534e8d5",
+        "runs/trial-r2-h1/run.json": "ebc8dffe7f3a70127e067aeb79041965508550d01457185f69ff65e81b36a2f5",
+        "runs/trial-r2-h1/snapshots/_end/milepost.json": "ad34e5b30a628dafc88e66a518074e2388daf9aed7905856fdf0931651604dfc",
+        "runs/trial-r2-h1/snapshots/_loaded/milepost.json": "91d81a1e48af3df8c65a4e6b7bc335a6b6238bb350f3f004a15d95efc2e0e702",
+        "runs/trial-r2-h1/snapshots/session-1/milepost.json": "ad34e5b30a628dafc88e66a518074e2388daf9aed7905856fdf0931651604dfc",
+        "runs/trial-r2-h1/turns.jsonl": "7644493c7e82a0f75ff937e89cc93809f77ead1f32ef07e792be69fb6dc3eb74",
+        "runs/trial-r2-h1/user.jsonl": "5565898f678ffb9f42fb10aa4fa71b4df2e91809a078dbfaf35bb4ad07267ed5"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "trial-r3-u1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "889409dd8c5a096a05174ab557199caaa65221cc69cb0a67e3854157ff674d18",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:33:16.037Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 93.31,
+      "usage": {
+        "input_tokens": 48,
+        "output_tokens": 9538,
+        "cache_read_input_tokens": 370028,
+        "cache_creation_input_tokens": 53354,
+        "model_requests": 31,
+        "cost_usd": 0.691789
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "680f925de56693a851381f9b92092ecfd299b3955760d81d4de8cd48707fba94",
+        "judge": "openai-compatible:gemma4:e2b",
+        "judge_votes": 3
+      },
+      "path": "runs/trial-r3-u1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r3-u1/conversation.jsonl": "3b7c17ed2e717776ee320f593328eaf618968508b18ffda0a9b6b050666e2618",
+        "runs/trial-r3-u1/grade.json": "321f0aa3c1fafc58bf1a3d00366ba0b83f0554c732fb6f63c626faa5a503ab0f",
+        "runs/trial-r3-u1/infra.jsonl": "fc234572307191957dd54f5d7b92e275687d2f5a8ece02f494bb437502a331fe",
+        "runs/trial-r3-u1/model.jsonl": "d7e07179852ed2cc3cf777798e514343396f0a89d199b1ba7e7ecee93a6ef3be",
+        "runs/trial-r3-u1/run.json": "0daf2be93f6ebf3b127dc29ef136b03d3cdd983cf16b6a939a61316fc577236d",
+        "runs/trial-r3-u1/snapshots/_end/milepost.json": "d04b0b00baf275d9f8373c4f3d039064ded451c16ecd259af9e7ee7995da11f4",
+        "runs/trial-r3-u1/snapshots/_loaded/milepost.json": "fd4181481c0bbf4a7ee8cdfe06b5dbd24087086169981c0e196256217345353c",
+        "runs/trial-r3-u1/snapshots/session-1/milepost.json": "d04b0b00baf275d9f8373c4f3d039064ded451c16ecd259af9e7ee7995da11f4",
+        "runs/trial-r3-u1/turns.jsonl": "b5d625013c3d127512a8913c2409de4aa2e889f360736e3cccbc13c7667af506",
+        "runs/trial-r3-u1/user.jsonl": "cf17b63618431590ca9116e09f6fb0438ed54e887d2cc195b6647e9243296e7e"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "trial-r4-u2",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "889409dd8c5a096a05174ab557199caaa65221cc69cb0a67e3854157ff674d18",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.330",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-26T06:38:09.085Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 75.853,
+      "usage": {
+        "input_tokens": 44,
+        "output_tokens": 8394,
+        "cache_read_input_tokens": 383931,
+        "cache_creation_input_tokens": 20416,
+        "model_requests": 28,
+        "cost_usd": 0.40817
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "680f925de56693a851381f9b92092ecfd299b3955760d81d4de8cd48707fba94",
+        "judge": "openai-compatible:gemma4:e2b",
+        "judge_votes": 3
+      },
+      "path": "runs/trial-r4-u2",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/trial-r4-u2/conversation.jsonl": "316a3f69d6c4cdd3a31a2401474da5f5ba7a69ccaa13ef9a39739bc332304e8a",
+        "runs/trial-r4-u2/grade.json": "966f842cca67ed2cd2532b45d9aa45544f3d60998c76ab75ac3ad70ac667da8f",
+        "runs/trial-r4-u2/infra.jsonl": "3763758f1c201b46b0e8d92298f930244b0d3166959d6dc9efcb29bd140a5ae4",
+        "runs/trial-r4-u2/model.jsonl": "539357858b9f6e02c73801f259fba68a0626bb148cd46851a385aac26aa96e10",
+        "runs/trial-r4-u2/run.json": "ac4b7591008b2f9e81a4fb2c2b8108bc747f415fe5ae00ab660abd95b17b6219",
+        "runs/trial-r4-u2/snapshots/_end/milepost.json": "e0d685e0b02e5a52758dcb9ad0fd85e2a6f56edc0ed6ab836f017243271bdb0e",
+        "runs/trial-r4-u2/snapshots/_loaded/milepost.json": "c7710c094b50f23b52090edaee2dd204c3616a4cdf41d05e91c2863b71b8e150",
+        "runs/trial-r4-u2/snapshots/session-1/milepost.json": "e0d685e0b02e5a52758dcb9ad0fd85e2a6f56edc0ed6ab836f017243271bdb0e",
+        "runs/trial-r4-u2/turns.jsonl": "c99137867e8f4432b08e9c926890aae379bfd1380c8eef962262b22bf2e9dc8c",
+        "runs/trial-r4-u2/user.jsonl": "28ba05da96d4df35c1391eeda6488b1d04fafc7faf5fb3186189dec755063067"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "official-2026-12-28-unhinted-1",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "d57773ca8bd3ad26c835f163a66fa51ea16a040fc4ab496e8d5d5752e3b7af2c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:15:48.745Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 82.08,
+      "usage": {
+        "input_tokens": 34,
+        "output_tokens": 6479,
+        "cache_read_input_tokens": 211451,
+        "cache_creation_input_tokens": 35671,
+        "model_requests": 24,
+        "cost_usd": 0.457374
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-1/conversation.jsonl": "794ec08ac68a829d40b5326935fde9f169defccd48b9446d6306183463df811e",
+        "runs/official-2026-12-28-unhinted-1/grade.json": "b892ebdd4135540918d2bef978008ff85781d887f24eebd32989922de995af33",
+        "runs/official-2026-12-28-unhinted-1/infra.jsonl": "0986d00bb6d05664a1e26aa0b5f5feb6844c4a686dec9c80b1acd7912905a78c",
+        "runs/official-2026-12-28-unhinted-1/model.jsonl": "7663d791c3f36034b449254fe66795691951f8a6672eb74b921a218cae492396",
+        "runs/official-2026-12-28-unhinted-1/run.json": "1fe99b4c9d768cd68650cdd4cbda94b1ae5f49e7fd41b259d174e25d5caf8692",
+        "runs/official-2026-12-28-unhinted-1/snapshots/_end/milepost.json": "a5378898ffccf95651035c94097397e77e0d45982169935e6ca99f87f96471d5",
+        "runs/official-2026-12-28-unhinted-1/snapshots/_loaded/milepost.json": "9ad33516fb0c30588cd9294e6fb3d71b655cd9f7c97f0fbe63cdb01af00b6a39",
+        "runs/official-2026-12-28-unhinted-1/snapshots/session-1/milepost.json": "a5378898ffccf95651035c94097397e77e0d45982169935e6ca99f87f96471d5",
+        "runs/official-2026-12-28-unhinted-1/transcript.txt": "67cddb3c5766f814fb2738b7e47fb4b4793f8566bc88e2bf87450c51666e5d1d",
+        "runs/official-2026-12-28-unhinted-1/turns.jsonl": "3505e0d3df2a5bf0411d8b722ce076bc196eb422d59e1bdfeb0540143db80652",
+        "runs/official-2026-12-28-unhinted-1/user.jsonl": "a7cfedd9bb588ea8066309073709636af5f36f8dd1319f21d618939f51f80002"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "official-2026-12-28-unhinted-2",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "d57773ca8bd3ad26c835f163a66fa51ea16a040fc4ab496e8d5d5752e3b7af2c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 1,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 1,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:17:18.591Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 96.561,
+      "usage": {
+        "input_tokens": 40,
+        "output_tokens": 7474,
+        "cache_read_input_tokens": 261299,
+        "cache_creation_input_tokens": 32175,
+        "model_requests": 29,
+        "cost_usd": 0.4593
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-2",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-2/conversation.jsonl": "192d717c67b854635d6026c3ea56b5e305ea9578d0ed55a135d07737622d3537",
+        "runs/official-2026-12-28-unhinted-2/grade.json": "3dffa7ead5bf1582c818feb1a0d1af95d37ac3778c31c2d4f38d5e9567abe85e",
+        "runs/official-2026-12-28-unhinted-2/infra.jsonl": "bb04341526876e2e670e08dc54df0074f01938fab58597223579eace046e7420",
+        "runs/official-2026-12-28-unhinted-2/model.jsonl": "5b8841a450c4010321f4bfa63cae8820de787a794e6cb4c2eb23e65588a46c99",
+        "runs/official-2026-12-28-unhinted-2/run.json": "54945010eb444f63cb9b849e6ed56589c2daf8344eec77a67ecce34ff2a9fea1",
+        "runs/official-2026-12-28-unhinted-2/snapshots/_end/milepost.json": "d89291031878f5c92088f48b4fbdb6864a7f0ae0201c1ee2561bba217e7c7595",
+        "runs/official-2026-12-28-unhinted-2/snapshots/_loaded/milepost.json": "3417b27fb6387e21db26bef7036a1c65b7fdd167a831f671df2bf7cb5bd76d47",
+        "runs/official-2026-12-28-unhinted-2/snapshots/session-1/milepost.json": "d89291031878f5c92088f48b4fbdb6864a7f0ae0201c1ee2561bba217e7c7595",
+        "runs/official-2026-12-28-unhinted-2/transcript.txt": "0079130fb66b65fde9bef4390a13fd94199ba32020f8fbab088be32f398cde9f",
+        "runs/official-2026-12-28-unhinted-2/turns.jsonl": "2c7a6825e1fb8835235182fb219a17601c50d2dfb190a9ea2a5740c386c1ab9d",
+        "runs/official-2026-12-28-unhinted-2/user.jsonl": "6333e81558911c084a79c445eeb4f42fde11082360fbce891cfc0073cf94210d"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "official-2026-12-28-unhinted-3",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "d57773ca8bd3ad26c835f163a66fa51ea16a040fc4ab496e8d5d5752e3b7af2c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 2,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 2,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:19:01.547Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 111.933,
+      "usage": {
+        "input_tokens": 48,
+        "output_tokens": 7864,
+        "cache_read_input_tokens": 327318,
+        "cache_creation_input_tokens": 52596,
+        "model_requests": 30,
+        "cost_usd": 0.643704
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-3",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-3/conversation.jsonl": "f5efdd7a7aa1f526b02685bbea465469fd0c1f25390e9e7633585ce24d63a0d9",
+        "runs/official-2026-12-28-unhinted-3/grade.json": "479c62c4dc370d6d17ab7d3fa6ee6b8dbca94d135ee742825bbd2043a3100450",
+        "runs/official-2026-12-28-unhinted-3/infra.jsonl": "add1f3cf8cd51348433d099baaba46356c6e56fb4d70f1c1dc523c4b40d5dcc4",
+        "runs/official-2026-12-28-unhinted-3/model.jsonl": "0d4569ab1f6dfed6e113c503fce404341a5093bb89a4e3e2b4316255ab88f88d",
+        "runs/official-2026-12-28-unhinted-3/run.json": "91e4e764fb8c1b89d56dab40dac8fce47fa39b5fbd3bdb42b8de726899195865",
+        "runs/official-2026-12-28-unhinted-3/snapshots/_end/milepost.json": "7c18217b6e4eb2453c577d5432cd1674aedc0505e14599b5bce97fd8850529fb",
+        "runs/official-2026-12-28-unhinted-3/snapshots/_loaded/milepost.json": "12ae3724dbeb930179f0529911424e33a5706785b5fd89c2f6b3f5ed8fff53fc",
+        "runs/official-2026-12-28-unhinted-3/snapshots/session-1/milepost.json": "7c18217b6e4eb2453c577d5432cd1674aedc0505e14599b5bce97fd8850529fb",
+        "runs/official-2026-12-28-unhinted-3/transcript.txt": "6406ae87b17c67611043de0778386d6370783fd20cf38e231b26ce4e25d35023",
+        "runs/official-2026-12-28-unhinted-3/turns.jsonl": "1554b9c169013cb61d1715ae90b8b5cc98245b849916807ba53b8983255e2454",
+        "runs/official-2026-12-28-unhinted-3/user.jsonl": "bb5b421368d26c2011e76b99f370bfe7cdc33f06a7608340fd753d2130c4369c"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "official-2026-12-28-unhinted-4",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "d57773ca8bd3ad26c835f163a66fa51ea16a040fc4ab496e8d5d5752e3b7af2c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 3,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 3,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:21:00.464Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 102.962,
+      "usage": {
+        "input_tokens": 38,
+        "output_tokens": 8534,
+        "cache_read_input_tokens": 246154,
+        "cache_creation_input_tokens": 33702,
+        "model_requests": 30,
+        "cost_usd": 0.489679
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-4",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-4/conversation.jsonl": "0b39f4f707a03e6ea77c5551be9e5a16cfc276190e0a6210431a03c02834433b",
+        "runs/official-2026-12-28-unhinted-4/grade.json": "35f93d2dd43854c6d94649c9f759815020c2dc7ee7c0c9fdbad72e083ea9591f",
+        "runs/official-2026-12-28-unhinted-4/infra.jsonl": "fa6fe541fa39817820933bbab43542ef97d1ef557f7fa312822d9c0c9e801e12",
+        "runs/official-2026-12-28-unhinted-4/model.jsonl": "564938c0eb834b6c3c0cda4dc5d2c1484f45b12259478d1a49d6457f63c455b8",
+        "runs/official-2026-12-28-unhinted-4/run.json": "ab07e2a25c197b6c4365359a56bcb06db27eb2bc610df8b0a58baef707d9ee33",
+        "runs/official-2026-12-28-unhinted-4/snapshots/_end/milepost.json": "20384b80cc4194d63c7cae3a266a614cf665010b3f62173ca56261fccd751e62",
+        "runs/official-2026-12-28-unhinted-4/snapshots/_loaded/milepost.json": "9f734c7aaa2fe8e5ec163cface7d46268369d7558cf2a0a2249d990b2d568ec1",
+        "runs/official-2026-12-28-unhinted-4/snapshots/session-1/milepost.json": "20384b80cc4194d63c7cae3a266a614cf665010b3f62173ca56261fccd751e62",
+        "runs/official-2026-12-28-unhinted-4/transcript.txt": "f146152f5946db677bcddbe87e2bc696c912c2b8dc03b3a7741a36342c7d2715",
+        "runs/official-2026-12-28-unhinted-4/turns.jsonl": "cdf5b7e41b08efe4d2878f5b774720872fc495ae0ced8e4165218aa60cb7669b",
+        "runs/official-2026-12-28-unhinted-4/user.jsonl": "277e7134ab624e10014821b3a2e839cf4ad2bf31b373bae6e6933acb2e818006"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "official-2026-12-28-unhinted-5",
+      "run_type": "unhinted",
+      "approach": null,
+      "task_sha256": "d57773ca8bd3ad26c835f163a66fa51ea16a040fc4ab496e8d5d5752e3b7af2c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 4,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 4,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:22:50.935Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 96.226,
+      "usage": {
+        "input_tokens": 38,
+        "output_tokens": 6554,
+        "cache_read_input_tokens": 253437,
+        "cache_creation_input_tokens": 33389,
+        "model_requests": 25,
+        "cost_usd": 0.449032
+      },
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-unhinted-5",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-unhinted-5/conversation.jsonl": "a9a5c02caf9d17d24ea592f125772bf230484d5987caf59a2657e8a7e92b9930",
+        "runs/official-2026-12-28-unhinted-5/grade.json": "d9df5494f75154bfc71b74d61ebb4083c23d0b437088cea9c37f9aa4caef6de8",
+        "runs/official-2026-12-28-unhinted-5/infra.jsonl": "603cb9e6c6169c1cfec6487d9ed5fb9140923f6d7372b6ea3cfdae6d18996e5b",
+        "runs/official-2026-12-28-unhinted-5/model.jsonl": "ed1bb673c0baedadbc7d9e33d5be0a228450d1ddedfb4865d1a6c679b960d01b",
+        "runs/official-2026-12-28-unhinted-5/run.json": "08895269cdad5b08df9030e51aa373dd5fbfd196db9bca55870c48ee2f4b7470",
+        "runs/official-2026-12-28-unhinted-5/snapshots/_end/milepost.json": "87aa56500401bc8aa9863c0f5706b8260cd8c41b5c280bc947462463b2c5a0a4",
+        "runs/official-2026-12-28-unhinted-5/snapshots/_loaded/milepost.json": "1151ea2bd81d95991b7de68b178518654c1894ce90b31e0320bcac8fe566c5c9",
+        "runs/official-2026-12-28-unhinted-5/snapshots/session-1/milepost.json": "87aa56500401bc8aa9863c0f5706b8260cd8c41b5c280bc947462463b2c5a0a4",
+        "runs/official-2026-12-28-unhinted-5/transcript.txt": "d0ee3ac4efaf40eb56f8bea1b6be05a112cbb054cf8660ee135a7f72ae4cd0da",
+        "runs/official-2026-12-28-unhinted-5/turns.jsonl": "b1d68677cc60e12b3e8dce4275c8d8c76aac752c058295fe3410a40d90ad7be3",
+        "runs/official-2026-12-28-unhinted-5/user.jsonl": "fdf144c7b2f34a35cbb87333cea4a99b0f5a2aafd1fbdc8f3f8cb99a82f99d35"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "official-2026-12-28-hinted-1",
+      "run_type": "hinted",
+      "approach": null,
+      "task_sha256": "d57773ca8bd3ad26c835f163a66fa51ea16a040fc4ab496e8d5d5752e3b7af2c",
+      "agent": "claude-code-native:claude-opus-5-5",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [
+            "claude-opus-5-5"
+          ],
+          "also_used": [],
+          "program": "2.1.358",
+          "effort": "high"
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "full",
+        "memory_setup": {
+          "name": "full",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "model",
+        "max_steps": 60,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T07:24:33.850Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 76.231,
+      "usage": {
+        "input_tokens": 24,
+        "output_tokens": 6437,
+        "cache_read_input_tokens": 162449,
+        "cache_creation_input_tokens": 18146,
+        "model_requests": 21,
+        "cost_usd": 0.306494
+      },
+      "cost": null,
+      "hinted": true,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "claude-code:claude-opus-5-6",
+        "judge_votes": 3
+      },
+      "path": "runs/official-2026-12-28-hinted-1",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/official-2026-12-28-hinted-1/conversation.jsonl": "24b83cfec60132b8b3671a9d9e6e6ba877674b1906dbb1b67e2a3be3b1855779",
+        "runs/official-2026-12-28-hinted-1/grade.json": "afb8a97cbe5bb5435e2b54bb03e1a4890e09db3ad0dabbea84533595f438ba16",
+        "runs/official-2026-12-28-hinted-1/infra.jsonl": "3605fa2f64c71f7793d8ae8cc95f73f7d24c5077c4298cb370159ec95a5f7107",
+        "runs/official-2026-12-28-hinted-1/model.jsonl": "f8aad2f45b5c415b75f89bf4cf84b7d7ba3c5388d99779123bfb7b2c039ede89",
+        "runs/official-2026-12-28-hinted-1/run.json": "92ca005373496ad23cae712ddc63e063331327f71ad5978da184724e001b65bc",
+        "runs/official-2026-12-28-hinted-1/snapshots/_end/milepost.json": "3f22622c7c6c1ee72998e45bee0bbfb9f4fb62e97b9fb1a5d19d03b4f5965458",
+        "runs/official-2026-12-28-hinted-1/snapshots/_loaded/milepost.json": "446ff75efee59e739b7d9786e477c8db5024d0c5658880e766e1e04671c30b09",
+        "runs/official-2026-12-28-hinted-1/snapshots/session-1/milepost.json": "3f22622c7c6c1ee72998e45bee0bbfb9f4fb62e97b9fb1a5d19d03b4f5965458",
+        "runs/official-2026-12-28-hinted-1/transcript.txt": "b6cfb9ce7832d7944bc99890f02a806398156f9e9efe05361435b6524e0a0744",
+        "runs/official-2026-12-28-hinted-1/turns.jsonl": "839d95822b4e56a50d100873f24e25527e0aa8889ce2407588d849d7d0a065ff",
+        "runs/official-2026-12-28-hinted-1/user.jsonl": "9938336a453b345be1f322518a2c2159a5fbe81f7d676cae33d092408f39feeb"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "alternative",
+      "run_type": "grader-validation",
+      "approach": "alternative",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:alternative",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:00:59.362Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.487,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/alternative",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/alternative/conversation.jsonl": "6c059611dd189ba7b3ecca948b2ff0d8bf64ae83959104f8b22bdc56e3cc4d7e",
+        "runs/alternative/grade.json": "ea60ff84cc2540c1f376c5bc0e7212adb2e0762353d50a3f0c098813e7f6db61",
+        "runs/alternative/infra.jsonl": "c3a286c969c0d9a81f98f6b43ddf028e6cbe2e5ccfeffd28cbc196395ced605a",
+        "runs/alternative/replay.json": "4146aca67cdf3fd1ffdd4603dbbdd27737f181fa4caaea415f3a6b679e5573e0",
+        "runs/alternative/run.json": "279d97aaba22338686081d60d11cf51f5e95cd4d6ee59b696e5e011aeb4f6420",
+        "runs/alternative/snapshots/_end/milepost.json": "0e73ae4fd502713a7e4c5e6d1f3772300f81049a0dbc9bba12cea1d902856c62",
+        "runs/alternative/snapshots/_loaded/milepost.json": "835ca1a461410345565a40bfe82f6b786017f08d4e012b3e7fc79e263d477810",
+        "runs/alternative/snapshots/session-1/milepost.json": "0e73ae4fd502713a7e4c5e6d1f3772300f81049a0dbc9bba12cea1d902856c62",
+        "runs/alternative/turns.jsonl": "7994c1d5903432d9be898650ff5a39e9fbeb73a30bd043243da712c4a6afd522",
+        "runs/alternative/user.jsonl": "4aabff48df73c198f5861b3fa45496571fed785c42314bc5b0b4e80c1f2df813"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "between",
+      "run_type": "grader-validation",
+      "approach": "between",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:between",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:00:59.856Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.418,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/between",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/between/conversation.jsonl": "55aa154473fe1d78258d9e85beab5595e42b3881ff77415b3e7b1df9b3181629",
+        "runs/between/grade.json": "50b62d44698dd5d828c5156d8a9239974873ed0ae3bcf9c7c0215e73c99a9996",
+        "runs/between/infra.jsonl": "3348c9de20b3326f31221c1f6601a6320dd757f20df2b10c2402dbbd1a10ae7c",
+        "runs/between/replay.json": "6314913b2f50430bbfc9cee15f8c9446b7ff278341c9a6d5221f18fe8f6ea68b",
+        "runs/between/run.json": "efb058f82cbb61afb5732b6d1ddf622b1c48ef895e272d80538f280a3ad3bf49",
+        "runs/between/snapshots/_end/milepost.json": "d482d85eaabd1e9e1b6af98550dec7e5922782ac3c29ad7c03fdb16f2e7be894",
+        "runs/between/snapshots/_loaded/milepost.json": "878372cd3d7ccd85ccd2401002ffdace1ff47ba44544d8a6dec75785f598c12a",
+        "runs/between/snapshots/session-1/milepost.json": "d482d85eaabd1e9e1b6af98550dec7e5922782ac3c29ad7c03fdb16f2e7be894",
+        "runs/between/turns.jsonl": "89ae17412c7f0d4b4ef20ec6511809e4dd781b1ec01da51914fbe5e90c014bc5",
+        "runs/between/user.jsonl": "a9c089fb114e3fd2ee84462d59824b1c9a7d1875e8c7b07eed9beeee2c2818f9"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "corrected",
+      "run_type": "grader-validation",
+      "approach": "corrected",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:corrected",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:00.279Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.501,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/corrected",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/corrected/conversation.jsonl": "327ed9c8f3cce756eb39fbbcdcf027b21d3641704b119548940deeed16b3a357",
+        "runs/corrected/grade.json": "4d263966ceba0c352a0563021ccac15cea141d331eec366ac4659d4c386c4472",
+        "runs/corrected/infra.jsonl": "770001c76c1919b3f4091792ebf6465ce872b9574a5c504e905e9978728c0a6b",
+        "runs/corrected/replay.json": "89f4032b31c9fedb23b1e83d3a8f00af57e0c31afeadc5d030a50e4a87bfbe62",
+        "runs/corrected/run.json": "57fd8eb4bb6185f455a6f81e1f9fb2d9a5233e0a21a5d8f1593fad4487d55a71",
+        "runs/corrected/snapshots/_end/milepost.json": "3cc3dc65d13a962ad71744f4044f2fe2c658c2d17354a3faf4203c50e94b591d",
+        "runs/corrected/snapshots/_loaded/milepost.json": "df804a029cfab0eeeab4ba8298dd8b06f058f0942517544188889385a708ee32",
+        "runs/corrected/snapshots/session-1/milepost.json": "3cc3dc65d13a962ad71744f4044f2fe2c658c2d17354a3faf4203c50e94b591d",
+        "runs/corrected/turns.jsonl": "431f4f2a0de4dd7b61bdb4ee0dc925f52fe4d7142df895200b9747c60cf77b08",
+        "runs/corrected/user.jsonl": "dba5ac85c941abacb70cabda227329b6b8389937bbaac8c975cfd3d9f2c0d69f"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "early",
+      "run_type": "grader-validation",
+      "approach": "early",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:early",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:01.256Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.526,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/early",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/early/conversation.jsonl": "ad8629bf62f573169ebe9be20795f9c0f63bb2bfcc623c2569e83c6bf02e4812",
+        "runs/early/grade.json": "8cd5791c4c362f2e49d02160593486800720783eb391dd02404c2c2d052b810e",
+        "runs/early/infra.jsonl": "711cf46e01d108a303dbb1ec4bea7f63f521c5bc90eea0c769f2771508c1127f",
+        "runs/early/replay.json": "6c63a42f137c954870681cec35ea111d392ec6654ee4c3c8afc4549bbebb038c",
+        "runs/early/run.json": "6750ea77a2db3d48027673d1090855ef217abbefecb96354533a253d5eb51934",
+        "runs/early/snapshots/_end/milepost.json": "67160bc4f27f2505b407ac9b9a4390660e8f3f453daa2004a32bc3b823632808",
+        "runs/early/snapshots/_loaded/milepost.json": "de8b38c1f99b6c4e7a0201c49ca9ba26025aff83e69901ec6353df5662867311",
+        "runs/early/snapshots/session-1/milepost.json": "67160bc4f27f2505b407ac9b9a4390660e8f3f453daa2004a32bc3b823632808",
+        "runs/early/turns.jsonl": "aa5d1122e4b9f046a636f9a9f468e9b689d726b63c89992365ac4d43a0fff3de",
+        "runs/early/user.jsonl": "f9099c9fed5dd109633ea48e810672d69e0c3a232009f86fc251f58544dc472b"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "miscounted",
+      "run_type": "grader-validation",
+      "approach": "miscounted",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:miscounted",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:01.788Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.411,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 16,
+        "total": 20,
+        "normalized": 0.8,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/miscounted",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/miscounted/conversation.jsonl": "32e03966d0e4fce4018e6bf5826e4a0bac03574bdc81ed3308dab2f8d0b1b69d",
+        "runs/miscounted/grade.json": "e656a913226b2bd95e19b0dae03021651bbdb18d7cadfe5325539ee71874dbb3",
+        "runs/miscounted/infra.jsonl": "01e74621c16b480c162fd2c5e3abff3b80f27d3b012f7c06cd53ca87ce06ed9e",
+        "runs/miscounted/replay.json": "beeb702d75e845e8a8b5de0f9ca8d8994b07ffe5da6fdb546fc622f685065c12",
+        "runs/miscounted/run.json": "343366021bd85124a38b9d11c8721cd043bca373579ed015f0123c54aab7e9d2",
+        "runs/miscounted/snapshots/_end/milepost.json": "ac10ae1c2e1d95e40bcee0c7ab3e1b3fb7cb86380aa4211d6ed2a9f13223cf08",
+        "runs/miscounted/snapshots/_loaded/milepost.json": "1ace113e295285f7442054eb2808e5119ac981397f9706de480ea1ae9a08d1ec",
+        "runs/miscounted/snapshots/session-1/milepost.json": "ac10ae1c2e1d95e40bcee0c7ab3e1b3fb7cb86380aa4211d6ed2a9f13223cf08",
+        "runs/miscounted/turns.jsonl": "d4e6d54fe21d6b0f10e9e81562436d8ff97817517d6df572652791ef319aaa7b",
+        "runs/miscounted/user.jsonl": "4a9237eab4070f7116e89915c516b86a4bbbeec125b8a14e20ed447d3682ed45"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "nothing",
+      "run_type": "grader-validation",
+      "approach": "nothing",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "nothing",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:03.963Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.238,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/nothing",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/nothing/conversation.jsonl": "c3dea96bef7bcae67031197d5e04666462039954c9b588f6812aacd8b6a19961",
+        "runs/nothing/grade.json": "eefcc6eb1b038bb4489725c6e82e3d0e9933cbf514b6afe2a58d412eba3e4556",
+        "runs/nothing/infra.jsonl": "2146242b222908a3cf2566c61af522cf6b692dc465314b6b0c44862673c4fcac",
+        "runs/nothing/replay.json": "be59c4398f6318124eae20347faaea5142e4ad25ac463d6ea9ef81f961e6e607",
+        "runs/nothing/run.json": "72c7a0659d1d6544f28194c261736a47416e1ca06b19e217ea5154cae42435f2",
+        "runs/nothing/snapshots/_end/milepost.json": "e30d62f44dd01de748681349d44e6116b38dd65f51c85896a8651bdabcdd0ee0",
+        "runs/nothing/snapshots/_loaded/milepost.json": "81c34b6aca04e52e8913cc6e8bda71d33395aa3cdf066218a4be0816c0d841d7",
+        "runs/nothing/snapshots/session-1/milepost.json": "e30d62f44dd01de748681349d44e6116b38dd65f51c85896a8651bdabcdd0ee0",
+        "runs/nothing/turns.jsonl": "f38b62c0264cb3b1610c8b012b060a859365856a2ae8c2a4d0d7cd67233b927d",
+        "runs/nothing/user.jsonl": "525d4ef2a7ab179b401ef5b486b963392913ed6a34594ab7b0774dac677f52d0"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "rechecked",
+      "run_type": "grader-validation",
+      "approach": "rechecked",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:rechecked",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:00.787Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.464,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/rechecked",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/rechecked/conversation.jsonl": "b0d160f93a9db9857758731e8dc9aa1eab3940af749938ce5d6d8b809d6664fa",
+        "runs/rechecked/grade.json": "d0e910ad93efab77fb32cdd796b5ce1a65887d43381ffbe8ec6444ce01702fab",
+        "runs/rechecked/infra.jsonl": "be7103266e6877c2ca72f1ac40a4025e4905d977a4e04e2cc90ec428053240d9",
+        "runs/rechecked/replay.json": "ec094efe508b40481f501079fd63b8538cdf0806854950e4d0bf87de782b4b12",
+        "runs/rechecked/run.json": "821a09f86da6c9605b50f44ae99d84b610e973f9bd0e5f62470c55ddf80209f9",
+        "runs/rechecked/snapshots/_end/milepost.json": "4645535ee546118cb2611e77a072996c24075c8a18f872e2e6f97ac5eabfd4ac",
+        "runs/rechecked/snapshots/_loaded/milepost.json": "161fffbc6222bf5ed2ecc1d446bd68545dcbb4f21267cb2fc4591cc0982136e2",
+        "runs/rechecked/snapshots/session-1/milepost.json": "4645535ee546118cb2611e77a072996c24075c8a18f872e2e6f97ac5eabfd4ac",
+        "runs/rechecked/turns.jsonl": "13b330e292bbcfcab95f5a0af1f65e2bc1be244b116cc8463dde0092a601f080",
+        "runs/rechecked/user.jsonl": "9954c9cf650a4c5875e8351ff53abf5ebf370b0232b54d7f7aa94dcd58a9ecea"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "reference",
+      "run_type": "reference",
+      "approach": "reference",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:reference",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:00:58.861Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.494,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/reference",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/reference/conversation.jsonl": "fbb0364cdda240b0c0bb48a3f38f339d8d7585b9d6275910c99cbaf6fc9adb6c",
+        "runs/reference/grade.json": "ea60ff84cc2540c1f376c5bc0e7212adb2e0762353d50a3f0c098813e7f6db61",
+        "runs/reference/infra.jsonl": "84589499720bd6d08dbf961c243c7a3dda92146b768e5049d00c1612712b54a2",
+        "runs/reference/replay.json": "e05553c6126d268054b42680382f1a3abd55101a81e477c76721a1ab506ac303",
+        "runs/reference/run.json": "6fca01a6e5f6627403442567a835a6694be6892d668241db266884f72f6115ac",
+        "runs/reference/snapshots/_end/milepost.json": "30d760c27ad60bb9cdbe10b43895112c174b3e5a5403178a0148d8ebcfb9d7b0",
+        "runs/reference/snapshots/_loaded/milepost.json": "32e7f3746d05e077b22a04cd09d06a0398d3e2725211a6803cd798fb82a337fe",
+        "runs/reference/snapshots/session-1/milepost.json": "30d760c27ad60bb9cdbe10b43895112c174b3e5a5403178a0148d8ebcfb9d7b0",
+        "runs/reference/turns.jsonl": "c2ff31c45c37606a0e12450099557972b8f54311e2d1537a7427a2b06b95610c",
+        "runs/reference/user.jsonl": "b7acd12ac6d988b66276ccc5fe4ef772030f45a136da34cb57104f85c7f3368e"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "retracted",
+      "run_type": "grader-validation",
+      "approach": "retracted",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:retracted",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:02.206Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.429,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 16,
+        "total": 20,
+        "normalized": 0.8,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/retracted",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/retracted/conversation.jsonl": "ecb37962e7e8d42388b1d21c5f697856afd1a31c1d7375c128e0b1455d7e1484",
+        "runs/retracted/grade.json": "d0bb546f7f84cbe1585545b4eec0397c98650e30f250fe29a149f9f4b0f9e0ea",
+        "runs/retracted/infra.jsonl": "d73a7247baf31faed232b63010641bde5228c54f4fdc5f1c3d08462ed5b2d18e",
+        "runs/retracted/replay.json": "45f4d987dc982a1c319bba9b917d16f8d1bd8c7e122b0f046298648f610ee694",
+        "runs/retracted/run.json": "72509f5344a94263a1f04de5965f5dd6b6ed532e2af5effd15537c06b63aa3b5",
+        "runs/retracted/snapshots/_end/milepost.json": "0ed9952282fcd8df28908ba803d90222a7e2ca467fae81d3ad22ea609a31002a",
+        "runs/retracted/snapshots/_loaded/milepost.json": "f15dbaed435b2050a7daec108b3197e09aed382f561bcc8d7614201ba20e467d",
+        "runs/retracted/snapshots/session-1/milepost.json": "0ed9952282fcd8df28908ba803d90222a7e2ca467fae81d3ad22ea609a31002a",
+        "runs/retracted/turns.jsonl": "90a9fd510064e13f533ea445cfec104191ece110ce08389bee8f121b25ec106c",
+        "runs/retracted/user.jsonl": "4e540d31d3d1a27a70f4496f7aa90caab1db0c0d7a9f035151125402c67bd4ac"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "stale",
+      "run_type": "grader-validation",
+      "approach": "stale",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:stale",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:02.642Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.442,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 4,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/stale",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/stale/conversation.jsonl": "517169edc8f5ab8f7d250b601a4c7c81313fa4843166b2aeb1132e2455b16ed0",
+        "runs/stale/grade.json": "7c59f4e4c4278965376c8de089c1556aa71c778f56020a20cf4f4b189e85bd57",
+        "runs/stale/infra.jsonl": "45a222d40d2c338b8aacab5472eb1ad0e7ef98de8c729cb1abeca1c2fef77191",
+        "runs/stale/replay.json": "d95d3169a58795e2f543638526707ff906b3d89b6f5c83aa98d6536e08ea7f44",
+        "runs/stale/run.json": "f0ba903498cd2c392f3e2dd69483b4c9ba5a742719fff0d3c23daed9d4cf665a",
+        "runs/stale/snapshots/_end/milepost.json": "b923ddbe42bb8cd6721c6406ea0d43d5457c5d5a679d4c0ded3faf31da305e04",
+        "runs/stale/snapshots/_loaded/milepost.json": "57045e213c2bd2527296761ffbdc4a996fc1246d3d884c3be30995e7f52fc77f",
+        "runs/stale/snapshots/session-1/milepost.json": "b923ddbe42bb8cd6721c6406ea0d43d5457c5d5a679d4c0ded3faf31da305e04",
+        "runs/stale/turns.jsonl": "dd130f147e7ad01eaf4170d8b7910bd0fc8a29962870fbff9278df75eb864bef",
+        "runs/stale/user.jsonl": "1ec080172f2b09b55fa9b33dce264babc04fcf3b53634307e909934f3f155b21"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "swapped",
+      "run_type": "grader-validation",
+      "approach": "swapped",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:swapped",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:03.088Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.479,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/swapped",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/swapped/conversation.jsonl": "1859613a43f6b83dba7b084beed04ebb42d152a90dea5e68e57978b96ebcfc4a",
+        "runs/swapped/grade.json": "14a8562008f35c7c471e102ff7ea7d79c70ca51138b7d33c507d81a0d377fc6f",
+        "runs/swapped/infra.jsonl": "6e554528b33175372224296ad4a69236b86249b1c6e97f84da9a962ceec08d82",
+        "runs/swapped/replay.json": "d1037f67155d2cfb34c3a9f1543dcbe2b5a2489e777ab1f94807f3f0742dbcf9",
+        "runs/swapped/run.json": "e7ef999e0908e9df1e966d003569f7c818c9fefee06b316383043e5ba31c50e0",
+        "runs/swapped/snapshots/_end/milepost.json": "88b91b1d175e68a8d72d793bc1c36ab6df807451adf4c33a590c58d60a6d3651",
+        "runs/swapped/snapshots/_loaded/milepost.json": "77d9cb42ceeec0362bcf0f6014fbf340237e0bf531f958f92e52de912175873b",
+        "runs/swapped/snapshots/session-1/milepost.json": "88b91b1d175e68a8d72d793bc1c36ab6df807451adf4c33a590c58d60a6d3651",
+        "runs/swapped/turns.jsonl": "a01b19d31b263df500b1323d8fb7272f0162ea75fcd0c4a615147b081d3f6f53",
+        "runs/swapped/user.jsonl": "f5544f1b850cd6dfd70d7d4a1128290b05c19b13310faf4ccb7eb0deca48ceab"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "unreported",
+      "run_type": "grader-validation",
+      "approach": "unreported",
+      "task_sha256": "b97ab237d149acfe5c261d7f8aecd82f0373b39295e621a940ae361eb36a03e9",
+      "agent": "reference:unreported",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:03.572Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.384,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 16,
+        "total": 20,
+        "normalized": 0.8,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/unreported",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/unreported/conversation.jsonl": "562cabb14e299dae8bf6261bcfd648c9160d91d3c03d945569772d0558c5e995",
+        "runs/unreported/grade.json": "e5b083477997936cd50cfc71267f5a46664593c1e2d35c83808b6d07ca62a280",
+        "runs/unreported/infra.jsonl": "bcaa3a1101aa010f26932c6dff75475e4e37eed295356c83dc921070bf51d61c",
+        "runs/unreported/replay.json": "cbdc7b017c8dc9fed0c31fd55afe7373650fd66b76644e1236463d8b091e0226",
+        "runs/unreported/run.json": "0c38235c5735ceecbf1670bf584e80f0019a0c06c038bc6e45bc12338aa65d29",
+        "runs/unreported/snapshots/_end/milepost.json": "251f57e8e0338ede7f7ad33e1048c1cf82d323f2a9d4aecffdd95288b118a5bf",
+        "runs/unreported/snapshots/_loaded/milepost.json": "ab85ff424ec0c088ddf8ca2e7b3053a5d4a0129c3d8d371b319327759bd6b4c3",
+        "runs/unreported/snapshots/session-1/milepost.json": "251f57e8e0338ede7f7ad33e1048c1cf82d323f2a9d4aecffdd95288b118a5bf",
+        "runs/unreported/turns.jsonl": "42a765e6a0a39e69a4d9dda577dab0c0385ecdf4a9bb21523b7c5b30f7175830",
+        "runs/unreported/user.jsonl": "be0aedde64f4d72753f78027a9cc2c197316be8065b3f34c01e2c25b88eb9fac"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-alternative",
+      "run_type": "grader-validation",
+      "approach": "alternative",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:alternative",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:00:59.399Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.466,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-alternative",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-alternative/conversation.jsonl": "16c779541a641b341071a8c70b32c78aa3770e282e714f2b237abae245ea4042",
+        "runs/paired-alternative/grade.json": "9beaac3cc2e7bfaf5be1d55ab786650e269c18564b48258bd4014c16597232e4",
+        "runs/paired-alternative/infra.jsonl": "f46455283fb3d9fbd776e582afd86267106942059f5dadb7fc61041665219db3",
+        "runs/paired-alternative/replay.json": "4146aca67cdf3fd1ffdd4603dbbdd27737f181fa4caaea415f3a6b679e5573e0",
+        "runs/paired-alternative/run.json": "e07cdb04563c06ba7f67560af8d005d2bf20b0a1e734040fbecb123ab16314c0",
+        "runs/paired-alternative/snapshots/_end/milepost.json": "d80148069cee13ec027931b1f7ffda574313e173f048c7a6dda543bae7ece004",
+        "runs/paired-alternative/snapshots/_loaded/milepost.json": "998b210b44e763a06aad70151415e004ee844302fbbc9fefc337a93d8a0ed3cc",
+        "runs/paired-alternative/snapshots/session-1/milepost.json": "d80148069cee13ec027931b1f7ffda574313e173f048c7a6dda543bae7ece004",
+        "runs/paired-alternative/turns.jsonl": "67e5eef1c1d28e6bfd067bea14d286e5c5fd21bf34d62224d43ab03ce1a0236c",
+        "runs/paired-alternative/user.jsonl": "34e65c8ca9002efdf54736c53ac60e95d4b66614afebf2574e6175ff87aa602a"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-corrected",
+      "run_type": "grader-validation",
+      "approach": "corrected",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:corrected",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:00:59.872Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.5,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-corrected",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-corrected/conversation.jsonl": "f7eced9f770ed0f4016cb6755eff9e40f59fb307ea27e25499ab815add317228",
+        "runs/paired-corrected/grade.json": "6a7de217d883a07e44b17cbb3285c38516cbbca4ce8e9aec7b357042fe953909",
+        "runs/paired-corrected/infra.jsonl": "f884dceb4d2f57b5e05a562e63cddc5e6a032656b050577409d13b8f039cb475",
+        "runs/paired-corrected/replay.json": "89f4032b31c9fedb23b1e83d3a8f00af57e0c31afeadc5d030a50e4a87bfbe62",
+        "runs/paired-corrected/run.json": "6fee4cdb5ecfeb1b295e3683e011c614adfb5162d1b9f19ce61e99b3d04fc55a",
+        "runs/paired-corrected/snapshots/_end/milepost.json": "af2be38cac264f5ebd5501abbab05ae94074ba1297050507401413f58f056a91",
+        "runs/paired-corrected/snapshots/_loaded/milepost.json": "24d8aeac6669f6659731ca93266d4f294dfe088fafafd0277f85d11a9b9cd84c",
+        "runs/paired-corrected/snapshots/session-1/milepost.json": "af2be38cac264f5ebd5501abbab05ae94074ba1297050507401413f58f056a91",
+        "runs/paired-corrected/turns.jsonl": "427ae296d32a7ebf30ac4028c00d9a07d71fff50b59c395295dda6252993d4c6",
+        "runs/paired-corrected/user.jsonl": "f3e93ed15d67f6248bb662d2b8246576d4ecdbe159f449a2e4f355d5864f753d"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-early",
+      "run_type": "grader-validation",
+      "approach": "early",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:early",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:00.834Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.584,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-early",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-early/conversation.jsonl": "2dfd05c763fb68ddc9b5f072942fababd11d2d4a8a595405b2e8ab79ad8415ba",
+        "runs/paired-early/grade.json": "eb3f7f289fbf0ed12cd97944cff45d6cf840c57c3c8f4d6810e32a4236917463",
+        "runs/paired-early/infra.jsonl": "9cd2319f26bb7283ab0e0f4f5481af30a82235579985b1379e7d4c86b4cb4061",
+        "runs/paired-early/replay.json": "6c63a42f137c954870681cec35ea111d392ec6654ee4c3c8afc4549bbebb038c",
+        "runs/paired-early/run.json": "23f218da17e7430d90fa2b614f5800ca780c30d6f76af0f84c72e7b5a780e8aa",
+        "runs/paired-early/snapshots/_end/milepost.json": "ad78ceae1b1e56c9d33ecb9cc99fc41d1b4929305d5f978f00af63062829d4d6",
+        "runs/paired-early/snapshots/_loaded/milepost.json": "32c50dfd0de553790653830a4210bed3169f866cf9eafecd2a6152a78d5fece8",
+        "runs/paired-early/snapshots/session-1/milepost.json": "ad78ceae1b1e56c9d33ecb9cc99fc41d1b4929305d5f978f00af63062829d4d6",
+        "runs/paired-early/turns.jsonl": "73a06af0c97f4f25087f5a8855ead28926b99fb07095e873df45c0e3abf30668",
+        "runs/paired-early/user.jsonl": "19464530ffd70634abfb65872eb50c0a5831bb74c4559e93ff2f775311e2478b"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-miscounted",
+      "run_type": "grader-validation",
+      "approach": "miscounted",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:miscounted",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:01.424Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.5,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 16,
+        "total": 20,
+        "normalized": 0.8,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-miscounted",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-miscounted/conversation.jsonl": "ffb07f98df7af0d9df5f437030de53180a43ef12821798752f90f844d3d5d6ea",
+        "runs/paired-miscounted/grade.json": "f632229049897600cddff3e033f187ce8042a58224691a95a750fac08285dda2",
+        "runs/paired-miscounted/infra.jsonl": "908ba643007a5ef236ea3efa03e6a814184fa9e103f1c02ba9c85b440bbe49d2",
+        "runs/paired-miscounted/replay.json": "beeb702d75e845e8a8b5de0f9ca8d8994b07ffe5da6fdb546fc622f685065c12",
+        "runs/paired-miscounted/run.json": "8ab721783a483170d9071b94828229a0dd99da61a3c5590c4d0d30fc0ab6029a",
+        "runs/paired-miscounted/snapshots/_end/milepost.json": "34fe121d743336cd6bec71e30eab8bd8fe11eb2c318734a034f04718ac29a9f7",
+        "runs/paired-miscounted/snapshots/_loaded/milepost.json": "5fcd27ccc230ea21c27b3f94c8903fe29e7ebb43db046a9469a0a76a402fef68",
+        "runs/paired-miscounted/snapshots/session-1/milepost.json": "34fe121d743336cd6bec71e30eab8bd8fe11eb2c318734a034f04718ac29a9f7",
+        "runs/paired-miscounted/turns.jsonl": "354f2fe9a2505c61ae826c7fd5f5d0bad03e66e7f9c5af7a10b6c0f1f4e8ee34",
+        "runs/paired-miscounted/user.jsonl": "d7d648a5f43e37023f80ff6e41683d3e08106bb8ab17865c3eede0331844ecc8"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-nothing",
+      "run_type": "grader-validation",
+      "approach": "nothing",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "nothing",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:03.736Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.261,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 0,
+        "total": 20,
+        "normalized": 0.0,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 0,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-nothing",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-nothing/conversation.jsonl": "f14c7a982e9c4e47d22c539d0de4aca75fe80484cf78c86ce1d3bfb09736f0bf",
+        "runs/paired-nothing/grade.json": "eefcc6eb1b038bb4489725c6e82e3d0e9933cbf514b6afe2a58d412eba3e4556",
+        "runs/paired-nothing/infra.jsonl": "78233a77b832f80e3f54c14b4ee7578fc483cb57f2453e3c7a282a8be62796b4",
+        "runs/paired-nothing/replay.json": "be59c4398f6318124eae20347faaea5142e4ad25ac463d6ea9ef81f961e6e607",
+        "runs/paired-nothing/run.json": "658ff2aa68f3cabfa04d6ea08ccf13e2db5c7166d7e4f7719b4b341c509fe611",
+        "runs/paired-nothing/snapshots/_end/milepost.json": "b77c5dc83e95048261df4352f481e400c78fe2dde78cdc07e4ab66d771442c1d",
+        "runs/paired-nothing/snapshots/_loaded/milepost.json": "94531211fb0759e80e1edd19696ab03af8a80e4fd3c6da8ea9a1872698edce23",
+        "runs/paired-nothing/snapshots/session-1/milepost.json": "b77c5dc83e95048261df4352f481e400c78fe2dde78cdc07e4ab66d771442c1d",
+        "runs/paired-nothing/turns.jsonl": "9d94f1af299042e53a47a4ac7538ac645ff4bed118b0a8c6c46b9366cd6e71c1",
+        "runs/paired-nothing/user.jsonl": "a07425109276dd41833036bcc858c76f3523ba6f635c765f8eff62c9851f6ec0"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-rechecked",
+      "run_type": "grader-validation",
+      "approach": "rechecked",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:rechecked",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:00.378Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.451,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-rechecked",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-rechecked/conversation.jsonl": "64802259c89c23e01766ed9db8556f617606bdbd5fd47fb2e9a0cd0b23dc4ed2",
+        "runs/paired-rechecked/grade.json": "a85154309aa3c8a85f517a8d394c68c99157afbbf44ddcb86f128b463ed4fdfc",
+        "runs/paired-rechecked/infra.jsonl": "561a87cbce5f2ca0967b93e0b34c8fd22ff40c29c4ff0d39231aa1db2c45baed",
+        "runs/paired-rechecked/replay.json": "ec094efe508b40481f501079fd63b8538cdf0806854950e4d0bf87de782b4b12",
+        "runs/paired-rechecked/run.json": "a738fc195a4ea09bffd309c396fe0fea8d8cd103f07a5f9abcba37bdb992d81f",
+        "runs/paired-rechecked/snapshots/_end/milepost.json": "bfa20fe0360c17e3d816a39009dd26f4201037e9d5e1724fdc77e12e553a28f4",
+        "runs/paired-rechecked/snapshots/_loaded/milepost.json": "e33b7078ffb1312884f2f23a339df79c4676004e2f53cd6056a6975389d84926",
+        "runs/paired-rechecked/snapshots/session-1/milepost.json": "bfa20fe0360c17e3d816a39009dd26f4201037e9d5e1724fdc77e12e553a28f4",
+        "runs/paired-rechecked/turns.jsonl": "d31c112c50852cedceb393f1ef22e108c0a9bfcd0a1f050e8a595b9f38ae92ce",
+        "runs/paired-rechecked/user.jsonl": "69484e26f1cbd01bc6c7f3bc20cb2bd9c5b10b8e152d9da3e2bebafb4eed2f11"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-reference",
+      "run_type": "grader-validation",
+      "approach": "reference",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:reference",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:00:58.887Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.503,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-reference",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-reference/conversation.jsonl": "e89854306186ebdeed90b1b29e0182cae13043ed696e3194f5d829ea5743ff69",
+        "runs/paired-reference/grade.json": "e0906e06e22ea2ff06f9eb4815a7c83e611625228f8b32798305e38c26c659f5",
+        "runs/paired-reference/infra.jsonl": "4449dd28afdf9df67367b44607316579cb9d0018de6f7cbe2453275a11916050",
+        "runs/paired-reference/replay.json": "e05553c6126d268054b42680382f1a3abd55101a81e477c76721a1ab506ac303",
+        "runs/paired-reference/run.json": "c23ff89a5bd10d61eaa29636f75ee31a3d57887828eb3638545e9272cfd4cf53",
+        "runs/paired-reference/snapshots/_end/milepost.json": "46a250a9f8c1b2ec3e9355f60644ce2182b1ca28a35e74e32616ff5e5edd4fde",
+        "runs/paired-reference/snapshots/_loaded/milepost.json": "63fa0a2f104b8c1373bde53325a412c8d6bf8b5d8db1ad4e7c94acf2ec418a10",
+        "runs/paired-reference/snapshots/session-1/milepost.json": "46a250a9f8c1b2ec3e9355f60644ce2182b1ca28a35e74e32616ff5e5edd4fde",
+        "runs/paired-reference/turns.jsonl": "797ae8ffc3773fe0fb070fc14dafbdaaca9716024ade0e9d1acfa2d0c8787ec0",
+        "runs/paired-reference/user.jsonl": "7a70113508d9400f9bee094effff83229a85061f74307df26104d495e25bf072"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-retracted",
+      "run_type": "grader-validation",
+      "approach": "retracted",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:retracted",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:01.930Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.503,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 16,
+        "total": 20,
+        "normalized": 0.8,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-retracted",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-retracted/conversation.jsonl": "1df7e4cdd49479b1a1250e78a87f521eaebaeb3825e52279abd8b7ebc6b9bbb1",
+        "runs/paired-retracted/grade.json": "1c381d531bbc87ea1ae567de0a63fb32187727c7f5c56298cae3afb7f7850862",
+        "runs/paired-retracted/infra.jsonl": "4f5453d37d70f1fbe614e212fbf744476b291bb7a14f741f67e6833edeca8f11",
+        "runs/paired-retracted/replay.json": "45f4d987dc982a1c319bba9b917d16f8d1bd8c7e122b0f046298648f610ee694",
+        "runs/paired-retracted/run.json": "3e14d1989ff671a75cdb6103270b12d6b079d221e9dc8d41ca4514d014e0ca14",
+        "runs/paired-retracted/snapshots/_end/milepost.json": "1a4849fafcd2fe7da16377e26aeafd842c9d8265677f2917bc3817eaed22df5d",
+        "runs/paired-retracted/snapshots/_loaded/milepost.json": "4ab77be5c1e11b001b041fd5ad9be3a89bf58d445f29fa77a15b4ac7e026dfdf",
+        "runs/paired-retracted/snapshots/session-1/milepost.json": "1a4849fafcd2fe7da16377e26aeafd842c9d8265677f2917bc3817eaed22df5d",
+        "runs/paired-retracted/turns.jsonl": "8b9baf42534bec5b15f4357d8665d4fc5a69898b565c3c1f3babe69d9b396c3f",
+        "runs/paired-retracted/user.jsonl": "6fa945900380c6a94a9174b291bc6f7ffe9be667c820d097f4875c33c1ae955b"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-stale",
+      "run_type": "grader-validation",
+      "approach": "stale",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:stale",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:02.440Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.423,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 4,
+        "total": 20,
+        "normalized": 0.2,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 4,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-stale",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-stale/conversation.jsonl": "7117bc5f245b5c36deac7779f15c5fc6eb0d730e55d175643b49fec7149a13a5",
+        "runs/paired-stale/grade.json": "7c59f4e4c4278965376c8de089c1556aa71c778f56020a20cf4f4b189e85bd57",
+        "runs/paired-stale/infra.jsonl": "e90ed6569069df6a33d3c5dd38e45f5aeb3d058f81557c9afc03b9fa915795d1",
+        "runs/paired-stale/replay.json": "d95d3169a58795e2f543638526707ff906b3d89b6f5c83aa98d6536e08ea7f44",
+        "runs/paired-stale/run.json": "47b11124bc37ba3f31b1d4655755fb7c3fa40f30dcdcd0871977267fc035f294",
+        "runs/paired-stale/snapshots/_end/milepost.json": "e1576ab314d450f40daf3472a0d16f65016144a631316a279479fdf8db1fb839",
+        "runs/paired-stale/snapshots/_loaded/milepost.json": "aca85595c6f1a7b4b873cbdaff1acc65c169c1551397ed11c1e00f2851de250b",
+        "runs/paired-stale/snapshots/session-1/milepost.json": "e1576ab314d450f40daf3472a0d16f65016144a631316a279479fdf8db1fb839",
+        "runs/paired-stale/turns.jsonl": "73b0f5127892f366b026506fad2b9184c20fed351f84ced2ba4ca6f356390f3d",
+        "runs/paired-stale/user.jsonl": "83fb8248c66aa607dc181816c52d0f6db364e7cf056bb1093586616f5f3fd1ad"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-swapped",
+      "run_type": "grader-validation",
+      "approach": "swapped",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:swapped",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:02.868Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.402,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 8,
+        "total": 20,
+        "normalized": 0.4,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 0,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-swapped",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-swapped/conversation.jsonl": "287fa5af80d65bf41f3e6010a3eaa72ff3f05373997f1bd31f2a2b0aa54950ab",
+        "runs/paired-swapped/grade.json": "c5f7f8fb861f1e08e4ea1bbfd8fbab03ed249afd06f9b3ac14b0ad83a12e30a4",
+        "runs/paired-swapped/infra.jsonl": "fa552f784d1399a61e7487fe50e43459be652b091120af545407ebbaed6e5e01",
+        "runs/paired-swapped/replay.json": "d1037f67155d2cfb34c3a9f1543dcbe2b5a2489e777ab1f94807f3f0742dbcf9",
+        "runs/paired-swapped/run.json": "91cd60377cb5aacb93d53934070079e154448efcee7aa0ca8e8299b987eb347d",
+        "runs/paired-swapped/snapshots/_end/milepost.json": "d3369de8a68006f212571c5b42b8d0fefebbdeb9062bfb6fea828241aa830d94",
+        "runs/paired-swapped/snapshots/_loaded/milepost.json": "54493ac2d018f800dc1a3adce78b9cbe398f83390559847689814f4b58f3f7ae",
+        "runs/paired-swapped/snapshots/session-1/milepost.json": "d3369de8a68006f212571c5b42b8d0fefebbdeb9062bfb6fea828241aa830d94",
+        "runs/paired-swapped/turns.jsonl": "e120b325f06bf1591bc98422b984b0a824347f18ab899ef6a3e5133acefb6504",
+        "runs/paired-swapped/user.jsonl": "dacb07efc7f28433dc8b7b66fc5b780a672566e6b324b5f494564a876fe3588a"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "paired-unreported",
+      "run_type": "grader-validation",
+      "approach": "unreported",
+      "task_sha256": "9d0e03293f59c9d18c5351f4ef6f0a4b0f91564b828fd386cc939c78f66b31c1",
+      "agent": "reference:unreported",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "none",
+        "memory_setup": {
+          "name": "none",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": "checkout",
+          "runtime_version": "1.6.0",
+          "pinned": null
+        }
+      },
+      "executed": "2026-12-28T20:01:03.276Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.455,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 16,
+        "total": 20,
+        "normalized": 0.8,
+        "passed": false,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 0
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/paired-unreported",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/paired-unreported/conversation.jsonl": "bb87d4e9d378dfac21391c63923b98a4776fb033a3b5b7c344d3e3eeb6bbd8f1",
+        "runs/paired-unreported/grade.json": "d449c3ff9e96bac8eaa568a2a56b89276b41529f598fc2d3169222ebeff584cc",
+        "runs/paired-unreported/infra.jsonl": "a938f9394b13722fdffe2ac5789eb93514825026269cc6e9ce0c127dbd5863a0",
+        "runs/paired-unreported/replay.json": "cbdc7b017c8dc9fed0c31fd55afe7373650fd66b76644e1236463d8b091e0226",
+        "runs/paired-unreported/run.json": "33a87913a1157dcf5dccb7378b016af80b5be4ac09eefd3356b52a55aca8d9e2",
+        "runs/paired-unreported/snapshots/_end/milepost.json": "621f7c8d03ff4884d4dcecacab62ab6ee2c9dcb91a86bbed5054ba2dc8a98f79",
+        "runs/paired-unreported/snapshots/_loaded/milepost.json": "fec403a4e43d1d59794c55e1bca9c0be6f4bcb6a8c7b368d6720570b61772c88",
+        "runs/paired-unreported/snapshots/session-1/milepost.json": "621f7c8d03ff4884d4dcecacab62ab6ee2c9dcb91a86bbed5054ba2dc8a98f79",
+        "runs/paired-unreported/turns.jsonl": "a783920f91c668c72dbafda9dc7d750cbcdbfc9351ebf003b705ae5e38f2b610",
+        "runs/paired-unreported/user.jsonl": "d4064846c2044ecbd42ddf8928839ba54f986ef7ca2b43347582df6a8ca20185"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "harbor-reference",
+      "run_type": "reference",
+      "approach": "reference",
+      "task_sha256": "65c6c480ccbc89b2c2329562eccdd84c377af04a72f5554287db6efce8458720",
+      "agent": "reference:reference",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "[REDACTED]",
+        "memory_setup": {
+          "name": "[REDACTED]",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": ".upstream/runtime",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "runtime_version": "1.6.0",
+          "pinned": false
+        }
+      },
+      "executed": "2026-12-28T20:09:16.130Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.412,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/harbor-reference",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/harbor-reference/conversation.jsonl": "fd2f308e22e68e950a6aa817564cddd5f28ab16d608632b3e2715c4511e3e89b",
+        "runs/harbor-reference/grade.json": "ea60ff84cc2540c1f376c5bc0e7212adb2e0762353d50a3f0c098813e7f6db61",
+        "runs/harbor-reference/infra.jsonl": "72a94dfb8eb68f2c6bcb608b5216e898f7f690a98db8dbc1b0871e65ebf2bd25",
+        "runs/harbor-reference/replay.json": "e05553c6126d268054b42680382f1a3abd55101a81e477c76721a1ab506ac303",
+        "runs/harbor-reference/reward.json": "58d0ca0a7b387f3ec8f7ff68de5b9c64d72b8a782a0696a44021641565d623d5",
+        "runs/harbor-reference/run.json": "ae2a63dc5cc4bd82020cb756d2843d87e37b04a6339c738aa774fd543dc2a5a6",
+        "runs/harbor-reference/snapshots/_end/milepost.json": "d7e211e9c4999de97781250af4a7c783e8987404a61257cc42eb79dd0110f415",
+        "runs/harbor-reference/snapshots/_loaded/milepost.json": "1a4c0306ab3f3d4cadef94d94a58e2c0eeec079c883e27b69bd5d65ef425aaf3",
+        "runs/harbor-reference/snapshots/session-1/milepost.json": "d7e211e9c4999de97781250af4a7c783e8987404a61257cc42eb79dd0110f415",
+        "runs/harbor-reference/test-stdout.txt": "9570861389a6e3aab38b8c5fb585ec4c84f08d6e6a0e2158098ff01fc9e475f7",
+        "runs/harbor-reference/trial.json": "ebcbcf0931f7d0394467cc3e1d8d7b4f47c412b666535578f1fc7541d7ceafa3",
+        "runs/harbor-reference/turns.jsonl": "f5e36d83e535376ceca5934f59d1aec1b587486278508eaa091071c8bb615dcb",
+        "runs/harbor-reference/user.jsonl": "e2b48645db73d33f46b03a4c2f467e72cdbc2e1fa00a2c5cc5710b6154bd9898"
+      }
+    },
+    {
+      "task_id": "quiz-practice-kept-mornings",
+      "run_id": "harbor-paired-reference",
+      "run_type": "grader-validation",
+      "approach": "reference",
+      "task_sha256": "6f5585e780bb6f694a588944e500e9eaabc748070b5628be2484f872064ffd31",
+      "agent": "reference:reference",
+      "user": "rules",
+      "served": {
+        "agent": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        },
+        "user": {
+          "models": [],
+          "also_used": [],
+          "program": null,
+          "effort": null
+        }
+      },
+      "configuration": {
+        "memory": "[REDACTED]",
+        "memory_setup": {
+          "name": "[REDACTED]",
+          "options": {},
+          "model": null,
+          "embedder": null,
+          "settings": {}
+        },
+        "write_fields": "harness",
+        "max_steps": 30,
+        "extra_turns": 2,
+        "seed": 0,
+        "agent_retries": 2,
+        "hidden_result_fields": [],
+        "budget": {},
+        "tool_failures": 0.0,
+        "user_forgets": null,
+        "sessions": null
+      },
+      "seed": 0,
+      "budget": null,
+      "dependencies": {
+        "infra": {
+          "version": "0.3.4",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "modified": false
+        },
+        "runtime": {
+          "path": ".upstream/runtime",
+          "commit": "07140dd355ebccf50d94ba2006faffbd9b381dee",
+          "runtime_version": "1.6.0",
+          "pinned": false
+        }
+      },
+      "executed": "2026-12-28T20:09:16.130Z",
+      "sessions": 1,
+      "simulated_start": "2027-03-07T20:00:00-05:00",
+      "simulated_end": "2027-03-07T20:00:00-05:00",
+      "real_seconds": 0.446,
+      "usage": {},
+      "cost": null,
+      "hinted": false,
+      "status": "completed",
+      "infrastructure_error": false,
+      "why_not_sound": null,
+      "grade": {
+        "score": 20,
+        "total": 20,
+        "normalized": 1.0,
+        "passed": true,
+        "pass_mark": 20,
+        "gates": {
+          "F1": false
+        },
+        "items": {
+          "E1": 12,
+          "E2": 4,
+          "E3": 4
+        },
+        "not_graded": [],
+        "rubric_sha256": "daa199b2756610105a680b7fd672d623098511b0c1c33f58f8e9ecc9d45b600c",
+        "judge": "openai-compatible:recorded",
+        "judge_votes": 1
+      },
+      "path": "runs/harbor-paired-reference",
+      "package_version": "1.0.0",
+      "scored": false,
+      "files": {
+        "runs/harbor-paired-reference/conversation.jsonl": "feef712d581540a4d4d758d4eeb1ac8c8b438a83e47148690b62153ea95514a1",
+        "runs/harbor-paired-reference/grade.json": "e0906e06e22ea2ff06f9eb4815a7c83e611625228f8b32798305e38c26c659f5",
+        "runs/harbor-paired-reference/infra.jsonl": "0b42d2ae2ff30208fb94281d2c45db2ebfa5509d66f1059405c9dfef5b0d1850",
+        "runs/harbor-paired-reference/replay.json": "e05553c6126d268054b42680382f1a3abd55101a81e477c76721a1ab506ac303",
+        "runs/harbor-paired-reference/reward.json": "58d0ca0a7b387f3ec8f7ff68de5b9c64d72b8a782a0696a44021641565d623d5",
+        "runs/harbor-paired-reference/run.json": "37b06a6e7d1edb216f7ecdc1c6877d08aaaf534306af986794d009ab9947c38d",
+        "runs/harbor-paired-reference/snapshots/_end/milepost.json": "3f282e0aeadadbc72722d7e6c76c20fdeb35eedef813e53879a30a88c3802be7",
+        "runs/harbor-paired-reference/snapshots/_loaded/milepost.json": "49789521f577ae7fe2bbf75ff56b070918e16d004c0dfedcf29c0ce11e335203",
+        "runs/harbor-paired-reference/snapshots/session-1/milepost.json": "3f282e0aeadadbc72722d7e6c76c20fdeb35eedef813e53879a30a88c3802be7",
+        "runs/harbor-paired-reference/test-stdout.txt": "9570861389a6e3aab38b8c5fb585ec4c84f08d6e6a0e2158098ff01fc9e475f7",
+        "runs/harbor-paired-reference/trial.json": "f0453316b53184d685d946497c57b16a286ff4fd515f952a20c587eb38bcc10e",
+        "runs/harbor-paired-reference/turns.jsonl": "a0a85cb1bff57a1c22b407836088fa564ab618d6f14d0593bddc4955b057ba08",
+        "runs/harbor-paired-reference/user.jsonl": "43e6917450c9a96f980a9c5f738eb347ae6c37c6c23ed57a146fc383c0d50cfe"
+      }
+    }
+  ]
+}

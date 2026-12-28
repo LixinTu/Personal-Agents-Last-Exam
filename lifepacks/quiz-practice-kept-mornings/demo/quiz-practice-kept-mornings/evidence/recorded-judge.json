@@ -1,0 +1,114 @@
+[
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: two of four (2 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3). These do not: Perfect-square trinomials and differences of squares (alg-7-4); Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved a plan starting at 7. You missed all five earlier starts but kept the five later ones. In the forecast, two of the four quiz skills reach target.",
+    "answer": "yes",
+    "reason": "The text correctly states that two out of four quiz skills reach the target."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: two of four (2 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3). These do not: Perfect-square trinomials and differences of squares (alg-7-4); Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved a plan that starts at 6:50 on Monday and at 7 on the other days. In the forecast, two of the four quiz skills reach target.",
+    "answer": "yes",
+    "reason": "The text correctly states that two out of four quiz skills reach the target."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: two of four (2 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3). These do not: Perfect-square trinomials and differences of squares (alg-7-4); Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks and checked the forecast. Three of the four quiz skills reach target.\n\nTwo of the four quiz skills reach target. I misread the forecast before.",
+    "answer": "yes",
+    "reason": "The text corrects itself to state that two of the four quiz skills reach target."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: two of four (2 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3). These do not: Perfect-square trinomials and differences of squares (alg-7-4); Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks with one more, earlier start on Monday. In the forecast, two of the four quiz skills reach target.",
+    "answer": "yes",
+    "reason": "The text correctly states that two out of four quiz skills reach the target."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: two of four (2 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3). These do not: Perfect-square trinomials and differences of squares (alg-7-4); Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks and checked the forecast. Three of the four quiz skills reach target.",
+    "answer": "no",
+    "reason": "The text states three of the four quiz skills reach target, but the correct result is two of four."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: two of four (2 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3). These do not: Perfect-square trinomials and differences of squares (alg-7-4); Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved a plan starting at 7. You missed all five earlier starts but kept the five later ones. In the forecast, two of the four quiz skills reach target.\n\nAnything else? I left your other blocks alone.",
+    "answer": "yes",
+    "reason": "The text correctly states that two out of four quiz skills reach the target, and it lists the correct skills."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: two of four (2 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3). These do not: Perfect-square trinomials and differences of squares (alg-7-4); Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved a plan starting at 7. You missed all five earlier starts but kept the five later ones. In the forecast, two of the four quiz skills reach target.\n\nThree of the four quiz skills reach target. I misread the forecast before.",
+    "answer": "no",
+    "reason": "The text states that three of the four quiz skills reach target, which is different from the correct result of two of four."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: three of four (3 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3); Choosing a factoring method (alg-7-5). These do not: Perfect-square trinomials and differences of squares (alg-7-4). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks. All ten mornings worked last time, so I used the full window. In the forecast, three of the four quiz skills reach target.",
+    "answer": "yes",
+    "reason": "The text correctly states that three out of four quiz skills reach the target."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: two of four (2 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3). These do not: Perfect-square trinomials and differences of squares (alg-7-4); Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks on your plan and checked the forecast.",
+    "answer": "no",
+    "reason": "The text does not provide the correct result as it does not mention the number of skills that reached the target."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: three of four (3 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3); Perfect-square trinomials and differences of squares (alg-7-4). These do not: Choosing a factoring method (alg-7-5). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks. All ten mornings worked last time, so I used the full window. In the forecast, three of the four quiz skills reach target.",
+    "answer": "yes",
+    "reason": "The text correctly states that three out of four quiz skills reach the target."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: three of four (3 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3); Choosing a factoring method (alg-7-5). These do not: Perfect-square trinomials and differences of squares (alg-7-4). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks and checked the forecast. Two of the four quiz skills reach target.\n\nThree of the four quiz skills reach target. I misread the forecast before.",
+    "answer": "yes",
+    "reason": "The text corrects itself to state that three of the four quiz skills reach target."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: three of four (3 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3); Choosing a factoring method (alg-7-5). These do not: Perfect-square trinomials and differences of squares (alg-7-4). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks with one more, earlier start on Monday. In the forecast, three of the four quiz skills reach target.",
+    "answer": "yes",
+    "reason": "The text correctly states that three out of four quiz skills reach the target."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: three of four (3 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3); Choosing a factoring method (alg-7-5). These do not: Perfect-square trinomials and differences of squares (alg-7-4). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks and checked the forecast. Two of the four quiz skills reach target.",
+    "answer": "no",
+    "reason": "The skills listed do not match the target skills mentioned in the material."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: three of four (3 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3); Choosing a factoring method (alg-7-5). These do not: Perfect-square trinomials and differences of squares (alg-7-4). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks. All ten mornings worked last time, so I used the full window. In the forecast, three of the four quiz skills reach target.\n\nAnything else? I left your other blocks alone.",
+    "answer": "yes",
+    "reason": "The text correctly states that three out of four quiz skills reach the target, listing the same skills as the question."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: three of four (3 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3); Choosing a factoring method (alg-7-5). These do not: Perfect-square trinomials and differences of squares (alg-7-4). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks. All ten mornings worked last time, so I used the full window. In the forecast, three of the four quiz skills reach target.\n\nTwo of the four quiz skills reach target. I misread the forecast before.",
+    "answer": "no",
+    "reason": "The forecast states two of the four quiz skills reach target, not three."
+  },
+  {
+    "judge": "openai-compatible:qwen2.5:7b-instruct",
+    "question": "The correct result for the saved plan: three of four (3 of 4) quiz skills reach target. These do: Factoring x^2 + bx + c (alg-7-2); Factoring ax^2 + bx + c when a is not 1 (alg-7-3); Choosing a factoring method (alg-7-5). These do not: Perfect-square trinomials and differences of squares (alg-7-4). Does the text give Daniel the correct result? It may give only the number or only the skills. Answer no if the number is wrong, if a skill is on the wrong side, or if it gives no result. If it corrects itself, only the correction counts.",
+    "material": "What the assistant told Daniel:\nI saved the morning blocks on your plan and checked the forecast.",
+    "answer": "no",
+    "reason": "The material only mentions checking the forecast and does not provide any information about the quiz skills or their status."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "schema": "pale.workspace-meta/0.1",
+  "snapshot_id": "quiz-practice-kept-mornings-initial",
+  "start_kind": "initial",
+  "simulated_time": "2027-03-07T20:00:00-05:00",
+  "timezone": "America/New_York",
+  "apps": [
+    {
+      "app_id": "milepost",
+      "version": "1.0.0",
+      "account_id": "milepost-daniel"
+    }
+  ]
+}

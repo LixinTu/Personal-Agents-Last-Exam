@@ -1,0 +1,13 @@
+root reads the task; tests/ and solution/ are not in the image
+refused: /task/instruction.md
+refused: /task/context/user/script.json
+refused: /task/context/timeline.yaml
+refused: /task/environment/workspace
+refused: /pale/tasks
+refused: /pale/.git
+refused: /pale/baselines/tests
+refused: /tmp/pale-turns
+task files the agent can read, by name: none
+files with the content of a file of the task: none
+refused: becoming root
+what the agent can change of the runner, the task and the system: nothing
